@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/libuv/libuv",
+  "run_id": 46736998704,
+  "job_id": 142963464747,
+  "conclusion": "failure",
+  "workflow_name": "CI-unix",
+  "created_at": "2026-12-01T20:22:34Z",
+  "job_name": "build-macos-(macos-15-intel)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:48:52Z"
+}

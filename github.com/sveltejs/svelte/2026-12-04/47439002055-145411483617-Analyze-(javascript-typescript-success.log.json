@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sveltejs/svelte",
+  "run_id": 47439002055,
+  "job_id": 145411483617,
+  "conclusion": "success",
+  "workflow_name": "PR #19584",
+  "created_at": "2026-12-04T22:32:07Z",
+  "job_name": "Analyze-(javascript-typescript",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:25:44Z"
+}

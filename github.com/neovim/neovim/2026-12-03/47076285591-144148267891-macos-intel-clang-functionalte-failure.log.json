@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 47076285591,
+  "job_id": 144148267891,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2026-12-03T09:27:58Z",
+  "job_name": "macos-intel-clang-functionalte",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T16:09:04Z"
+}

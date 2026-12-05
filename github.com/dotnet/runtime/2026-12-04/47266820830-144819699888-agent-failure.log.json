@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/runtime",
+  "run_id": 47266820830,
+  "job_id": 144819699888,
+  "conclusion": "failure",
+  "workflow_name": "Closed Issue Reference Check",
+  "created_at": "2026-12-04T04:28:26Z",
+  "job_name": "agent",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:51:33Z"
+}

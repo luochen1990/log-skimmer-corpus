@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 46872141720,
+  "job_id": 143428799670,
+  "conclusion": "failure",
+  "workflow_name": "Documentation",
+  "created_at": "2026-12-02T11:31:59Z",
+  "job_name": "build",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:15:20Z"
+}

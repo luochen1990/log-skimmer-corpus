@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/qdrant/qdrant",
+  "run_id": 47412048432,
+  "job_id": 145317854696,
+  "conclusion": "failure",
+  "workflow_name": "Integration tests",
+  "created_at": "2026-12-04T19:48:06Z",
+  "job_name": "build-qdrant",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:12:34Z"
+}

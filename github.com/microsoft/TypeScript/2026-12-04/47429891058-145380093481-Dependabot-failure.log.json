@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/microsoft/TypeScript",
+  "run_id": 47429891058,
+  "job_id": 145380093481,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /. for minimatch - Update #1757314897",
+  "created_at": "2026-12-04T21:34:12Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:23:38Z"
+}

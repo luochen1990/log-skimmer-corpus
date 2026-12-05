@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/swiftlang/swift-syntax",
+  "run_id": 47176596222,
+  "job_id": 144504038353,
+  "conclusion": "success",
+  "workflow_name": "Pull request",
+  "created_at": "2026-12-03T18:41:14Z",
+  "job_name": "Run-tests-using-swift-syntax-d",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:58:37Z"
+}

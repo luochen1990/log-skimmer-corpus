@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/erlang/otp",
+  "run_id": 47459411587,
+  "job_id": 145484723807,
+  "conclusion": "failure",
+  "workflow_name": "Build and check Erlang/OTP",
+  "created_at": "2026-12-05T01:09:03Z",
+  "job_name": "Build-Erlang-OTP-(Windows)---B",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T16:06:31Z"
+}

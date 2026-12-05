@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rails/rails",
+  "run_id": 47516026010,
+  "job_id": 145661652489,
+  "conclusion": "success",
+  "workflow_name": "Devcontainer smoke test",
+  "created_at": "2026-12-05T11:44:47Z",
+  "job_name": "Devcontainer-smoke-test",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:53:38Z"
+}

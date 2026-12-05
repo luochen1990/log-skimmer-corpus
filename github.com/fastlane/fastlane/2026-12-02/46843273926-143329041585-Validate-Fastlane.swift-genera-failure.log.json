@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastlane/fastlane",
+  "run_id": 46843273926,
+  "job_id": 143329041585,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-02T08:39:14Z",
+  "job_name": "Validate-Fastlane.swift-genera",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:52:20Z"
+}

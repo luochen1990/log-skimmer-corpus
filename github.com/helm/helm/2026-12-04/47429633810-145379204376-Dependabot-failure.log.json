@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/helm/helm",
+  "run_id": 47429633810,
+  "job_id": 145379204376,
+  "conclusion": "failure",
+  "workflow_name": "github_actions in /. - Update #1757308558",
+  "created_at": "2026-12-04T21:32:37Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:19:12Z"
+}

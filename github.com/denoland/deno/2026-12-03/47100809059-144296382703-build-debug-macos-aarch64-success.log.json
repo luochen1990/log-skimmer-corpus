@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/denoland/deno",
+  "run_id": 47100809059,
+  "job_id": 144296382703,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-03T11:57:00Z",
+  "job_name": "build-debug-macos-aarch64",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T16:10:20Z"
+}

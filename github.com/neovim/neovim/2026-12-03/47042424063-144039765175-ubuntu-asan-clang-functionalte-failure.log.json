@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 47042424063,
+  "job_id": 144039765175,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2026-12-03T05:25:06Z",
+  "job_name": "ubuntu-asan-clang-functionalte",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T16:09:09Z"
+}

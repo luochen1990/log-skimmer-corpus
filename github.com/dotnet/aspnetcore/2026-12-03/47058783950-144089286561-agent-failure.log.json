@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/aspnetcore",
+  "run_id": 47058783950,
+  "job_id": 144089286561,
+  "conclusion": "failure",
+  "workflow_name": "Issue Triage Agent for dotnet/aspnetcore",
+  "created_at": "2026-12-03T07:32:38Z",
+  "job_name": "agent",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:50:41Z"
+}

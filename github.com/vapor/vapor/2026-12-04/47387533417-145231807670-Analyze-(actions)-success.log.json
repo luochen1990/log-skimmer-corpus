@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vapor/vapor",
+  "run_id": 47387533417,
+  "job_id": 145231807670,
+  "conclusion": "success",
+  "workflow_name": "PR #3590",
+  "created_at": "2026-12-04T17:29:23Z",
+  "job_name": "Analyze-(actions)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:59:12Z"
+}

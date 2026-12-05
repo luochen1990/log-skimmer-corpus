@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/starship/starship",
+  "run_id": 47126624664,
+  "job_id": 144324691068,
+  "conclusion": "failure",
+  "workflow_name": "Format + Docs Workflow",
+  "created_at": "2026-12-03T14:26:09Z",
+  "job_name": "Dprint-[Docs-Formatter]",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:14:52Z"
+}

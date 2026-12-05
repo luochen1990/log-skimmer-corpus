@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/golangci/golangci-lint",
+  "run_id": 47024980571,
+  "job_id": 143975548657,
+  "conclusion": "failure",
+  "workflow_name": "Check Documentation",
+  "created_at": "2026-12-03T03:05:55Z",
+  "job_name": "Build-documentation",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:18:05Z"
+}

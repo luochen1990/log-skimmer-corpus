@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/square/okhttp",
+  "run_id": 46592267478,
+  "job_id": 142452754522,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /kotlin-js-store for js-yaml - Update #1742932263",
+  "created_at": "2026-12-01T06:40:25Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:40:36Z"
+}

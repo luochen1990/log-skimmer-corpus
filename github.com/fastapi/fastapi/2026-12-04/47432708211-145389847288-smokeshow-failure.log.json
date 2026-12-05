@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastapi/fastapi",
+  "run_id": 47432708211,
+  "job_id": 145389847288,
+  "conclusion": "failure",
+  "workflow_name": "Smokeshow",
+  "created_at": "2026-12-04T21:51:55Z",
+  "job_name": "smokeshow",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:31:06Z"
+}

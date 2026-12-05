@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/helm/helm",
+  "run_id": 46152281223,
+  "job_id": 141090362284,
+  "conclusion": "failure",
+  "workflow_name": "golangci-lint",
+  "created_at": "2026-11-28T13:58:52Z",
+  "job_name": "golangci-lint",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:19:24Z"
+}

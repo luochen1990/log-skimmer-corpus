@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opentofu/opentofu",
+  "run_id": 47179041906,
+  "job_id": 144512822052,
+  "conclusion": "failure",
+  "workflow_name": "Quick Checks",
+  "created_at": "2026-12-03T18:54:19Z",
+  "job_name": "copyright---copyright",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:18:55Z"
+}

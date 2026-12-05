@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/psf/requests",
+  "run_id": 47222490192,
+  "job_id": 144668096892,
+  "conclusion": "success",
+  "workflow_name": "Type Check",
+  "created_at": "2026-12-03T22:56:10Z",
+  "job_name": "typecheck-(3.10)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:35:44Z"
+}

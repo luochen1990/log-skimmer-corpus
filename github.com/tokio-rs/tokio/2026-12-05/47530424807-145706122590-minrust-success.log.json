@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 47530424807,
+  "job_id": 145706122590,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-05T14:25:12Z",
+  "job_name": "minrust",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:15:46Z"
+}

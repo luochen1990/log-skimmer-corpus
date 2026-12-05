@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 47533065896,
+  "job_id": 145714341279,
+  "conclusion": "success",
+  "workflow_name": "Reviewers Trailer for MINOR: Rewrite FetchFromFollowerIntegrationTest from Scala to Java and move to server module",
+  "created_at": "2026-12-05T14:53:37Z",
+  "job_name": "append-trailer",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:37:23Z"
+}

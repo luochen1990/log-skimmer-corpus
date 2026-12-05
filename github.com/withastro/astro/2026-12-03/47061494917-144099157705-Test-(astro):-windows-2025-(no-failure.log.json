@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/withastro/astro",
+  "run_id": 47061494917,
+  "job_id": 144099157705,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-03T07:52:07Z",
+  "job_name": "Test-(astro):-windows-2025-(no",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:28:01Z"
+}

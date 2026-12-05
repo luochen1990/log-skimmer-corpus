@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/auto",
+  "run_id": 47407105315,
+  "job_id": 145300490340,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-04T19:19:33Z",
+  "job_name": "JDK-11",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:26:46Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/xls",
+  "run_id": 47241897562,
+  "job_id": 144747714658,
+  "conclusion": "failure",
+  "workflow_name": "Continuous Integration",
+  "created_at": "2026-12-04T01:15:58Z",
+  "job_name": "Bazel-Build-(opt)",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:16:00Z"
+}

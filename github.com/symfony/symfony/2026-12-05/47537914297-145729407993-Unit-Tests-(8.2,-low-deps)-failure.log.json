@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/symfony/symfony",
+  "run_id": 47537914297,
+  "job_id": 145729407993,
+  "conclusion": "failure",
+  "workflow_name": "Unit Tests",
+  "created_at": "2026-12-05T15:44:14Z",
+  "job_name": "Unit-Tests-(8.2,-low-deps)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:56:13Z"
+}

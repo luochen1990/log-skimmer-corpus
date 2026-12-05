@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spf13/viper",
+  "run_id": 47158854827,
+  "job_id": 144440349981,
+  "conclusion": "failure",
+  "workflow_name": "Octoslash",
+  "created_at": "2026-12-03T17:08:06Z",
+  "job_name": "Run",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:21:35Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/benchmark",
+  "run_id": 47414723558,
+  "job_id": 145327284866,
+  "conclusion": "success",
+  "workflow_name": "test-bindings",
+  "created_at": "2026-12-04T20:03:55Z",
+  "job_name": "Test-Rust-bindings-on-windows-",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:44:51Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grafana/helm-charts",
+  "run_id": 46946663864,
+  "job_id": 143696798506,
+  "conclusion": "failure",
+  "workflow_name": "Validate Pull Request",
+  "created_at": "2026-12-02T19:02:50Z",
+  "job_name": "validate",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:20:17Z"
+}

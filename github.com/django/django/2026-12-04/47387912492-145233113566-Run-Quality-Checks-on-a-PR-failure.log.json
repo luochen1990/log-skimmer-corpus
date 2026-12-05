@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/django/django",
+  "run_id": 47387912492,
+  "job_id": 145233113566,
+  "conclusion": "failure",
+  "workflow_name": "PR Quality Checks",
+  "created_at": "2026-12-04T17:31:27Z",
+  "job_name": "Run-Quality-Checks-on-a-PR",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:30:52Z"
+}

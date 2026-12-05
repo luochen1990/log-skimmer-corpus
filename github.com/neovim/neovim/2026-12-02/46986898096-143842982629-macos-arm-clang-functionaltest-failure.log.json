@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 46986898096,
+  "job_id": 143842982629,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2026-12-02T22:37:52Z",
+  "job_name": "macos-arm-clang-functionaltest",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T16:09:17Z"
+}

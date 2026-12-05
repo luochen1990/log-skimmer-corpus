@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/libuv/libuv",
+  "run_id": 46754990072,
+  "job_id": 143028029392,
+  "conclusion": "failure",
+  "workflow_name": "CI-win",
+  "created_at": "2026-12-01T21:59:57Z",
+  "job_name": "build-Visual-Studio-17-2022-x6",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:48:49Z"
+}

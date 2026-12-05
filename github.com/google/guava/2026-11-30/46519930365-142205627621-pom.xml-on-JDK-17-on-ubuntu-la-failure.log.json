@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/guava",
+  "run_id": 46519930365,
+  "job_id": 142205627621,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-11-30T21:44:45Z",
+  "job_name": "pom.xml-on-JDK-17-on-ubuntu-la",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:37:56Z"
+}

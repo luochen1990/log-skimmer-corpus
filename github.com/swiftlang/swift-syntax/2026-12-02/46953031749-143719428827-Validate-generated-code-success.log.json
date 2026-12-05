@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/swiftlang/swift-syntax",
+  "run_id": 46953031749,
+  "job_id": 143719428827,
+  "conclusion": "success",
+  "workflow_name": "Pull request",
+  "created_at": "2026-12-02T19:32:16Z",
+  "job_name": "Validate-generated-code",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:58:44Z"
+}

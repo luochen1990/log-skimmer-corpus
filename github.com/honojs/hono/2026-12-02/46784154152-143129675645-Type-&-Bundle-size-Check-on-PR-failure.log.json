@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/honojs/hono",
+  "run_id": 46784154152,
+  "job_id": 143129675645,
+  "conclusion": "failure",
+  "workflow_name": "ci",
+  "created_at": "2026-12-02T01:03:54Z",
+  "job_name": "Type-&-Bundle-size-Check-on-PR",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:23:02Z"
+}

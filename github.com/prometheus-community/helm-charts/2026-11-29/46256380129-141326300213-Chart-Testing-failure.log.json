@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prometheus-community/helm-charts",
+  "run_id": 46256380129,
+  "job_id": 141326300213,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-11-29T11:15:59Z",
+  "job_name": "Chart-Testing",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:20:53Z"
+}

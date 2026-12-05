@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 47516721301,
+  "job_id": 145663797101,
+  "conclusion": "success",
+  "workflow_name": "Loom",
+  "created_at": "2026-12-05T11:52:57Z",
+  "job_name": "loom-time-driver",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:15:47Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/coreos/rpm-ostree",
+  "run_id": 46677305607,
+  "job_id": 142760627607,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-01T15:17:30Z",
+  "job_name": "Container-build",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:25:12Z"
+}

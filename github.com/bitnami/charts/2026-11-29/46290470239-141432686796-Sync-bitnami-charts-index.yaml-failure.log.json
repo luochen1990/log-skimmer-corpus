@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitnami/charts",
+  "run_id": 46290470239,
+  "job_id": 141432686796,
+  "conclusion": "failure",
+  "workflow_name": "[Index] Sync bitnami/charts index.yaml to S3",
+  "created_at": "2026-11-29T17:35:40Z",
+  "job_name": "Sync-bitnami-charts-index.yaml",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:21:15Z"
+}

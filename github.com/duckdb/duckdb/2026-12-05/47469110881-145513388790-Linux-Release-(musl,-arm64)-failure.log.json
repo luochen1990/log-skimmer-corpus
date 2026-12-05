@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/duckdb/duckdb",
+  "run_id": 47469110881,
+  "job_id": 145513388790,
+  "conclusion": "failure",
+  "workflow_name": "Main",
+  "created_at": "2026-12-05T02:42:22Z",
+  "job_name": "Linux-Release-(musl,-arm64)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:43:34Z"
+}

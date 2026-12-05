@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/duckdb/duckdb",
+  "run_id": 47464275403,
+  "job_id": 145497123118,
+  "conclusion": "failure",
+  "workflow_name": "NightlyTests",
+  "created_at": "2026-12-05T01:54:18Z",
+  "job_name": "Forcing-async-Sinks-Sources",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:43:45Z"
+}

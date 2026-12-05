@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/benchmark",
+  "run_id": 47414723392,
+  "job_id": 145327285016,
+  "conclusion": "success",
+  "workflow_name": "bazel",
+  "created_at": "2026-12-04T20:03:55Z",
+  "job_name": "bazel.build_all",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:44:52Z"
+}

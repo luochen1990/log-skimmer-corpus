@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gin-gonic/gin",
+  "run_id": 47266257652,
+  "job_id": 144817486597,
+  "conclusion": "failure",
+  "workflow_name": "Trivy Security Scan",
+  "created_at": "2026-12-04T04:23:47Z",
+  "job_name": "Trivy-Security-Scan",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:17:24Z"
+}

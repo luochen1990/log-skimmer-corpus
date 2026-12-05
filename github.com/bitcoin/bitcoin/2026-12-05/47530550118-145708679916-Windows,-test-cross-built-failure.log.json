@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitcoin/bitcoin",
+  "run_id": 47530550118,
+  "job_id": 145708679916,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-05T14:26:33Z",
+  "job_name": "Windows,-test-cross-built",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:41:59Z"
+}

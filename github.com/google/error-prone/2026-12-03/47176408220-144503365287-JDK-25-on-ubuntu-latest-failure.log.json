@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/error-prone",
+  "run_id": 47176408220,
+  "job_id": 144503365287,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-03T18:40:15Z",
+  "job_name": "JDK-25-on-ubuntu-latest",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:25:58Z"
+}

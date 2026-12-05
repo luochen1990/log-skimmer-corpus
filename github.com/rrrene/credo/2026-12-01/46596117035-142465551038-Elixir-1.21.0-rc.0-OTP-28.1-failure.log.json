@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rrrene/credo",
+  "run_id": 46596117035,
+  "job_id": 142465551038,
+  "conclusion": "failure",
+  "workflow_name": "CI Tests",
+  "created_at": "2026-12-01T07:09:45Z",
+  "job_name": "Elixir-1.21.0-rc.0-OTP-28.1",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T16:05:27Z"
+}

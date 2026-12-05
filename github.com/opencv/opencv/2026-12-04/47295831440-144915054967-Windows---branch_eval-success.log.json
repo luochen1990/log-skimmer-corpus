@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opencv/opencv",
+  "run_id": 47295831440,
+  "job_id": 144915054967,
+  "conclusion": "success",
+  "workflow_name": "PR:5.x",
+  "created_at": "2026-12-04T08:14:41Z",
+  "job_name": "Windows---branch_eval",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:47:19Z"
+}

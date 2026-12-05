@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/uutils/coreutils",
+  "run_id": 47502337986,
+  "job_id": 145618933932,
+  "conclusion": "failure",
+  "workflow_name": "GnuComment",
+  "created_at": "2026-12-05T09:04:34Z",
+  "job_name": "post-comment",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:16:03Z"
+}

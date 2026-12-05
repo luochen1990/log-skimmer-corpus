@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grafana/loki",
+  "run_id": 47313742963,
+  "job_id": 144975373480,
+  "conclusion": "failure",
+  "workflow_name": "Claude Code",
+  "created_at": "2026-12-04T10:12:38Z",
+  "job_name": "claude",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:18:40Z"
+}

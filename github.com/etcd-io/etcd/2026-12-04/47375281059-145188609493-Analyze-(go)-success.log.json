@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/etcd-io/etcd",
+  "run_id": 47375281059,
+  "job_id": 145188609493,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2026-12-04T16:22:53Z",
+  "job_name": "Analyze-(go)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:17:12Z"
+}

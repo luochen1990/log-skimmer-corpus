@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/curl/curl",
+  "run_id": 47482804118,
+  "job_id": 145557454380,
+  "conclusion": "failure",
+  "workflow_name": "URLs",
+  "created_at": "2026-12-05T05:14:35Z",
+  "job_name": "linkcheck",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:48:04Z"
+}

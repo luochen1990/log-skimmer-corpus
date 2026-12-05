@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/puma/puma",
+  "run_id": 47477422283,
+  "job_id": 145540092304,
+  "conclusion": "success",
+  "workflow_name": "Perf",
+  "created_at": "2026-12-05T04:12:53Z",
+  "job_name": "duel---Duel",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:53:20Z"
+}

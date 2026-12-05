@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 47534763308,
+  "job_id": 145719607247,
+  "conclusion": "success",
+  "workflow_name": "Backports CI",
+  "created_at": "2026-12-05T15:11:35Z",
+  "job_name": "check_backports-(3.5,-CPPFLAGS",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:49:25Z"
+}

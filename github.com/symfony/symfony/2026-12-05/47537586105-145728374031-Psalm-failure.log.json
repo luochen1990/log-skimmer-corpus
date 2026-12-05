@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/symfony/symfony",
+  "run_id": 47537586105,
+  "job_id": 145728374031,
+  "conclusion": "failure",
+  "workflow_name": "Static Analysis",
+  "created_at": "2026-12-05T15:40:45Z",
+  "job_name": "Psalm",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:56:15Z"
+}

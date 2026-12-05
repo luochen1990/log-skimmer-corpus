@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/scikit-learn/scikit-learn",
+  "run_id": 47424787823,
+  "job_id": 145362333013,
+  "conclusion": "failure",
+  "workflow_name": "CircleCI artifacts redirector",
+  "created_at": "2026-12-04T21:03:26Z",
+  "job_name": "Run-CircleCI-artifacts-redirec",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:36:58Z"
+}

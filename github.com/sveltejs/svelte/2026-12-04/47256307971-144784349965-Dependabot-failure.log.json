@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sveltejs/svelte",
+  "run_id": 47256307971,
+  "job_id": 144784349965,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /. for cross-spawn - Update #1754518091",
+  "created_at": "2026-12-04T03:03:44Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:25:30Z"
+}

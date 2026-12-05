@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/containers/podman",
+  "run_id": 47369052247,
+  "job_id": 145175402675,
+  "conclusion": "failure",
+  "workflow_name": "ci",
+  "created_at": "2026-12-04T15:49:23Z",
+  "job_name": "compose_v2--rootless-fedora-cu",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-05T16:24:04Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-boot",
+  "run_id": 46704027809,
+  "job_id": 142845063981,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-01T17:30:55Z",
+  "job_name": "Windows-|-Java-27",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:39:44Z"
+}

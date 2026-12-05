@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/alacritty/alacritty",
+  "run_id": 47129411455,
+  "job_id": 144334676299,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-03T14:40:39Z",
+  "job_name": "check-macos-x86_64",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:10:37Z"
+}

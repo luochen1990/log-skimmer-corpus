@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pnpm/pnpm",
+  "run_id": 47468466450,
+  "job_id": 145510986410,
+  "conclusion": "failure",
+  "workflow_name": "Pacquet Integrated-Benchmark Comment",
+  "created_at": "2026-12-05T02:35:42Z",
+  "job_name": "Post-benchmark-comment",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:24:20Z"
+}

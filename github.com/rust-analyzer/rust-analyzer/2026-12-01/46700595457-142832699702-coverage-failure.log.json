@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rust-analyzer/rust-analyzer",
+  "run_id": 46700595457,
+  "job_id": 142832699702,
+  "conclusion": "failure",
+  "workflow_name": "Coverage",
+  "created_at": "2026-12-01T17:13:27Z",
+  "job_name": "coverage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:13:09Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/cabal",
+  "run_id": 47453584152,
+  "job_id": 145463045768,
+  "conclusion": "failure",
+  "workflow_name": "Build and release",
+  "created_at": "2026-12-05T00:20:03Z",
+  "job_name": "release-workflow---Test-FreeBS",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T16:02:46Z"
+}

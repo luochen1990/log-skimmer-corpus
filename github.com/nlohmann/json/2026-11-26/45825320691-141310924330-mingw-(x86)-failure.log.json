@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nlohmann/json",
+  "run_id": 45825320691,
+  "job_id": 141310924330,
+  "conclusion": "failure",
+  "workflow_name": "Windows",
+  "created_at": "2026-11-26T13:02:45Z",
+  "job_name": "mingw-(x86)",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:46:04Z"
+}

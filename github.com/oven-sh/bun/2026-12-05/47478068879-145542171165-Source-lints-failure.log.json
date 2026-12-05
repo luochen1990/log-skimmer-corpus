@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/oven-sh/bun",
+  "run_id": 47478068879,
+  "job_id": 145542171165,
+  "conclusion": "failure",
+  "workflow_name": "source-lints",
+  "created_at": "2026-12-05T04:19:58Z",
+  "job_name": "Source-lints",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:59:57Z"
+}

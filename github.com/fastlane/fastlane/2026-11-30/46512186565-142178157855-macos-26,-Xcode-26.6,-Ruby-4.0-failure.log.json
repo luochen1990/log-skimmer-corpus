@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastlane/fastlane",
+  "run_id": 46512186565,
+  "job_id": 142178157855,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-11-30T21:00:56Z",
+  "job_name": "macos-26,-Xcode-26.6,-Ruby-4.0",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:52:27Z"
+}

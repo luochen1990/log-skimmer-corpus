@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prettier/prettier",
+  "run_id": 46873190246,
+  "job_id": 143432474574,
+  "conclusion": "failure",
+  "workflow_name": "Dependency Review",
+  "created_at": "2026-12-02T11:38:26Z",
+  "job_name": "dependency-review",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:29:22Z"
+}

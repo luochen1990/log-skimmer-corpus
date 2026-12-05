@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/hyperium/hyper",
+  "run_id": 46731371114,
+  "job_id": 142943330774,
+  "conclusion": "failure",
+  "workflow_name": "Benchmark",
+  "created_at": "2026-12-01T19:53:00Z",
+  "job_name": "Benchmark-(end_to_end)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:11:17Z"
+}

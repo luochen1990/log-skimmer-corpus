@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/stylelint/stylelint",
+  "run_id": 46788158390,
+  "job_id": 143143416357,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-02T01:33:26Z",
+  "job_name": "test---Test-on-Node.js-26-and-",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-05T15:30:31Z"
+}
