@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/curl/curl",
+  "run_id": 48885798960,
+  "job_id": 150339367511,
+  "conclusion": "failure",
+  "workflow_name": "CodeQL",
+  "created_at": "2026-12-11T22:06:42Z",
+  "job_name": "C-(Windows)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:46:26Z"
+}

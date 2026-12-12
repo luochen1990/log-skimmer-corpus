@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/caddyserver/caddy",
+  "run_id": 48850231414,
+  "job_id": 150213370533,
+  "conclusion": "failure",
+  "workflow_name": "Lint",
+  "created_at": "2026-12-11T18:42:25Z",
+  "job_name": "govulncheck",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:14:44Z"
+}

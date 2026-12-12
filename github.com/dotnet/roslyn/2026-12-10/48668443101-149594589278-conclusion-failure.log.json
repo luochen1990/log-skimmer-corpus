@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/roslyn",
+  "run_id": 48668443101,
+  "job_id": 149594589278,
+  "conclusion": "failure",
+  "workflow_name": "Build Failure Analysis",
+  "created_at": "2026-12-10T23:02:25Z",
+  "job_name": "conclusion",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:49:30Z"
+}

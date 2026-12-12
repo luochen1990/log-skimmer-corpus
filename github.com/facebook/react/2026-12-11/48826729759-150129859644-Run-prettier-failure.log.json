@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 48826729759,
+  "job_id": 150129859644,
+  "conclusion": "failure",
+  "workflow_name": "(Shared) Lint",
+  "created_at": "2026-12-11T16:35:47Z",
+  "job_name": "Run-prettier",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:21:22Z"
+}

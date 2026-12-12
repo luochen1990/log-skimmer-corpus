@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cli/cli",
+  "run_id": 48844999815,
+  "job_id": 150194846377,
+  "conclusion": "failure",
+  "workflow_name": "Lint",
+  "created_at": "2026-12-11T18:13:56Z",
+  "job_name": "govulncheck",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:15:15Z"
+}

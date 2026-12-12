@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/libuv/libuv",
+  "run_id": 48662502532,
+  "job_id": 149566845536,
+  "conclusion": "failure",
+  "workflow_name": "CI-unix",
+  "created_at": "2026-12-10T22:27:14Z",
+  "job_name": "build-cross-qemu-aarch64",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:46:50Z"
+}

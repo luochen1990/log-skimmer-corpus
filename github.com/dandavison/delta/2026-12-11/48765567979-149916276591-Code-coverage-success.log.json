@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dandavison/delta",
+  "run_id": 48765567979,
+  "job_id": 149916276591,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-11T10:38:27Z",
+  "job_name": "Code-coverage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:09:55Z"
+}

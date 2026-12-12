@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/googletest",
+  "run_id": 46195329124,
+  "job_id": 141135108961,
+  "conclusion": "failure",
+  "workflow_name": "Tests",
+  "created_at": "2026-11-28T22:10:45Z",
+  "job_name": "macOS-Xcode-CMake---Test",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:43:02Z"
+}

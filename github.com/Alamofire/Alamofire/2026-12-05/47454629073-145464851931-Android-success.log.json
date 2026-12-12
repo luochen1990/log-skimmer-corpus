@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/Alamofire/Alamofire",
+  "run_id": 47454629073,
+  "job_id": 145464851931,
+  "conclusion": "success",
+  "workflow_name": "Alamofire CI",
+  "created_at": "2026-12-05T00:28:36Z",
+  "job_name": "Android",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:55:16Z"
+}

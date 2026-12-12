@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/Homebrew/brew",
+  "run_id": 48827398213,
+  "job_id": 150137785310,
+  "conclusion": "failure",
+  "workflow_name": "Documentation",
+  "created_at": "2026-12-11T16:39:24Z",
+  "job_name": "deploy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:50:02Z"
+}

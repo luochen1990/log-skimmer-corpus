@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 48910442307,
+  "job_id": 150424152881,
+  "conclusion": "failure",
+  "workflow_name": "windows-2025",
+  "created_at": "2026-12-12T01:05:28Z",
+  "job_name": "run-(graphdriver,-external)---",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:18:54Z"
+}

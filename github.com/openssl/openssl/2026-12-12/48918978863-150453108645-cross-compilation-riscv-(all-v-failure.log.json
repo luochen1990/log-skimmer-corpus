@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 48918978863,
+  "job_id": 150453108645,
+  "conclusion": "failure",
+  "workflow_name": "ci-dispatch pr=34062 head=c71a3020b41975e7134d2431473939aacc1f5777 check_run_id=150453065733",
+  "created_at": "2026-12-12T02:24:31Z",
+  "job_name": "cross-compilation-riscv-(all-v",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:47:05Z"
+}

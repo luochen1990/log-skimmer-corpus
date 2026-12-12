@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grpc/grpc-go",
+  "run_id": 48754495526,
+  "job_id": 149878343976,
+  "conclusion": "failure",
+  "workflow_name": "govulncheck",
+  "created_at": "2026-12-11T09:29:06Z",
+  "job_name": "govulncheck-(.-gcp-observabili",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:17:37Z"
+}

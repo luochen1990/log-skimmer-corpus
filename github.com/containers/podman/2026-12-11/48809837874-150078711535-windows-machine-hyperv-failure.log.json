@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/containers/podman",
+  "run_id": 48809837874,
+  "job_id": 150078711535,
+  "conclusion": "failure",
+  "workflow_name": "ci",
+  "created_at": "2026-12-11T15:07:02Z",
+  "job_name": "windows-machine-hyperv",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:23:08Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 48941803773,
+  "job_id": 150528333339,
+  "conclusion": "failure",
+  "workflow_name": "check-test",
+  "created_at": "2026-12-12T06:29:22Z",
+  "job_name": "unit-(windows)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:21:08Z"
+}

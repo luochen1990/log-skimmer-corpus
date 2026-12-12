@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 48368007752,
+  "job_id": 148532369002,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-09T17:57:44Z",
+  "job_name": "fmt",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:14:10Z"
+}

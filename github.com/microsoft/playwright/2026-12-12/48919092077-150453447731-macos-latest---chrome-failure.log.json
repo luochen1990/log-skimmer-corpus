@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/microsoft/playwright",
+  "run_id": 48919092077,
+  "job_id": 150453447731,
+  "conclusion": "failure",
+  "workflow_name": "PR: tests MCP",
+  "created_at": "2026-12-12T02:25:36Z",
+  "job_name": "macos-latest---chrome",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:23:19Z"
+}

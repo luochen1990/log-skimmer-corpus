@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mockito/mockito",
+  "run_id": 46747069930,
+  "job_id": 142999638931,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-01T21:16:48Z",
+  "job_name": "java-(11,-mock-maker-default,-",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:36:31Z"
+}

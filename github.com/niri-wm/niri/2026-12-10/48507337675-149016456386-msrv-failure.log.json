@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/niri-wm/niri",
+  "run_id": 48507337675,
+  "job_id": 149016456386,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T08:43:33Z",
+  "job_name": "msrv",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:10:28Z"
+}

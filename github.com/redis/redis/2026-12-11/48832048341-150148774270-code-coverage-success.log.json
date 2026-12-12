@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/redis/redis",
+  "run_id": 48832048341,
+  "job_id": 150148774270,
+  "conclusion": "success",
+  "workflow_name": "Codecov",
+  "created_at": "2026-12-11T17:04:03Z",
+  "job_name": "code-coverage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:48:11Z"
+}

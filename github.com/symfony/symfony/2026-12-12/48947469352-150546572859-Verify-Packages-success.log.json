@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/symfony/symfony",
+  "run_id": 48947469352,
+  "job_id": 150546572859,
+  "conclusion": "success",
+  "workflow_name": "Verify Packages",
+  "created_at": "2026-12-12T07:32:21Z",
+  "job_name": "Verify-Packages",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:54:34Z"
+}

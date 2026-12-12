@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prettier/prettier",
+  "run_id": 48921833287,
+  "job_id": 150462669143,
+  "conclusion": "failure",
+  "workflow_name": "Dev Package Test",
+  "created_at": "2026-12-12T02:52:58Z",
+  "job_name": "Test-with-yarn",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:28:22Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/puma/puma",
+  "run_id": 48886836301,
+  "job_id": 150342760524,
+  "conclusion": "failure",
+  "workflow_name": "TLA+",
+  "created_at": "2026-12-11T22:13:00Z",
+  "job_name": "ThreadPool-model-(tlc)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:51:25Z"
+}

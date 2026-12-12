@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fmtlib/fmt",
+  "run_id": 47759009405,
+  "job_id": 149416242583,
+  "conclusion": "failure",
+  "workflow_name": "lint",
+  "created_at": "2026-12-07T05:48:25Z",
+  "job_name": "cmake-format",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:42:03Z"
+}

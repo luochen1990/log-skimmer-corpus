@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 48150311832,
+  "job_id": 147787453994,
+  "conclusion": "failure",
+  "workflow_name": "Release",
+  "created_at": "2026-12-08T20:08:39Z",
+  "job_name": "build-(aarch64-linux)---extend",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:13:55Z"
+}

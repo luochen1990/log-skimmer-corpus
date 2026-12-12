@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rollup/rollup",
+  "run_id": 48737340485,
+  "job_id": 149820882799,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-11T07:33:44Z",
+  "job_name": "Coverage-and-Additional-Tests",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:24:01Z"
+}

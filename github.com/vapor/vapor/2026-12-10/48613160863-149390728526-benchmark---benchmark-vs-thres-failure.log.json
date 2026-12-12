@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vapor/vapor",
+  "run_id": 48613160863,
+  "job_id": 149390728526,
+  "conclusion": "failure",
+  "workflow_name": "benchmark",
+  "created_at": "2026-12-10T18:11:08Z",
+  "job_name": "benchmark---benchmark-vs-thres",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:57:09Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/BurntSushi/ripgrep",
+  "run_id": 48687911372,
+  "job_id": 149655432377,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-11T01:10:19Z",
+  "job_name": "rustfmt",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:09:01Z"
+}

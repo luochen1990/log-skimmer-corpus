@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 48920248301,
+  "job_id": 150457380636,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for KAFKA-21590: Start RoundRobinPartitioner from a random partition",
+  "created_at": "2026-12-12T02:36:59Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:34:59Z"
+}

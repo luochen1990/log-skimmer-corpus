@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 48910615830,
+  "job_id": 150424738714,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /fixtures/expiration for css-what - Update #1782001248",
+  "created_at": "2026-12-12T01:07:00Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:21:07Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastlane/fastlane",
+  "run_id": 48629209762,
+  "job_id": 149454136298,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T19:31:49Z",
+  "job_name": "Lint-source-code",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:50:35Z"
+}

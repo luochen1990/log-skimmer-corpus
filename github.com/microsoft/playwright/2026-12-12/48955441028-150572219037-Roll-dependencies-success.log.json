@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/microsoft/playwright",
+  "run_id": 48955441028,
+  "job_id": 150572219037,
+  "conclusion": "success",
+  "workflow_name": "Daily: bump npm dependencies with advisories PR",
+  "created_at": "2026-12-12T09:01:57Z",
+  "job_name": "Roll-dependencies",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:23:23Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/googletest",
+  "run_id": 47025406373,
+  "job_id": 143976956676,
+  "conclusion": "failure",
+  "workflow_name": "Tests",
+  "created_at": "2026-12-03T03:09:07Z",
+  "job_name": "macOS-Xcode-Bazel---(c++17,-ab",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:42:58Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastapi/fastapi",
+  "run_id": 48914897213,
+  "job_id": 150439298054,
+  "conclusion": "success",
+  "workflow_name": "Deploy Docs",
+  "created_at": "2026-12-12T01:45:37Z",
+  "job_name": "deploy-docs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:29:49Z"
+}

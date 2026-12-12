@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/ant-design/ant-design",
+  "run_id": 48940618496,
+  "job_id": 150525062618,
+  "conclusion": "failure",
+  "workflow_name": "📦 Size Limit",
+  "created_at": "2026-12-12T06:16:01Z",
+  "job_name": "size",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:21:50Z"
+}

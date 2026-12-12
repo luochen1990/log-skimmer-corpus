@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/withastro/astro",
+  "run_id": 48942569046,
+  "job_id": 150530787233,
+  "conclusion": "success",
+  "workflow_name": "Factory preview release",
+  "created_at": "2026-12-12T06:37:45Z",
+  "job_name": "Build-&-publish-preview",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:27:28Z"
+}

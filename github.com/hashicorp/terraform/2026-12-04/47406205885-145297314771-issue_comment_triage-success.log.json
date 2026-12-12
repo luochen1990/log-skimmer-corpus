@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/hashicorp/terraform",
+  "run_id": 47406205885,
+  "job_id": 145297314771,
+  "conclusion": "success",
+  "workflow_name": "Issue Comment Created Triage",
+  "created_at": "2026-12-04T19:14:25Z",
+  "job_name": "issue_comment_triage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:17:58Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/auto",
+  "run_id": 48654137945,
+  "job_id": 149537222783,
+  "conclusion": "success",
+  "workflow_name": "maven in /factory - Update #1777962489",
+  "created_at": "2026-12-10T21:41:15Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:25:19Z"
+}

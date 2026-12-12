@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/runtime",
+  "run_id": 48889229441,
+  "job_id": 150351099066,
+  "conclusion": "failure",
+  "workflow_name": "Format jit codebase",
+  "created_at": "2026-12-11T22:28:04Z",
+  "job_name": "Format-jit-codebase-windows",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:49:45Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/meta/buck2",
+  "run_id": 48908699999,
+  "job_id": 150420774642,
+  "conclusion": "failure",
+  "workflow_name": "Build and test",
+  "created_at": "2026-12-12T00:50:38Z",
+  "job_name": "lint-(windows)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:16:46Z"
+}

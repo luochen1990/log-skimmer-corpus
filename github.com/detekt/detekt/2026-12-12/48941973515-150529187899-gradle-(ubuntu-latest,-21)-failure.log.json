@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/detekt/detekt",
+  "run_id": 48941973515,
+  "job_id": 150529187899,
+  "conclusion": "failure",
+  "workflow_name": "Pre Merge Checks",
+  "created_at": "2026-12-12T06:31:06Z",
+  "job_name": "gradle-(ubuntu-latest,-21)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:39:00Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/JetBrains/Exposed",
+  "run_id": 48500707983,
+  "job_id": 148994014124,
+  "conclusion": "failure",
+  "workflow_name": "Pull Request Title Validation",
+  "created_at": "2026-12-10T08:01:13Z",
+  "job_name": "validate-PR-title",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:38:39Z"
+}

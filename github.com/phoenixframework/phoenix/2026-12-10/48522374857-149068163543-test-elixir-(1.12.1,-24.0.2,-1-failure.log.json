@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phoenixframework/phoenix",
+  "run_id": 48522374857,
+  "job_id": 149068163543,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T10:11:24Z",
+  "job_name": "test-elixir-(1.12.1,-24.0.2,-1",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:02:53Z"
+}

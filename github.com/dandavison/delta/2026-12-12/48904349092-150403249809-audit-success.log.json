@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dandavison/delta",
+  "run_id": 48904349092,
+  "job_id": 150403249809,
+  "conclusion": "success",
+  "workflow_name": "Security audit",
+  "created_at": "2026-12-12T00:15:17Z",
+  "job_name": "audit",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:09:53Z"
+}

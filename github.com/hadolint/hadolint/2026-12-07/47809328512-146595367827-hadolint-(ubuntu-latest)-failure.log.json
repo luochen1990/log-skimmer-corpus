@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/hadolint/hadolint",
+  "run_id": 47809328512,
+  "job_id": 146595367827,
+  "conclusion": "failure",
+  "workflow_name": "Haskell Tests",
+  "created_at": "2026-12-07T11:21:45Z",
+  "job_name": "hadolint-(ubuntu-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:00:38Z"
+}

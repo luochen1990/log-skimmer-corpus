@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/elixir-lang/elixir",
+  "run_id": 46756479069,
+  "job_id": 143033294730,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-01T22:08:08Z",
+  "job_name": "Windows-Server-2022,-OTP-27.3",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:04:20Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/Homebrew/brew",
+  "run_id": 48791957049,
+  "job_id": 150007079346,
+  "conclusion": "failure",
+  "workflow_name": "Update Sigstore trusted root",
+  "created_at": "2026-12-11T13:26:02Z",
+  "job_name": "trusted-root",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:50:10Z"
+}

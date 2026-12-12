@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 48864401550,
+  "job_id": 150263634207,
+  "conclusion": "failure",
+  "workflow_name": "Fuzz-checker CI",
+  "created_at": "2026-12-11T20:01:32Z",
+  "job_name": "fuzz-checker-(AFL,-enable-fuzz",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:47:19Z"
+}

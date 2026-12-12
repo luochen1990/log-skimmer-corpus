@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/curl/curl",
+  "run_id": 48885799025,
+  "job_id": 150339143642,
+  "conclusion": "failure",
+  "workflow_name": "dist",
+  "created_at": "2026-12-11T22:06:42Z",
+  "job_name": "CM-integration-windows-2022",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:46:20Z"
+}

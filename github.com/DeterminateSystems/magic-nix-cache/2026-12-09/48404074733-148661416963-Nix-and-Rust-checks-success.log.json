@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/DeterminateSystems/magic-nix-cache",
+  "run_id": 48404074733,
+  "job_id": 148661416963,
+  "conclusion": "success",
+  "workflow_name": "Run checks and integration test",
+  "created_at": "2026-12-09T21:00:12Z",
+  "job_name": "Nix-and-Rust-checks",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:12:08Z"
+}

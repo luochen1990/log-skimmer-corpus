@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rhysd/actionlint",
+  "run_id": 46597476424,
+  "job_id": 142470108144,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-01T07:19:59Z",
+  "job_name": "Dockerfile",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:20:07Z"
+}

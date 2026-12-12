@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/zigtools/zls",
+  "run_id": 48551778362,
+  "job_id": 149170391963,
+  "conclusion": "success",
+  "workflow_name": "Deploy release artifacts",
+  "created_at": "2026-12-10T13:01:46Z",
+  "job_name": "deploy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:57:57Z"
+}

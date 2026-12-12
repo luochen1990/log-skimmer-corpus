@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mockito/mockito",
+  "run_id": 48139603354,
+  "job_id": 147737317505,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-08T19:13:59Z",
+  "job_name": "graalvm",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:37:00Z"
+}

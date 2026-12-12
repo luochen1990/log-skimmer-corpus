@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sebastianbergmann/phpunit",
+  "run_id": 48931439407,
+  "job_id": 150494423201,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-12T04:34:08Z",
+  "job_name": "Coding-Guidelines",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:54:09Z"
+}

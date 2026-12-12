@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 48789542834,
+  "job_id": 149998630874,
+  "conclusion": "failure",
+  "workflow_name": "Pull Request Security Audit",
+  "created_at": "2026-12-11T13:11:20Z",
+  "job_name": "cargo-deny",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:14:04Z"
+}

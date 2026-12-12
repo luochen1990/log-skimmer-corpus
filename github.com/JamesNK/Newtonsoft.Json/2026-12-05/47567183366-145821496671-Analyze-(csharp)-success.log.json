@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/JamesNK/Newtonsoft.Json",
+  "run_id": 47567183366,
+  "job_id": 145821496671,
+  "conclusion": "success",
+  "workflow_name": "CodeQL Advanced",
+  "created_at": "2026-12-05T20:44:38Z",
+  "job_name": "Analyze-(csharp)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:48:47Z"
+}

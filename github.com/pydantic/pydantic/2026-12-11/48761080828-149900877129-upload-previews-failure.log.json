@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pydantic/pydantic",
+  "run_id": 48761080828,
+  "job_id": 149900877129,
+  "conclusion": "failure",
+  "workflow_name": "Upload previews",
+  "created_at": "2026-12-11T10:10:20Z",
+  "job_name": "upload-previews",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:33:23Z"
+}

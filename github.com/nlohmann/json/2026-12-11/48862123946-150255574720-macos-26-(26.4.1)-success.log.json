@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nlohmann/json",
+  "run_id": 48862123946,
+  "job_id": 150255574720,
+  "conclusion": "success",
+  "workflow_name": "macOS",
+  "created_at": "2026-12-11T19:48:40Z",
+  "job_name": "macos-26-(26.4.1)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:44:16Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pydantic/pydantic",
+  "run_id": 48863032991,
+  "job_id": 150258801236,
+  "conclusion": "success",
+  "workflow_name": "backport",
+  "created_at": "2026-12-11T19:53:50Z",
+  "job_name": "plan",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:33:35Z"
+}

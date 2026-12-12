@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 48954256652,
+  "job_id": 150568420623,
+  "conclusion": "success",
+  "workflow_name": "Pull Request",
+  "created_at": "2026-12-12T08:48:45Z",
+  "job_name": "find-pr",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:35:04Z"
+}

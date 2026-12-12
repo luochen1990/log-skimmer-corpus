@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitnami/charts",
+  "run_id": 48958635071,
+  "job_id": 150582418686,
+  "conclusion": "success",
+  "workflow_name": "[Index] Generate the full bitnami/charts index.yaml",
+  "created_at": "2026-12-12T09:36:52Z",
+  "job_name": "Get",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:20:32Z"
+}

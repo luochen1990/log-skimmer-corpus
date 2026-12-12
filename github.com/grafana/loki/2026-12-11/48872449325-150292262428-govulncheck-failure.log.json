@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grafana/loki",
+  "run_id": 48872449325,
+  "job_id": 150292262428,
+  "conclusion": "failure",
+  "workflow_name": "govulncheck",
+  "created_at": "2026-12-11T20:47:17Z",
+  "job_name": "govulncheck",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:17:13Z"
+}

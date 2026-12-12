@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/hadolint/hadolint",
+  "run_id": 48055597882,
+  "job_id": 147440168521,
+  "conclusion": "failure",
+  "workflow_name": "Third Party Notices Update",
+  "created_at": "2026-12-08T12:02:35Z",
+  "job_name": "third_party_notices_update",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:00:30Z"
+}

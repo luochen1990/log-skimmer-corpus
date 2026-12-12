@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-boot",
+  "run_id": 48699139541,
+  "job_id": 149693986178,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /antora for minimatch - Update #1778721142",
+  "created_at": "2026-12-11T02:34:06Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:37:06Z"
+}

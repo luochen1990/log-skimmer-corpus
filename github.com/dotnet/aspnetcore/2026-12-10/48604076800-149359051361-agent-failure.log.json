@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/aspnetcore",
+  "run_id": 48604076800,
+  "job_id": 149359051361,
+  "conclusion": "failure",
+  "workflow_name": "PR Documentation Check #71074",
+  "created_at": "2026-12-10T17:26:02Z",
+  "job_name": "agent",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:48:58Z"
+}

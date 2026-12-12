@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/starship/starship",
+  "run_id": 48929352587,
+  "job_id": 150487516779,
+  "conclusion": "success",
+  "workflow_name": "Spell Check",
+  "created_at": "2026-12-12T04:11:48Z",
+  "job_name": "Spell-Check-with-Typos",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:13:49Z"
+}

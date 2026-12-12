@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/meta/buck2",
+  "run_id": 48939094796,
+  "job_id": 150519464632,
+  "conclusion": "failure",
+  "workflow_name": "Build and test",
+  "created_at": "2026-12-12T05:59:07Z",
+  "job_name": "lint-(macos)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:16:35Z"
+}

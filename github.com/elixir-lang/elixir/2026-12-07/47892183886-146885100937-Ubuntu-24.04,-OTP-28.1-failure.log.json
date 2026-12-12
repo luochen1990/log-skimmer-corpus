@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/elixir-lang/elixir",
+  "run_id": 47892183886,
+  "job_id": 146885100937,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-07T18:34:15Z",
+  "job_name": "Ubuntu-24.04,-OTP-28.1",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:04:07Z"
+}

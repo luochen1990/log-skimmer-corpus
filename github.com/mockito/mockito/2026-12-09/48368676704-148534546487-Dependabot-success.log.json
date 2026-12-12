@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mockito/mockito",
+  "run_id": 48368676704,
+  "job_id": 148534546487,
+  "conclusion": "success",
+  "workflow_name": "github_actions in /. - Update #1774187063",
+  "created_at": "2026-12-09T18:01:00Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:36:57Z"
+}

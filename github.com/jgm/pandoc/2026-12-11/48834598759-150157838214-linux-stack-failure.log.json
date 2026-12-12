@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/jgm/pandoc",
+  "run_id": 48834598759,
+  "job_id": 150157838214,
+  "conclusion": "failure",
+  "workflow_name": "CI tests",
+  "created_at": "2026-12-11T17:17:34Z",
+  "job_name": "linux-stack",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:01:49Z"
+}

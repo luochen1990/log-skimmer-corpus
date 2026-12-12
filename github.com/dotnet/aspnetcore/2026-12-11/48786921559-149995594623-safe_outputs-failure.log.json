@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/aspnetcore",
+  "run_id": 48786921559,
+  "job_id": 149995594623,
+  "conclusion": "failure",
+  "workflow_name": "ASP.NET Core Scoped PR Attention Pulse",
+  "created_at": "2026-12-11T12:55:15Z",
+  "job_name": "safe_outputs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:48:55Z"
+}

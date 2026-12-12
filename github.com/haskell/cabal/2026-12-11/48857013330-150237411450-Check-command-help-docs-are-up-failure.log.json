@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/cabal",
+  "run_id": 48857013330,
+  "job_id": 150237411450,
+  "conclusion": "failure",
+  "workflow_name": "Command help docs",
+  "created_at": "2026-12-11T19:19:51Z",
+  "job_name": "Check-command-help-docs-are-up",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:00:54Z"
+}

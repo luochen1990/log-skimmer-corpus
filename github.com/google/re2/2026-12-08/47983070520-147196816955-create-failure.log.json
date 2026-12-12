@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/re2",
+  "run_id": 47983070520,
+  "job_id": 147196816955,
+  "conclusion": "failure",
+  "workflow_name": "Release",
+  "created_at": "2026-12-08T03:59:45Z",
+  "job_name": "create",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:14:53Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phoenixframework/phoenix",
+  "run_id": 48522300856,
+  "job_id": 149067909626,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T10:10:58Z",
+  "job_name": "mix-test-(OTP-25.3.2.21-|-Elix",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:02:59Z"
+}

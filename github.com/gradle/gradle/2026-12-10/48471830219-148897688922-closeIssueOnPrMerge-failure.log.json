@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gradle/gradle",
+  "run_id": 48471830219,
+  "job_id": 148897688922,
+  "conclusion": "failure",
+  "workflow_name": "Close linked issues when PR merged into release",
+  "created_at": "2026-12-10T04:25:24Z",
+  "job_name": "closeIssueOnPrMerge",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:36:20Z"
+}

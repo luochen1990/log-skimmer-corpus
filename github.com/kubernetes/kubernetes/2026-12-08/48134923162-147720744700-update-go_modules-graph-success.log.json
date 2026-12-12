@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/kubernetes/kubernetes",
+  "run_id": 48134923162,
+  "job_id": 147720744700,
+  "conclusion": "success",
+  "workflow_name": "Graph Update: go_modules in /., /hack/tools/instrumentation, /staging/src/k8s.io/api, /staging/src/k8s.io/apiextensions-api, /staging/src/k8s.io/apiextensions-apiserver, /staging/src/k8s.io/apimachinery, /staging/src/k8s.io/apiserver, /staging/src/k8s.io/cli-runtime, /staging/src/k8s.io/client-go, /staging/src/k8s.io/cloud-provider, /staging/src/k8s.io/cluster-bootstrap, /staging/src/k8s.io/code-generator, /staging/src/k8s.io/code-generator/examples, /staging/src/k8s.io/component-base, /staging/src/k8s.i...",
+  "created_at": "2026-12-08T18:50:08Z",
+  "job_name": "update-go_modules-graph",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:18:38Z"
+}

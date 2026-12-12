@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pandas-dev/pandas",
+  "run_id": 48941965144,
+  "job_id": 150528826837,
+  "conclusion": "failure",
+  "workflow_name": "Unit Tests",
+  "created_at": "2026-12-12T06:31:01Z",
+  "job_name": "Pyarrow-Nightly",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:31:44Z"
+}

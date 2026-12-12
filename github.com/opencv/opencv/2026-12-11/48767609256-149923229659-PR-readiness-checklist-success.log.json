@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opencv/opencv",
+  "run_id": 48767609256,
+  "job_id": 149923229659,
+  "conclusion": "success",
+  "workflow_name": "PR:5.x checklist",
+  "created_at": "2026-12-11T10:51:20Z",
+  "job_name": "PR-readiness-checklist",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:44:50Z"
+}

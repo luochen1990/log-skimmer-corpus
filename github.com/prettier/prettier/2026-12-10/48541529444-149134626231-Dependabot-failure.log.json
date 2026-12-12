@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prettier/prettier",
+  "run_id": 48541529444,
+  "job_id": 149134626231,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /., /website for css-what, css-what, css-what, glob, glob, katex, minimatch, minimatch, serialize-javascript, serialize-javascript, serialize-javascript, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tar, tinypool, tinypool, uuid, websocket-driver, websocket-driver, websocket-driver, websocket-driver, websocket-driver, web...",
+  "created_at": "2026-12-10T12:02:58Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:28:38Z"
+}

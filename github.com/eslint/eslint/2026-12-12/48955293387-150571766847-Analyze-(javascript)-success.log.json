@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/eslint/eslint",
+  "run_id": 48955293387,
+  "job_id": 150571766847,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2026-12-12T09:00:27Z",
+  "job_name": "Analyze-(javascript)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:28:19Z"
+}

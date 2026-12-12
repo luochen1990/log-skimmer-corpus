@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/golangci/golangci-lint",
+  "run_id": 48407728796,
+  "job_id": 148674513493,
+  "conclusion": "success",
+  "workflow_name": "Checks",
+  "created_at": "2026-12-09T21:19:08Z",
+  "job_name": "Zizmor",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:17:04Z"
+}

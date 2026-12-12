@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitnami/charts",
+  "run_id": 48960046830,
+  "job_id": 150586900643,
+  "conclusion": "failure",
+  "workflow_name": "[Index] Monitor remote index.yaml",
+  "created_at": "2026-12-12T09:52:27Z",
+  "job_name": "Compare-the-index.yaml-checksu",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:20:21Z"
+}

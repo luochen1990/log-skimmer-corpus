@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/composer/composer",
+  "run_id": 48245227653,
+  "job_id": 148101929104,
+  "conclusion": "failure",
+  "workflow_name": "PHP Lint",
+  "created_at": "2026-12-09T06:37:36Z",
+  "job_name": "Lint-(7.2)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:52:17Z"
+}

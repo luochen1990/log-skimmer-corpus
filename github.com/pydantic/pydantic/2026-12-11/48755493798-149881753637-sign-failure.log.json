@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pydantic/pydantic",
+  "run_id": 48755493798,
+  "job_id": 149881753637,
+  "conclusion": "failure",
+  "workflow_name": "test Windows signing",
+  "created_at": "2026-12-11T09:35:19Z",
+  "job_name": "sign",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:33:25Z"
+}

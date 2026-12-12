@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/microsoft/TypeScript",
+  "run_id": 48659030566,
+  "job_id": 149554611424,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T22:07:55Z",
+  "job_name": "format",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:22:49Z"
+}

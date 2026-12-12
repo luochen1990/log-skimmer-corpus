@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/scikit-learn/scikit-learn",
+  "run_id": 48920524221,
+  "job_id": 150458554243,
+  "conclusion": "failure",
+  "workflow_name": "Unit tests",
+  "created_at": "2026-12-12T02:39:48Z",
+  "job_name": "Linux-x86-64-pylatest_pip_scip",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:34:36Z"
+}

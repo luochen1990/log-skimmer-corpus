@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nix-community/home-manager",
+  "run_id": 47516964680,
+  "job_id": 145664585035,
+  "conclusion": "failure",
+  "workflow_name": "Test",
+  "created_at": "2026-12-05T11:55:53Z",
+  "job_name": "tests-(ubuntu-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:59:02Z"
+}

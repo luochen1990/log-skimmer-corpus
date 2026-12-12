@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/aquasecurity/trivy",
+  "run_id": 48295145741,
+  "job_id": 148272464232,
+  "conclusion": "failure",
+  "workflow_name": "Test",
+  "created_at": "2026-12-09T11:48:36Z",
+  "job_name": "Build-Test-(macos-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:09:58Z"
+}

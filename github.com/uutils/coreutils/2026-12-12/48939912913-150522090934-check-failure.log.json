@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/uutils/coreutils",
+  "run_id": 48939912913,
+  "job_id": 150522090934,
+  "conclusion": "failure",
+  "workflow_name": "Check TOML files",
+  "created_at": "2026-12-12T06:08:01Z",
+  "job_name": "check",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:14:35Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 48910614539,
+  "job_id": 150424721168,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /fixtures/throttle for vite - Update #1782001243",
+  "created_at": "2026-12-12T01:06:59Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:21:10Z"
+}

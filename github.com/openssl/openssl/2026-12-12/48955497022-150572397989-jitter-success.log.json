@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 48955497022,
+  "job_id": 150572397989,
+  "conclusion": "success",
+  "workflow_name": "Run-checker merge",
+  "created_at": "2026-12-12T09:02:33Z",
+  "job_name": "jitter",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:47:36Z"
+}

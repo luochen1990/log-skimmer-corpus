@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/laravel/framework",
+  "run_id": 48954405317,
+  "job_id": 150568885835,
+  "conclusion": "success",
+  "workflow_name": "static analysis",
+  "created_at": "2026-12-12T08:50:23Z",
+  "job_name": "Source-Code",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:53:01Z"
+}

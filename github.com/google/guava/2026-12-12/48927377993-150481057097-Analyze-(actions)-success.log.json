@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/guava",
+  "run_id": 48927377993,
+  "job_id": 150481057097,
+  "conclusion": "success",
+  "workflow_name": "Push on master",
+  "created_at": "2026-12-12T03:50:37Z",
+  "job_name": "Analyze-(actions)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:36:03Z"
+}

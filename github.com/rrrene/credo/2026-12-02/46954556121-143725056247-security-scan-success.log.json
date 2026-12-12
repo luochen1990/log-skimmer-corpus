@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rrrene/credo",
+  "run_id": 46954556121,
+  "job_id": 143725056247,
+  "conclusion": "success",
+  "workflow_name": "Code Scanning w/ SARIF output",
+  "created_at": "2026-12-02T19:40:09Z",
+  "job_name": "security-scan",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:03:54Z"
+}

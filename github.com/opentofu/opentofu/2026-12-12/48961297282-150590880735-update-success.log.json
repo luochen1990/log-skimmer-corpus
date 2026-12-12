@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opentofu/opentofu",
+  "run_id": 48961297282,
+  "job_id": 150590880735,
+  "conclusion": "success",
+  "workflow_name": "update-top-issues-ranking",
+  "created_at": "2026-12-12T10:06:21Z",
+  "job_name": "update",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:18:17Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grafana/loki",
+  "run_id": 48939730197,
+  "job_id": 150521491974,
+  "conclusion": "success",
+  "workflow_name": "check",
+  "created_at": "2026-12-12T06:05:58Z",
+  "job_name": "check---integration",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:17:25Z"
+}

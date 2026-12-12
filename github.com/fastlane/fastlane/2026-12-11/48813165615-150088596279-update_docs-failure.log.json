@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastlane/fastlane",
+  "run_id": 48813165615,
+  "job_id": 150088596279,
+  "conclusion": "failure",
+  "workflow_name": "Release Step 3 - Update Docs",
+  "created_at": "2026-12-11T15:24:30Z",
+  "job_name": "update_docs",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:50:31Z"
+}

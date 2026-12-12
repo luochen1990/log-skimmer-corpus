@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gohugoio/hugo",
+  "run_id": 48161288876,
+  "job_id": 147814162827,
+  "conclusion": "failure",
+  "workflow_name": "Test",
+  "created_at": "2026-12-08T21:05:56Z",
+  "job_name": "test-(1.27.x,-windows-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:16:22Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rust-analyzer/rust-analyzer",
+  "run_id": 48596896100,
+  "job_id": 149331914441,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T16:46:16Z",
+  "job_name": "clippy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:11:40Z"
+}

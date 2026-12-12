@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sharkdp/bat",
+  "run_id": 48764853227,
+  "job_id": 149913829439,
+  "conclusion": "success",
+  "workflow_name": "CICD",
+  "created_at": "2026-12-11T10:33:58Z",
+  "job_name": "Run-tests-with-updated-syntaxe",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:12:54Z"
+}

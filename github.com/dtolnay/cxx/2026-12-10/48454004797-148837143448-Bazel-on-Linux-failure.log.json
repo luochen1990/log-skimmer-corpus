@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dtolnay/cxx",
+  "run_id": 48454004797,
+  "job_id": 148837143448,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T02:07:53Z",
+  "job_name": "Bazel-on-Linux",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:17:03Z"
+}

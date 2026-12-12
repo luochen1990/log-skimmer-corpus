@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rrrene/credo",
+  "run_id": 46596117082,
+  "job_id": 142465551142,
+  "conclusion": "failure",
+  "workflow_name": "Housekeeping",
+  "created_at": "2026-12-01T07:09:45Z",
+  "job_name": "compiling-deps-shows-no-compil",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:03:23Z"
+}

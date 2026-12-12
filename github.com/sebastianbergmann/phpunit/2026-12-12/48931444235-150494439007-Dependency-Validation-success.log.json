@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sebastianbergmann/phpunit",
+  "run_id": 48931444235,
+  "job_id": 150494439007,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-12T04:34:11Z",
+  "job_name": "Dependency-Validation",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:54:05Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 48910442073,
+  "job_id": 150424121860,
+  "conclusion": "failure",
+  "workflow_name": "validate-milestone",
+  "created_at": "2026-12-12T01:05:28Z",
+  "job_name": "validate-milestone",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:18:55Z"
+}

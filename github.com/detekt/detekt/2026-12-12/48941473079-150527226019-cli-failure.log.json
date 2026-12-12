@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/detekt/detekt",
+  "run_id": 48941473079,
+  "job_id": 150527226019,
+  "conclusion": "failure",
+  "workflow_name": "Execute detekt",
+  "created_at": "2026-12-12T06:25:34Z",
+  "job_name": "cli",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:39:04Z"
+}

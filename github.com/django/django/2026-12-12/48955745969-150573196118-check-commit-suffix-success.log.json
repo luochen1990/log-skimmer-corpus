@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/django/django",
+  "run_id": 48955745969,
+  "job_id": 150573196118,
+  "conclusion": "success",
+  "workflow_name": "Check commit prefix",
+  "created_at": "2026-12-12T09:05:18Z",
+  "job_name": "check-commit-suffix",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:29:23Z"
+}

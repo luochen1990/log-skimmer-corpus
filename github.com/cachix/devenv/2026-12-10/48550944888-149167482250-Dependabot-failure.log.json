@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 48550944888,
+  "job_id": 149167482250,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /docs for css-what - Update #1776761898",
+  "created_at": "2026-12-10T12:57:04Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:13:01Z"
+}

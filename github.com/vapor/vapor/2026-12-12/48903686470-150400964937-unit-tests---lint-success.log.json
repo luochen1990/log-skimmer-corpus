@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vapor/vapor",
+  "run_id": 48903686470,
+  "job_id": 150400964937,
+  "conclusion": "success",
+  "workflow_name": "test",
+  "created_at": "2026-12-12T00:10:07Z",
+  "job_name": "unit-tests---lint",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:57:22Z"
+}

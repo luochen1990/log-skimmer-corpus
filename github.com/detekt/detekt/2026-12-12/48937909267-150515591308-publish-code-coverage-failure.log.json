@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/detekt/detekt",
+  "run_id": 48937909267,
+  "job_id": 150515591308,
+  "conclusion": "failure",
+  "workflow_name": "Code Coverage",
+  "created_at": "2026-12-12T05:45:24Z",
+  "job_name": "publish-code-coverage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:39:05Z"
+}

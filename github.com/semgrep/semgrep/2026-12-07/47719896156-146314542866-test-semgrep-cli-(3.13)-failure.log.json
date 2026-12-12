@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/semgrep/semgrep",
+  "run_id": 47719896156,
+  "job_id": 146314542866,
+  "conclusion": "failure",
+  "workflow_name": "tests",
+  "created_at": "2026-12-07T00:03:49Z",
+  "job_name": "test-semgrep-cli-(3.13)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:09:16Z"
+}

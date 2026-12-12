@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/square/okhttp",
+  "run_id": 48428501050,
+  "job_id": 148748469502,
+  "conclusion": "failure",
+  "workflow_name": "build",
+  "created_at": "2026-12-09T23:14:28Z",
+  "job_name": "checks",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:38:08Z"
+}

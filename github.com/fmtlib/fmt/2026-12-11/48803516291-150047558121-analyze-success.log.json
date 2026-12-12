@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fmtlib/fmt",
+  "run_id": 48803516291,
+  "job_id": 150047558121,
+  "conclusion": "success",
+  "workflow_name": "codeql",
+  "created_at": "2026-12-11T14:32:52Z",
+  "job_name": "analyze",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:42:12Z"
+}

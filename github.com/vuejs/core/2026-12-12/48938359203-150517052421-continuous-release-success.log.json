@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vuejs/core",
+  "run_id": 48938359203,
+  "job_id": 150517052421,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-12T05:50:32Z",
+  "job_name": "continuous-release",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:27:01Z"
+}

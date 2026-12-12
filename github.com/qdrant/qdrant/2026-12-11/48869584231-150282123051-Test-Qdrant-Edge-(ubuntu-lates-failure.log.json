@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/qdrant/qdrant",
+  "run_id": 48869584231,
+  "job_id": 150282123051,
+  "conclusion": "failure",
+  "workflow_name": "Qdrant Edge Tests",
+  "created_at": "2026-12-11T20:30:50Z",
+  "job_name": "Test-Qdrant-Edge-(ubuntu-lates",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:11:21Z"
+}

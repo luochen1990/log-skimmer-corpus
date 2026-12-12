@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prettier/prettier",
+  "run_id": 48954543387,
+  "job_id": 150569325909,
+  "conclusion": "success",
+  "workflow_name": "Dev Package Test",
+  "created_at": "2026-12-12T08:51:54Z",
+  "job_name": "Test-with-npm",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:28:43Z"
+}

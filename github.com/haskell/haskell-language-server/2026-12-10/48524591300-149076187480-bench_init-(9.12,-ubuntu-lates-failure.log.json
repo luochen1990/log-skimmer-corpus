@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/haskell-language-server",
+  "run_id": 48524591300,
+  "job_id": 149076187480,
+  "conclusion": "failure",
+  "workflow_name": "Benchmark",
+  "created_at": "2026-12-10T10:24:05Z",
+  "job_name": "bench_init-(9.12,-ubuntu-lates",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:01:18Z"
+}

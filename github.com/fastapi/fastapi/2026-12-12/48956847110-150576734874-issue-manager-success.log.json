@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastapi/fastapi",
+  "run_id": 48956847110,
+  "job_id": 150576734874,
+  "conclusion": "success",
+  "workflow_name": "Issue Manager",
+  "created_at": "2026-12-12T09:17:24Z",
+  "job_name": "issue-manager",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:29:47Z"
+}

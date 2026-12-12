@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pytest-dev/pytest",
+  "run_id": 47587558512,
+  "job_id": 145886064763,
+  "conclusion": "failure",
+  "workflow_name": "Doc Check Links",
+  "created_at": "2026-12-06T00:24:13Z",
+  "job_name": "doc-check-links",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:34:08Z"
+}

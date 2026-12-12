@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/puma/puma",
+  "run_id": 48913559882,
+  "job_id": 150434760684,
+  "conclusion": "success",
+  "workflow_name": "Buildkite Perf & Benchmark Comment",
+  "created_at": "2026-12-12T01:33:08Z",
+  "job_name": "comment",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:51:30Z"
+}

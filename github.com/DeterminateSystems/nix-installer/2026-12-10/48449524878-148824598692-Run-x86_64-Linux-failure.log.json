@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/DeterminateSystems/nix-installer",
+  "run_id": 48449524878,
+  "job_id": 148824598692,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T01:34:31Z",
+  "job_name": "Run-x86_64-Linux",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:11:22Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/denoland/deno",
+  "run_id": 48067053472,
+  "job_id": 147479714944,
+  "conclusion": "failure",
+  "workflow_name": "cargo in /. for zip - Update #1770248733",
+  "created_at": "2026-12-08T13:09:14Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:07:38Z"
+}

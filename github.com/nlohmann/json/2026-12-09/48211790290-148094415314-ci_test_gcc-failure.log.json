@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nlohmann/json",
+  "run_id": 48211790290,
+  "job_id": 148094415314,
+  "conclusion": "failure",
+  "workflow_name": "Ubuntu",
+  "created_at": "2026-12-09T02:16:56Z",
+  "job_name": "ci_test_gcc",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:44:02Z"
+}

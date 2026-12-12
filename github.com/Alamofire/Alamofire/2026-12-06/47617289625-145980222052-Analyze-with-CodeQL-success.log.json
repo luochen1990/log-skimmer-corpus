@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/Alamofire/Alamofire",
+  "run_id": 47617289625,
+  "job_id": 145980222052,
+  "conclusion": "success",
+  "workflow_name": "Alamofire CI",
+  "created_at": "2026-12-06T06:18:57Z",
+  "job_name": "Analyze-with-CodeQL",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:55:13Z"
+}

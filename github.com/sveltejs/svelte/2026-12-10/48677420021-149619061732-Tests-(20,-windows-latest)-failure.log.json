@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sveltejs/svelte",
+  "run_id": 48677420021,
+  "job_id": 149619061732,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T23:58:59Z",
+  "job_name": "Tests-(20,-windows-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:24:51Z"
+}

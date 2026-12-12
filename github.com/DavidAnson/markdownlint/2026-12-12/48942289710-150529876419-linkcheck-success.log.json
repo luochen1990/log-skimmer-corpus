@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/DavidAnson/markdownlint",
+  "run_id": 48942289710,
+  "job_id": 150529876419,
+  "conclusion": "success",
+  "workflow_name": "Checkers",
+  "created_at": "2026-12-12T06:34:39Z",
+  "job_name": "linkcheck",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:27:54Z"
+}

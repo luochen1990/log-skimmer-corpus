@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vercel/next.js",
+  "run_id": 48934461737,
+  "job_id": 150504521341,
+  "conclusion": "failure",
+  "workflow_name": "Rspack Next.js development integration tests",
+  "created_at": "2026-12-12T05:07:14Z",
+  "job_name": "Rspack-integration-tests---Nex",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:25:42Z"
+}

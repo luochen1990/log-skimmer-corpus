@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dtolnay/cxx",
+  "run_id": 48207168304,
+  "job_id": 147973875010,
+  "conclusion": "failure",
+  "workflow_name": "Install",
+  "created_at": "2026-12-09T01:42:58Z",
+  "job_name": "Install---Rust-stable,-locked",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:17:06Z"
+}

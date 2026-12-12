@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/puma/puma",
+  "run_id": 48906882619,
+  "job_id": 150411989247,
+  "conclusion": "failure",
+  "workflow_name": "Flay",
+  "created_at": "2026-12-12T00:35:34Z",
+  "job_name": "Flay-duplication-ratchet",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:51:10Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/re2",
+  "run_id": 47832684268,
+  "job_id": 146872492110,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-07T13:38:00Z",
+  "job_name": "build-clang-(19)",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-12T10:15:06Z"
+}

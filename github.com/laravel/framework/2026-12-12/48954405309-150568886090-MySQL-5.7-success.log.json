@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/laravel/framework",
+  "run_id": 48954405309,
+  "job_id": 150568886090,
+  "conclusion": "success",
+  "workflow_name": "databases",
+  "created_at": "2026-12-12T08:50:23Z",
+  "job_name": "MySQL-5.7",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:53:03Z"
+}

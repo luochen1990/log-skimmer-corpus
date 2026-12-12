@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gradle/gradle",
+  "run_id": 48949961607,
+  "job_id": 150554551064,
+  "conclusion": "success",
+  "workflow_name": "Feedback",
+  "created_at": "2026-12-12T08:00:51Z",
+  "job_name": "feedback",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:36:24Z"
+}

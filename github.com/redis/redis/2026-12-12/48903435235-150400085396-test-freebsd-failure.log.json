@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/redis/redis",
+  "run_id": 48903435235,
+  "job_id": 150400085396,
+  "conclusion": "failure",
+  "workflow_name": "Daily",
+  "created_at": "2026-12-12T00:08:06Z",
+  "job_name": "test-freebsd",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:47:42Z"
+}

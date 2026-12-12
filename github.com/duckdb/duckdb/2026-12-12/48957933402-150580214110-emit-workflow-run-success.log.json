@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/duckdb/duckdb",
+  "run_id": 48957933402,
+  "job_id": 150580214110,
+  "conclusion": "success",
+  "workflow_name": "Review relay",
+  "created_at": "2026-12-12T09:29:27Z",
+  "job_name": "emit-workflow-run",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:41:49Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/symfony/symfony",
+  "run_id": 48947469441,
+  "job_id": 150546572967,
+  "conclusion": "success",
+  "workflow_name": "Windows",
+  "created_at": "2026-12-12T07:32:21Z",
+  "job_name": "x86---minimal-exts---lowest-ph",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:54:30Z"
+}

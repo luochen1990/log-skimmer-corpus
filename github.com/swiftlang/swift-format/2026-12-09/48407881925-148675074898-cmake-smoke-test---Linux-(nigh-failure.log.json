@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/swiftlang/swift-format",
+  "run_id": 48407881925,
+  "job_id": 148675074898,
+  "conclusion": "failure",
+  "workflow_name": "Pull request",
+  "created_at": "2026-12-09T21:19:56Z",
+  "job_name": "cmake-smoke-test---Linux-(nigh",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:55:43Z"
+}

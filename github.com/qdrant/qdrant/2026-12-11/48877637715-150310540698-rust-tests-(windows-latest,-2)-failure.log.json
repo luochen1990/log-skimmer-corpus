@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/qdrant/qdrant",
+  "run_id": 48877637715,
+  "job_id": 150310540698,
+  "conclusion": "failure",
+  "workflow_name": "Rust tests",
+  "created_at": "2026-12-11T21:17:22Z",
+  "job_name": "rust-tests-(windows-latest,-2)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:11:15Z"
+}

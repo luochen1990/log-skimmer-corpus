@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gradle/gradle",
+  "run_id": 48509717560,
+  "job_id": 149024586161,
+  "conclusion": "failure",
+  "workflow_name": "Automatic Dependency Submission (Gradle)",
+  "created_at": "2026-12-10T08:58:09Z",
+  "job_name": "submit-gradle",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:36:19Z"
+}

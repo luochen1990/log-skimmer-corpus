@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vercel/next.js",
+  "run_id": 48955893797,
+  "job_id": 150573676432,
+  "conclusion": "success",
+  "workflow_name": "Poll React Sync",
+  "created_at": "2026-12-12T09:06:56Z",
+  "job_name": "poll",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:26:20Z"
+}

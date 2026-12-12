@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dandavison/delta",
+  "run_id": 47979393162,
+  "job_id": 147184721708,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-08T03:30:52Z",
+  "job_name": "Clippy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:09:32Z"
+}

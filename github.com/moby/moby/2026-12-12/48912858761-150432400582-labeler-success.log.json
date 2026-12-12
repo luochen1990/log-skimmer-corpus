@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 48912858761,
+  "job_id": 150432400582,
+  "conclusion": "success",
+  "workflow_name": "labeler",
+  "created_at": "2026-12-12T01:26:58Z",
+  "job_name": "labeler",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:19:13Z"
+}

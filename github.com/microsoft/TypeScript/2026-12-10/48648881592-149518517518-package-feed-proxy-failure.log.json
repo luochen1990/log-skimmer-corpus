@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/microsoft/TypeScript",
+  "run_id": 48648881592,
+  "job_id": 149518517518,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-10T21:13:24Z",
+  "job_name": "package-feed-proxy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T09:22:56Z"
+}

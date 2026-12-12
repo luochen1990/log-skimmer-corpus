@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/semgrep/semgrep",
+  "run_id": 46922346470,
+  "job_id": 143607172639,
+  "conclusion": "failure",
+  "workflow_name": "sync-with-PRO",
+  "created_at": "2026-12-02T16:06:03Z",
+  "job_name": "job",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:09:25Z"
+}

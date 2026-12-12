@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 48862546551,
+  "job_id": 150257067995,
+  "conclusion": "failure",
+  "workflow_name": "lintcommit",
+  "created_at": "2026-12-11T19:51:05Z",
+  "job_name": "lint-commits",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-12T10:06:56Z"
+}
