@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/trufflesecurity/trufflehog",
+  "run_id": 50007125037,
+  "job_id": 154147269612,
+  "conclusion": "failure",
+  "workflow_name": "Detectors Aggregation",
+  "created_at": "2026-12-17T08:08:40Z",
+  "job_name": "test-detectors",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:30:28Z"
+}

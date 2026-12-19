@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/doccano/doccano",
+  "run_id": 49633629143,
+  "job_id": 152861218481,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /frontend for vue-i18n - Update #1793118679",
+  "created_at": "2026-12-15T19:57:53Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:40:29Z"
+}

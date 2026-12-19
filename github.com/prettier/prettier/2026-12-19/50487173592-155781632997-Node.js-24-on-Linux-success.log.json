@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prettier/prettier",
+  "run_id": 50487173592,
+  "job_id": 155781632997,
+  "conclusion": "success",
+  "workflow_name": "Dev",
+  "created_at": "2026-12-19T12:26:08Z",
+  "job_name": "Node.js-24-on-Linux",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:49:38Z"
+}

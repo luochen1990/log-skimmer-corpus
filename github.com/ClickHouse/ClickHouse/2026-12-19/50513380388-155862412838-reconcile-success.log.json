@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/ClickHouse/ClickHouse",
+  "run_id": 50513380388,
+  "job_id": 155862412838,
+  "conclusion": "success",
+  "workflow_name": "Rerun On Review Threads",
+  "created_at": "2026-12-19T16:50:06Z",
+  "job_name": "reconcile",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:00:52Z"
+}

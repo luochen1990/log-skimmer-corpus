@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nix-community/home-manager",
+  "run_id": 50500348864,
+  "job_id": 155822089307,
+  "conclusion": "success",
+  "workflow_name": "Label PR",
+  "created_at": "2026-12-19T14:42:16Z",
+  "job_name": "labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:18:52Z"
+}

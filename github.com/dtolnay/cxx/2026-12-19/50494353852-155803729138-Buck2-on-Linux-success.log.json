@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dtolnay/cxx",
+  "run_id": 50494353852,
+  "job_id": 155803729138,
+  "conclusion": "success",
+  "workflow_name": "Buck2",
+  "created_at": "2026-12-19T13:41:16Z",
+  "job_name": "Buck2-on-Linux",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:35:20Z"
+}

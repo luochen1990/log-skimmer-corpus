@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 50465792574,
+  "job_id": 155715531516,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for MINOR: Add missing spaces in client config and protocol type descriptions",
+  "created_at": "2026-12-19T08:32:58Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:55:39Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/curl/curl",
+  "run_id": 50506218632,
+  "job_id": 155840264506,
+  "conclusion": "failure",
+  "workflow_name": "Linux",
+  "created_at": "2026-12-19T15:40:31Z",
+  "job_name": "AM-awslc",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:06:14Z"
+}

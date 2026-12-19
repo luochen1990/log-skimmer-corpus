@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rollup/rollup",
+  "run_id": 50265928146,
+  "job_id": 155035818507,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-18T09:24:53Z",
+  "job_name": "Build-x86_64-pc-windows-gnu",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:44:21Z"
+}

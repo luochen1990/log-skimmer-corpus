@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/astral-sh/ruff",
+  "run_id": 50512764759,
+  "job_id": 155860509303,
+  "conclusion": "success",
+  "workflow_name": "Sync ruff-security",
+  "created_at": "2026-12-19T16:44:03Z",
+  "job_name": "Sync-ruff-security",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:28:00Z"
+}

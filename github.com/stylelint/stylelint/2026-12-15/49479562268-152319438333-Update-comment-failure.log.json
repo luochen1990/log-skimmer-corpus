@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/stylelint/stylelint",
+  "run_id": 49479562268,
+  "job_id": 152319438333,
+  "conclusion": "failure",
+  "workflow_name": "Update pkg.pr.new comment",
+  "created_at": "2026-12-15T06:28:39Z",
+  "job_name": "Update-comment",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:49:44Z"
+}

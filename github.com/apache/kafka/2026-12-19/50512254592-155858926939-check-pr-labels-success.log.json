@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 50512254592,
+  "job_id": 155858926939,
+  "conclusion": "success",
+  "workflow_name": "Workflow Requested for KAFKA-21840: Honor Kafka Connect offset write timeouts",
+  "created_at": "2026-12-19T16:39:01Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:55:50Z"
+}

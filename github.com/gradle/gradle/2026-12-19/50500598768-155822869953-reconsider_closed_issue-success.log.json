@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gradle/gradle",
+  "run_id": 50500598768,
+  "job_id": 155822869953,
+  "conclusion": "success",
+  "workflow_name": "Comment on a closed issue",
+  "created_at": "2026-12-19T14:44:54Z",
+  "job_name": "reconsider_closed_issue",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:57:22Z"
+}

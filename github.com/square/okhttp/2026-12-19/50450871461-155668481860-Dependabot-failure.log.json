@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/square/okhttp",
+  "run_id": 50450871461,
+  "job_id": 155668481860,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /kotlin-js-store for picomatch - Update #1802504701",
+  "created_at": "2026-12-19T05:49:04Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:58:48Z"
+}

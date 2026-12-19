@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastapi/fastapi",
+  "run_id": 50511497636,
+  "job_id": 155856582721,
+  "conclusion": "success",
+  "workflow_name": "Guard Dependencies",
+  "created_at": "2026-12-19T16:31:38Z",
+  "job_name": "check-author",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:50:37Z"
+}

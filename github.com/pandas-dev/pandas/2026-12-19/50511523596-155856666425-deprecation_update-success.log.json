@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pandas-dev/pandas",
+  "run_id": 50511523596,
+  "job_id": 155856666425,
+  "conclusion": "success",
+  "workflow_name": "Deprecations Bot",
+  "created_at": "2026-12-19T16:31:54Z",
+  "job_name": "deprecation_update",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:53:08Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nix-community/home-manager",
+  "run_id": 50499829790,
+  "job_id": 155820483694,
+  "conclusion": "success",
+  "workflow_name": "Tag Module Maintainers",
+  "created_at": "2026-12-19T14:36:59Z",
+  "job_name": "tag-maintainers",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:18:55Z"
+}

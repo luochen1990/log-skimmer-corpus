@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/serde-rs/serde",
+  "run_id": 50488902688,
+  "job_id": 155786989885,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-19T12:44:16Z",
+  "job_name": "Test-suite-(windows)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:32:23Z"
+}

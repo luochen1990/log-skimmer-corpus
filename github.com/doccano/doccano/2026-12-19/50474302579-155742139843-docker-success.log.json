@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/doccano/doccano",
+  "run_id": 50474302579,
+  "job_id": 155742139843,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-19T10:06:35Z",
+  "job_name": "docker",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:40:46Z"
+}

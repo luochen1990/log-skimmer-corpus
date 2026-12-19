@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prettier/prettier",
+  "run_id": 50282657793,
+  "job_id": 155092570275,
+  "conclusion": "failure",
+  "workflow_name": "Dev",
+  "created_at": "2026-12-18T11:08:22Z",
+  "job_name": "Node.js-22-on-Windows",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:49:27Z"
+}

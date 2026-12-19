@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phpstan/phpstan",
+  "run_id": 50470298230,
+  "job_id": 155729835473,
+  "conclusion": "failure",
+  "workflow_name": "Extension tests",
+  "created_at": "2026-12-19T09:22:30Z",
+  "job_name": "extension-tests---phpstan-nett",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:13:20Z"
+}

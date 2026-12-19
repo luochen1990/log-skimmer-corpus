@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 50508782724,
+  "job_id": 155848166564,
+  "conclusion": "success",
+  "workflow_name": "triage-pr-standards",
+  "created_at": "2026-12-19T16:05:34Z",
+  "job_name": "check-standards",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:41:30Z"
+}

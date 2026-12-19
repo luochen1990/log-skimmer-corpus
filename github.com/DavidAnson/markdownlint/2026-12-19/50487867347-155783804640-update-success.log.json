@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/DavidAnson/markdownlint",
+  "run_id": 50487867347,
+  "job_id": 155783804640,
+  "conclusion": "success",
+  "workflow_name": "UpdateTestRepos",
+  "created_at": "2026-12-19T12:33:17Z",
+  "job_name": "update",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:48:37Z"
+}

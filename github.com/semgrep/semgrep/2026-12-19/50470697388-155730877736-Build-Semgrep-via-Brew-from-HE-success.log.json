@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/semgrep/semgrep",
+  "run_id": 50470697388,
+  "job_id": 155730877736,
+  "conclusion": "success",
+  "workflow_name": "nightly",
+  "created_at": "2026-12-19T09:26:49Z",
+  "job_name": "Build-Semgrep-via-Brew-from-HE",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:28:50Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/benchmark",
+  "run_id": 48357748788,
+  "job_id": 151714288761,
+  "conclusion": "failure",
+  "workflow_name": "python + Bazel pre-commit checks",
+  "created_at": "2026-12-09T17:07:46Z",
+  "job_name": "pre-commit",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:03:09Z"
+}

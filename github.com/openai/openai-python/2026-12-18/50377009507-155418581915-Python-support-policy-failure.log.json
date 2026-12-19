@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openai/openai-python",
+  "run_id": 50377009507,
+  "job_id": 155418581915,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-18T19:58:57Z",
+  "job_name": "Python-support-policy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:51:10Z"
+}

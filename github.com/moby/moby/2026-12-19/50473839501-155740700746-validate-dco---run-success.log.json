@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 50473839501,
+  "job_id": 155740700746,
+  "conclusion": "success",
+  "workflow_name": "windows-2022",
+  "created_at": "2026-12-19T10:01:41Z",
+  "job_name": "validate-dco---run",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:39:13Z"
+}

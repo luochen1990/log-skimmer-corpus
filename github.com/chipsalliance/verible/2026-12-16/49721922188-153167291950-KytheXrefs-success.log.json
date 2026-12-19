@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/chipsalliance/verible",
+  "run_id": 49721922188,
+  "job_id": 153167291950,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-16T04:53:54Z",
+  "job_name": "KytheXrefs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:34:26Z"
+}

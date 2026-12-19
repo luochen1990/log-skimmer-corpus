@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/meta/buck2",
+  "run_id": 50120735857,
+  "job_id": 154543402469,
+  "conclusion": "failure",
+  "workflow_name": "e2e tests",
+  "created_at": "2026-12-17T18:00:57Z",
+  "job_name": "linux-e2e-tests",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:34:45Z"
+}

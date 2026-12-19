@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/uutils/coreutils",
+  "run_id": 50502783747,
+  "job_id": 155829612555,
+  "conclusion": "success",
+  "workflow_name": "FixPR",
+  "created_at": "2026-12-19T15:06:53Z",
+  "job_name": "Update-dependencies-(ubuntu-la",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:34:51Z"
+}

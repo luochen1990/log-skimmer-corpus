@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/detekt/detekt",
+  "run_id": 50443032612,
+  "job_id": 155643584206,
+  "conclusion": "failure",
+  "workflow_name": "Execute detekt",
+  "created_at": "2026-12-19T04:24:02Z",
+  "job_name": "gradle",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:59:26Z"
+}

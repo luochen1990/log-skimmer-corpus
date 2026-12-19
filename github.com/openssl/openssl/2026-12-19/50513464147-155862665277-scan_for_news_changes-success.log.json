@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 50513464147,
+  "job_id": 155862665277,
+  "conclusion": "success",
+  "workflow_name": "Scan to check for NEWS/CHANGES suggestions",
+  "created_at": "2026-12-19T16:50:54Z",
+  "job_name": "scan_for_news_changes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:07:26Z"
+}

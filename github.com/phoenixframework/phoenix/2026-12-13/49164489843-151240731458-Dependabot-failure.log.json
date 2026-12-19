@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phoenixframework/phoenix",
+  "run_id": 49164489843,
+  "job_id": 151240731458,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /. for glob - Update #1785850140",
+  "created_at": "2026-12-13T21:12:17Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:22:04Z"
+}

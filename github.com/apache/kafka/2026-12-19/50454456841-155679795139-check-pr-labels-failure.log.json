@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 50454456841,
+  "job_id": 155679795139,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for KAFKA-21736: Drop mapKey from ShareFetchRequest",
+  "created_at": "2026-12-19T06:28:10Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:55:45Z"
+}

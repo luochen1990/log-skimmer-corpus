@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/golangci/golangci-lint",
+  "run_id": 49101463474,
+  "job_id": 151051481644,
+  "conclusion": "failure",
+  "workflow_name": "Checks",
+  "created_at": "2026-12-13T11:01:59Z",
+  "job_name": "Installation-script-(local)-(w",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:36:54Z"
+}

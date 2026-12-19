@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pydantic/pydantic",
+  "run_id": 50351767662,
+  "job_id": 155330625442,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-18T17:39:26Z",
+  "job_name": "core---Run-Rust-benchmarks",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:54:19Z"
+}

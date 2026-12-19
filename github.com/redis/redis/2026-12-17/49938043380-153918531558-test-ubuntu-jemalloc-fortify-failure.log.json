@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/redis/redis",
+  "run_id": 49938043380,
+  "job_id": 153918531558,
+  "conclusion": "failure",
+  "workflow_name": "Daily",
+  "created_at": "2026-12-17T00:06:15Z",
+  "job_name": "test-ubuntu-jemalloc-fortify",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:07:35Z"
+}

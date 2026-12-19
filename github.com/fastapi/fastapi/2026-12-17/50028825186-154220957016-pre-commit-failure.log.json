@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastapi/fastapi",
+  "run_id": 50028825186,
+  "job_id": 154220957016,
+  "conclusion": "failure",
+  "workflow_name": "pre-commit",
+  "created_at": "2026-12-17T10:12:40Z",
+  "job_name": "pre-commit",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:50:24Z"
+}

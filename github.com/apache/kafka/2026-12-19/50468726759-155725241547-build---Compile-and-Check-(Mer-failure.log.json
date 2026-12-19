@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 50468726759,
+  "job_id": 155725241547,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-19T09:05:46Z",
+  "job_name": "build---Compile-and-Check-(Mer",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:55:36Z"
+}

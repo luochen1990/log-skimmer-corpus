@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/denoland/deno",
+  "run_id": 49378289852,
+  "job_id": 151969625199,
+  "conclusion": "success",
+  "workflow_name": "pr",
+  "created_at": "2026-12-14T19:54:42Z",
+  "job_name": "lint-title",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:27:30Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-boot",
+  "run_id": 50467061739,
+  "job_id": 155751633967,
+  "conclusion": "success",
+  "workflow_name": "Run CodeQL Analysis",
+  "created_at": "2026-12-19T08:47:03Z",
+  "job_name": "run-analysis---Analyze",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:58:16Z"
+}

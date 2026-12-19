@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opencv/opencv",
+  "run_id": 50321178250,
+  "job_id": 155224272132,
+  "conclusion": "failure",
+  "workflow_name": "PR:5.x",
+  "created_at": "2026-12-18T14:58:53Z",
+  "job_name": "Ubuntu2004-x64-CUDA---BuildAnd",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:05:02Z"
+}

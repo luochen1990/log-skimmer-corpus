@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 49574450130,
+  "job_id": 152649807986,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-15T15:20:08Z",
+  "job_name": "test-all-crates-in-the-workspa",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:34:03Z"
+}

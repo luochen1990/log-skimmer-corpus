@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 50511544233,
+  "job_id": 155856728872,
+  "conclusion": "success",
+  "workflow_name": "label-pr",
+  "created_at": "2026-12-19T16:32:05Z",
+  "job_name": "label",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:26:33Z"
+}

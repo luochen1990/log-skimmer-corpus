@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/flutter/flutter",
+  "run_id": 50514436741,
+  "job_id": 155865673270,
+  "conclusion": "success",
+  "workflow_name": "Lock Threads",
+  "created_at": "2026-12-19T17:00:30Z",
+  "job_name": "lock",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:25:33Z"
+}

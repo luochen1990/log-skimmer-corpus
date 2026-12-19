@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/astral-sh/ruff",
+  "run_id": 50464731844,
+  "job_id": 155790205575,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-19T08:21:23Z",
+  "job_name": "cargo-clippy",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:27:40Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/containers/podman",
+  "run_id": 50452982003,
+  "job_id": 155675133046,
+  "conclusion": "failure",
+  "workflow_name": "ci",
+  "created_at": "2026-12-19T06:12:22Z",
+  "job_name": "Validate-source-code-changes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:41:13Z"
+}

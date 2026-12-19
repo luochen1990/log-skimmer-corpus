@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sharkdp/bat",
+  "run_id": 50144405999,
+  "job_id": 154625065607,
+  "conclusion": "failure",
+  "workflow_name": "Changelog",
+  "created_at": "2026-12-17T19:58:28Z",
+  "job_name": "Check-for-changelog-entry",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:32:39Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/psf/black",
+  "run_id": 50416245139,
+  "job_id": 155554887411,
+  "conclusion": "success",
+  "workflow_name": "fuzz",
+  "created_at": "2026-12-19T00:12:17Z",
+  "job_name": "fuzz-(3.15)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:53:25Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opencv/opencv",
+  "run_id": 50310155900,
+  "job_id": 155186152362,
+  "conclusion": "failure",
+  "workflow_name": "PR:4.x",
+  "created_at": "2026-12-18T13:58:18Z",
+  "job_name": "Ubuntu2404-ARM64---BuildAndTes",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:05:07Z"
+}

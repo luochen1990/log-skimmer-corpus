@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/laravel/framework",
+  "run_id": 50457724970,
+  "job_id": 155689956282,
+  "conclusion": "failure",
+  "workflow_name": "tests",
+  "created_at": "2026-12-19T07:04:13Z",
+  "job_name": "PHP-8.3---PHPUnit-12.5.8---pre",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:12:40Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/honojs/hono",
+  "run_id": 50445886964,
+  "job_id": 155652725098,
+  "conclusion": "success",
+  "workflow_name": "ci-adapters",
+  "created_at": "2026-12-19T04:55:05Z",
+  "job_name": "Adapters",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:42:13Z"
+}

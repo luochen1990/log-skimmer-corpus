@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/trufflesecurity/trufflehog",
+  "run_id": 50414809818,
+  "job_id": 155549984220,
+  "conclusion": "success",
+  "workflow_name": "Lint",
+  "created_at": "2026-12-19T00:01:13Z",
+  "job_name": "man-page-staleness",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:30:33Z"
+}

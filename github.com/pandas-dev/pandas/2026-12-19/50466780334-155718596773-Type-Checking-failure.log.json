@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pandas-dev/pandas",
+  "run_id": 50466780334,
+  "job_id": 155718596773,
+  "conclusion": "failure",
+  "workflow_name": "Code Checks",
+  "created_at": "2026-12-19T08:43:54Z",
+  "job_name": "Type-Checking",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:52:51Z"
+}

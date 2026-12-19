@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/starship/starship",
+  "run_id": 50508996854,
+  "job_id": 155848840602,
+  "conclusion": "success",
+  "workflow_name": "Security audit",
+  "created_at": "2026-12-19T16:07:37Z",
+  "job_name": "security_audit-(advisories)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:33:44Z"
+}

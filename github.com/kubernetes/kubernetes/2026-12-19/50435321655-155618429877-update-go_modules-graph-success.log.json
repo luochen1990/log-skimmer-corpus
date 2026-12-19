@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/kubernetes/kubernetes",
+  "run_id": 50435321655,
+  "job_id": 155618429877,
+  "conclusion": "success",
+  "workflow_name": "Graph Update: go_modules in /. #1802359258",
+  "created_at": "2026-12-19T03:03:54Z",
+  "job_name": "update-go_modules-graph",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:38:36Z"
+}

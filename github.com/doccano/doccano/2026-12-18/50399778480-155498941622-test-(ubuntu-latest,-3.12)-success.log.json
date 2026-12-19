@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/doccano/doccano",
+  "run_id": 50399778480,
+  "job_id": 155498941622,
+  "conclusion": "success",
+  "workflow_name": "Test installation and doccano commands",
+  "created_at": "2026-12-18T22:15:39Z",
+  "job_name": "test-(ubuntu-latest,-3.12)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:40:47Z"
+}

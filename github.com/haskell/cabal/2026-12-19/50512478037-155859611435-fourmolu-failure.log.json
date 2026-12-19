@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/cabal",
+  "run_id": 50512478037,
+  "job_id": 155859611435,
+  "conclusion": "failure",
+  "workflow_name": "Formatting",
+  "created_at": "2026-12-19T16:41:10Z",
+  "job_name": "fourmolu",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:20:11Z"
+}

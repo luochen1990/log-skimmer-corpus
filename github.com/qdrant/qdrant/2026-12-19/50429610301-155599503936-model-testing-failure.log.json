@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/qdrant/qdrant",
+  "run_id": 50429610301,
+  "job_id": 155599503936,
+  "conclusion": "failure",
+  "workflow_name": "Nightly Model Testing",
+  "created_at": "2026-12-19T02:07:36Z",
+  "job_name": "model-testing",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:31:08Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rollup/rollup",
+  "run_id": 50510800058,
+  "job_id": 155854437251,
+  "conclusion": "success",
+  "workflow_name": "Clean Up Caches By Branch",
+  "created_at": "2026-12-19T16:24:53Z",
+  "job_name": "cleanup",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:45:06Z"
+}

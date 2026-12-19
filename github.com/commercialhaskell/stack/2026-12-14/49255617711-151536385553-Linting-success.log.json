@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/commercialhaskell/stack",
+  "run_id": 49255617711,
+  "job_id": 151536385553,
+  "conclusion": "success",
+  "workflow_name": "Linting",
+  "created_at": "2026-12-14T09:34:32Z",
+  "job_name": "Linting",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:19:44Z"
+}

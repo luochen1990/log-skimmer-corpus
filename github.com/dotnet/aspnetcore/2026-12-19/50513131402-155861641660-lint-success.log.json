@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/aspnetcore",
+  "run_id": 50513131402,
+  "job_id": 155861641660,
+  "conclusion": "success",
+  "workflow_name": "Markdownlint",
+  "created_at": "2026-12-19T16:47:38Z",
+  "job_name": "lint",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:08:58Z"
+}

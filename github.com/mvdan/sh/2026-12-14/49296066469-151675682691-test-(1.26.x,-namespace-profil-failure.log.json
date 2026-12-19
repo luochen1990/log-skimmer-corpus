@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mvdan/sh",
+  "run_id": 49296066469,
+  "job_id": 151675682691,
+  "conclusion": "failure",
+  "workflow_name": "Test",
+  "created_at": "2026-12-14T13:21:52Z",
+  "job_name": "test-(1.26.x,-namespace-profil",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:39:35Z"
+}

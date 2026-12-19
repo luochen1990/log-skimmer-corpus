@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/BurntSushi/ripgrep",
+  "run_id": 50443480770,
+  "job_id": 155645049277,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-19T04:28:53Z",
+  "job_name": "Compile-Fuzz-Test-Targets",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:29:01Z"
+}

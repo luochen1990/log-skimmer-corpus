@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rust-analyzer/rust-analyzer",
+  "run_id": 49862603860,
+  "job_id": 153651166153,
+  "conclusion": "failure",
+  "workflow_name": "Crabwatch",
+  "created_at": "2026-12-16T17:42:58Z",
+  "job_name": "Run-zizmor",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:31:51Z"
+}

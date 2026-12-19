@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/redisson/redisson",
+  "run_id": 50254978110,
+  "job_id": 154999195593,
+  "conclusion": "success",
+  "workflow_name": "Java CI",
+  "created_at": "2026-12-18T08:14:42Z",
+  "job_name": "build",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:43:47Z"
+}

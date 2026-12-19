@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opentofu/opentofu",
+  "run_id": 50429810844,
+  "job_id": 155600267887,
+  "conclusion": "failure",
+  "workflow_name": "Quick Checks",
+  "created_at": "2026-12-19T02:09:34Z",
+  "job_name": "Unit-tests-for-windows_amd64",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:35:59Z"
+}

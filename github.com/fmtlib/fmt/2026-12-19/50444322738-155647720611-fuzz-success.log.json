@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fmtlib/fmt",
+  "run_id": 50444322738,
+  "job_id": 155647720611,
+  "conclusion": "success",
+  "workflow_name": "fuzz",
+  "created_at": "2026-12-19T04:37:51Z",
+  "job_name": "fuzz",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:02:57Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/yarnpkg/berry",
+  "run_id": 50509163719,
+  "job_id": 155849372848,
+  "conclusion": "failure",
+  "workflow_name": "E2E FSEvents",
+  "created_at": "2026-12-19T16:09:15Z",
+  "job_name": "Validating-FSEvents",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:38:48Z"
+}

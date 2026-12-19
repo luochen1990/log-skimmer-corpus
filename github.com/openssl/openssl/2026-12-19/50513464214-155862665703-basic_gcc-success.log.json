@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 50513464214,
+  "job_id": 155862665703,
+  "conclusion": "success",
+  "workflow_name": "GitHub CI",
+  "created_at": "2026-12-19T16:50:54Z",
+  "job_name": "basic_gcc",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:07:25Z"
+}

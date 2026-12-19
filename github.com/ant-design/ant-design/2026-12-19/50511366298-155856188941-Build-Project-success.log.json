@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/ant-design/ant-design",
+  "run_id": 50511366298,
+  "job_id": 155856188941,
+  "conclusion": "success",
+  "workflow_name": "Mock Project Build",
+  "created_at": "2026-12-19T16:30:27Z",
+  "job_name": "Build-Project",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:41:48Z"
+}

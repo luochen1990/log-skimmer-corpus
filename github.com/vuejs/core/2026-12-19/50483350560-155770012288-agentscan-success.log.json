@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vuejs/core",
+  "run_id": 50483350560,
+  "job_id": 155770012288,
+  "conclusion": "success",
+  "workflow_name": "AgentScan",
+  "created_at": "2026-12-19T11:45:22Z",
+  "job_name": "agentscan",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:47:40Z"
+}

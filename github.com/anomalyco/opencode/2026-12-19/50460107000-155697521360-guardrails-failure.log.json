@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 50460107000,
+  "job_id": 155697521360,
+  "conclusion": "failure",
+  "workflow_name": "check-desktop",
+  "created_at": "2026-12-19T07:30:24Z",
+  "job_name": "guardrails",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:41:21Z"
+}

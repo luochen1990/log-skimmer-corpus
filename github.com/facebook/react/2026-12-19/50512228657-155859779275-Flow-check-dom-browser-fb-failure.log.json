@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 50512228657,
+  "job_id": 155859779275,
+  "conclusion": "failure",
+  "workflow_name": "(Runtime) Build and Test",
+  "created_at": "2026-12-19T16:38:45Z",
+  "job_name": "Flow-check-dom-browser-fb",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:39:32Z"
+}

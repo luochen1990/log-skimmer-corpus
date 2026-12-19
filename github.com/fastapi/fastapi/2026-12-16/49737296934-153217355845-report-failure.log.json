@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastapi/fastapi",
+  "run_id": 49737296934,
+  "job_id": 153217355845,
+  "conclusion": "failure",
+  "workflow_name": "Coverage status",
+  "created_at": "2026-12-16T06:43:08Z",
+  "job_name": "report",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:50:25Z"
+}

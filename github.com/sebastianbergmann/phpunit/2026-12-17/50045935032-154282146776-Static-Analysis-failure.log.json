@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sebastianbergmann/phpunit",
+  "run_id": 50045935032,
+  "job_id": 154282146776,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-17T11:49:30Z",
+  "job_name": "Static-Analysis",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:13:55Z"
+}

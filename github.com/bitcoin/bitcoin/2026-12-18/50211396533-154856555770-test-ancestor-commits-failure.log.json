@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitcoin/bitcoin",
+  "run_id": 50211396533,
+  "job_id": 154856555770,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-18T02:41:47Z",
+  "job_name": "test-ancestor-commits",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:01:20Z"
+}

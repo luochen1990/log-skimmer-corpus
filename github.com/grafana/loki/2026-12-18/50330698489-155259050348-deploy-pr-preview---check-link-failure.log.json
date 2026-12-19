@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grafana/loki",
+  "run_id": 50330698489,
+  "job_id": 155259050348,
+  "conclusion": "failure",
+  "workflow_name": "Deploy pr preview",
+  "created_at": "2026-12-18T15:48:36Z",
+  "job_name": "deploy-pr-preview---check-link",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:37:26Z"
+}

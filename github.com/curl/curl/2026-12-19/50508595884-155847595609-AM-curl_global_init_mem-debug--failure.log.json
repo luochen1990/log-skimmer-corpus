@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/curl/curl",
+  "run_id": 50508595884,
+  "job_id": 155847595609,
+  "conclusion": "failure",
+  "workflow_name": "Linux",
+  "created_at": "2026-12-19T16:03:48Z",
+  "job_name": "AM-curl_global_init_mem-debug-",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:06:10Z"
+}

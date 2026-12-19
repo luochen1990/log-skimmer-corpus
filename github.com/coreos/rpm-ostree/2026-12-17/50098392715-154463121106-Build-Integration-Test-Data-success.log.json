@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/coreos/rpm-ostree",
+  "run_id": 50098392715,
+  "job_id": 154463121106,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-17T16:15:17Z",
+  "job_name": "Build-Integration-Test-Data",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:42:15Z"
+}

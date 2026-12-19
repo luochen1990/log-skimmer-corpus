@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/swiftlang/swift-format",
+  "run_id": 49193484967,
+  "job_id": 151333911718,
+  "conclusion": "success",
+  "workflow_name": "github_actions in /. - Update #1786486725",
+  "created_at": "2026-12-14T01:42:35Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:15:52Z"
+}

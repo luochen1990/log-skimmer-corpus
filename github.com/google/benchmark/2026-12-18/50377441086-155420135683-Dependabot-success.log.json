@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/benchmark",
+  "run_id": 50377441086,
+  "job_id": 155420135683,
+  "conclusion": "success",
+  "workflow_name": "pip in /tools - Update #1801824216",
+  "created_at": "2026-12-18T20:01:26Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:03:27Z"
+}

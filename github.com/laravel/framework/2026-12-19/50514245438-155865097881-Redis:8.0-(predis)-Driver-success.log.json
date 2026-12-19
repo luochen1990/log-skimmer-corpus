@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/laravel/framework",
+  "run_id": 50514245438,
+  "job_id": 155865097881,
+  "conclusion": "success",
+  "workflow_name": "Redis and Redis Cluster",
+  "created_at": "2026-12-19T16:58:41Z",
+  "job_name": "Redis:8.0-(predis)-Driver",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:13:04Z"
+}

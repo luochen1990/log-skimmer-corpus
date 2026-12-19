@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/square/okhttp",
+  "run_id": 50450869666,
+  "job_id": 155668476662,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /kotlin-js-store for flatted - Update #1802504676",
+  "created_at": "2026-12-19T05:49:03Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:58:56Z"
+}

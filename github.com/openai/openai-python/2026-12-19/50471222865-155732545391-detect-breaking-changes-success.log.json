@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openai/openai-python",
+  "run_id": 50471222865,
+  "job_id": 155732545391,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-19T09:32:35Z",
+  "job_name": "detect-breaking-changes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:51:22Z"
+}

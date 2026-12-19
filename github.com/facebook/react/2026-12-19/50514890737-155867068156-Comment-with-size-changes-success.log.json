@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 50514890737,
+  "job_id": 155867068156,
+  "conclusion": "success",
+  "workflow_name": "(Runtime) Sizebot Comment",
+  "created_at": "2026-12-19T17:04:38Z",
+  "job_name": "Comment-with-size-changes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:39:37Z"
+}

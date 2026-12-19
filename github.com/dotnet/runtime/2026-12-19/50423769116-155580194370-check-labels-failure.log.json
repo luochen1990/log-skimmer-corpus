@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/runtime",
+  "run_id": 50423769116,
+  "job_id": 155580194370,
+  "conclusion": "failure",
+  "workflow_name": "check-service-labels",
+  "created_at": "2026-12-19T01:13:49Z",
+  "job_name": "check-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:09:25Z"
+}

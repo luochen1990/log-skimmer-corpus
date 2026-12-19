@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sveltejs/svelte",
+  "run_id": 50429004068,
+  "job_id": 155597501164,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /. for serialize-javascript - Update #1802294303",
+  "created_at": "2026-12-19T02:02:00Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:45:16Z"
+}

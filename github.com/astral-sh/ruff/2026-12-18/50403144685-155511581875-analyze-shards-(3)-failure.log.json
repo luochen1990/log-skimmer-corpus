@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/astral-sh/ruff",
+  "run_id": 50403144685,
+  "job_id": 155511581875,
+  "conclusion": "failure",
+  "workflow_name": "ty ecosystem-analyzer",
+  "created_at": "2026-12-18T22:37:26Z",
+  "job_name": "analyze-shards-(3)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:27:48Z"
+}

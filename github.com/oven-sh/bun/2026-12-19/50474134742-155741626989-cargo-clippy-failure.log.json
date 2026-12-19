@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/oven-sh/bun",
+  "run_id": 50474134742,
+  "job_id": 155741626989,
+  "conclusion": "failure",
+  "workflow_name": "Rust lints",
+  "created_at": "2026-12-19T10:04:50Z",
+  "job_name": "cargo-clippy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:17:34Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/honojs/hono",
+  "run_id": 50445886986,
+  "job_id": 155652725034,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-19T04:55:05Z",
+  "job_name": "Bun",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:42:11Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 50463623078,
+  "job_id": 155708618832,
+  "conclusion": "success",
+  "workflow_name": "bin-image",
+  "created_at": "2026-12-19T08:09:38Z",
+  "job_name": "validate-dco---run",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:39:16Z"
+}

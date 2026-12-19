@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/diffplug/spotless",
+  "run_id": 50387594208,
+  "job_id": 155456693544,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2026-12-18T21:01:48Z",
+  "job_name": "Analyze-(java)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:56:12Z"
+}

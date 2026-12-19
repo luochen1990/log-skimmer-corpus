@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mitmproxy/mitmproxy",
+  "run_id": 50510412358,
+  "job_id": 155853226933,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-19T16:21:08Z",
+  "job_name": "docs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:50:59Z"
+}

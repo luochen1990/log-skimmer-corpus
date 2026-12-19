@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/psf/requests",
+  "run_id": 50415109221,
+  "job_id": 155550998570,
+  "conclusion": "success",
+  "workflow_name": "Lock Threads",
+  "created_at": "2026-12-19T00:03:31Z",
+  "job_name": "action",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:53:58Z"
+}

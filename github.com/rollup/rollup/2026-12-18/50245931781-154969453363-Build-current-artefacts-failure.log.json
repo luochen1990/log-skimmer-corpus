@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rollup/rollup",
+  "run_id": 50245931781,
+  "job_id": 154969453363,
+  "conclusion": "failure",
+  "workflow_name": "Build PR artefacts",
+  "created_at": "2026-12-18T07:10:37Z",
+  "job_name": "Build-current-artefacts",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:44:22Z"
+}

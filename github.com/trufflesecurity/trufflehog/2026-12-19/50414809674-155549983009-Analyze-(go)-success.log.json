@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/trufflesecurity/trufflehog",
+  "run_id": 50414809674,
+  "job_id": 155549983009,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2026-12-19T00:01:13Z",
+  "job_name": "Analyze-(go)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:30:35Z"
+}

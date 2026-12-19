@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/yarnpkg/berry",
+  "run_id": 50508870074,
+  "job_id": 155848442371,
+  "conclusion": "failure",
+  "workflow_name": "E2E SvelteKit",
+  "created_at": "2026-12-19T16:06:25Z",
+  "job_name": "Validating-SvelteKit",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:38:50Z"
+}

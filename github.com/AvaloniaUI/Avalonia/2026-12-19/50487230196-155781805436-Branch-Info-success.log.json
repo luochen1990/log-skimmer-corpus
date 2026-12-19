@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/AvaloniaUI/Avalonia",
+  "run_id": 50487230196,
+  "job_id": 155781805436,
+  "conclusion": "success",
+  "workflow_name": "Build",
+  "created_at": "2026-12-19T12:26:44Z",
+  "job_name": "Branch-Info",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:08:15Z"
+}

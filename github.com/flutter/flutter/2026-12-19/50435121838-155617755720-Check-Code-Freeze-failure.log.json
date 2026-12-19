@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/flutter/flutter",
+  "run_id": 50435121838,
+  "job_id": 155617755720,
+  "conclusion": "failure",
+  "workflow_name": "Material and Cupertino Code Freeze",
+  "created_at": "2026-12-19T03:01:53Z",
+  "job_name": "Check-Code-Freeze",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:25:08Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pytest-dev/pytest",
+  "run_id": 50453601861,
+  "job_id": 155677110811,
+  "conclusion": "failure",
+  "workflow_name": "uv in /. for certifi - Update #1802532563",
+  "created_at": "2026-12-19T06:19:02Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:54:25Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/flutter/flutter",
+  "run_id": 50496991801,
+  "job_id": 155811764604,
+  "conclusion": "failure",
+  "workflow_name": "Tree Analyze",
+  "created_at": "2026-12-19T14:08:41Z",
+  "job_name": "Tree_analyze",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:25:04Z"
+}

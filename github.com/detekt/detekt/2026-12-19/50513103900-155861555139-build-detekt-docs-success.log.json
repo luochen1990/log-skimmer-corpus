@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/detekt/detekt",
+  "run_id": 50513103900,
+  "job_id": 155861555139,
+  "conclusion": "success",
+  "workflow_name": "Build and Deploy Website",
+  "created_at": "2026-12-19T16:47:22Z",
+  "job_name": "build-detekt-docs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:59:41Z"
+}

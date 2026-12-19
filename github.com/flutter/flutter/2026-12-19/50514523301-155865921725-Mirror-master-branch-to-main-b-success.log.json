@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/flutter/flutter",
+  "run_id": 50514523301,
+  "job_id": 155865921725,
+  "conclusion": "success",
+  "workflow_name": "Mirror flutter/flutter master branch to main",
+  "created_at": "2026-12-19T17:01:12Z",
+  "job_name": "Mirror-master-branch-to-main-b",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:25:24Z"
+}

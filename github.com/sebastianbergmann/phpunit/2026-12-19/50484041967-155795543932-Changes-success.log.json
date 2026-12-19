@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sebastianbergmann/phpunit",
+  "run_id": 50484041967,
+  "job_id": 155795543932,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-19T11:53:04Z",
+  "job_name": "Changes",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:14:06Z"
+}

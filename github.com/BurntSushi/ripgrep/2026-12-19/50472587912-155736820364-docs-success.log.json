@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/BurntSushi/ripgrep",
+  "run_id": 50472587912,
+  "job_id": 155736820364,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-19T09:47:45Z",
+  "job_name": "docs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:28:58Z"
+}

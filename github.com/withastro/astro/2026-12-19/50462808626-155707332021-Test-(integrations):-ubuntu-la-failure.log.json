@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/withastro/astro",
+  "run_id": 50462808626,
+  "job_id": 155707332021,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-19T08:00:50Z",
+  "job_name": "Test-(integrations):-ubuntu-la",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:47:51Z"
+}

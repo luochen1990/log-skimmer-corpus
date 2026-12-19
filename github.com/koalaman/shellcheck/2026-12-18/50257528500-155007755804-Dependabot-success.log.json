@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/koalaman/shellcheck",
+  "run_id": 50257528500,
+  "job_id": 155007755804,
+  "conclusion": "success",
+  "workflow_name": "github_actions in /. - Update #1800564585",
+  "created_at": "2026-12-18T08:31:13Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:21:56Z"
+}

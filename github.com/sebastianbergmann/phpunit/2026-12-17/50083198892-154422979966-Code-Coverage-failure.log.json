@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sebastianbergmann/phpunit",
+  "run_id": 50083198892,
+  "job_id": 154422979966,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-17T15:03:02Z",
+  "job_name": "Code-Coverage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:13:54Z"
+}

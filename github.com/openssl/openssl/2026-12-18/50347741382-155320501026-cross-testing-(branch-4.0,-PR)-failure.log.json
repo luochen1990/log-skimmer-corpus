@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 50347741382,
+  "job_id": 155320501026,
+  "conclusion": "failure",
+  "workflow_name": "Provider compatibility for PRs",
+  "created_at": "2026-12-18T17:18:02Z",
+  "job_name": "cross-testing-(branch-4.0,-PR)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:07:18Z"
+}

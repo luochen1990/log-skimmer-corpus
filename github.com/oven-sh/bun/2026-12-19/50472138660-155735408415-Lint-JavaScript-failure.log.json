@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/oven-sh/bun",
+  "run_id": 50472138660,
+  "job_id": 155735408415,
+  "conclusion": "failure",
+  "workflow_name": "Lint",
+  "created_at": "2026-12-19T09:42:39Z",
+  "job_name": "Lint-JavaScript",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:17:36Z"
+}

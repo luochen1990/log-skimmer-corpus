@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/BurntSushi/ripgrep",
+  "run_id": 49967153948,
+  "job_id": 154016263981,
+  "conclusion": "failure",
+  "workflow_name": "ci",
+  "created_at": "2026-12-17T03:22:57Z",
+  "job_name": "test-(stable-arm-musleabi,-ubu",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:28:34Z"
+}

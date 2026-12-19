@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/qdrant/qdrant",
+  "run_id": 50488741316,
+  "job_id": 155786488485,
+  "conclusion": "success",
+  "workflow_name": "Integration tests",
+  "created_at": "2026-12-19T12:42:31Z",
+  "job_name": "build-e2e-image",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:31:26Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/aspnetcore",
+  "run_id": 50056720920,
+  "job_id": 154316751991,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /. for glob - Update #1798270341",
+  "created_at": "2026-12-17T12:49:34Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:08:45Z"
+}

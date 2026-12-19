@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/cabal",
+  "run_id": 50515495321,
+  "job_id": 155868920616,
+  "conclusion": "success",
+  "workflow_name": "Build and release",
+  "created_at": "2026-12-19T17:10:14Z",
+  "job_name": "check-PR-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:20:25Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/Homebrew/brew",
+  "run_id": 50253899171,
+  "job_id": 154995784104,
+  "conclusion": "failure",
+  "workflow_name": "Docker",
+  "created_at": "2026-12-18T08:07:29Z",
+  "job_name": "docker-(x86_64-Ubuntu-26.04)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:09:58Z"
+}

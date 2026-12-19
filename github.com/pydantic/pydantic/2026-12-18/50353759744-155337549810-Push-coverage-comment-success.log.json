@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pydantic/pydantic",
+  "run_id": 50353759744,
+  "job_id": 155337549810,
+  "conclusion": "success",
+  "workflow_name": "Post coverage comment",
+  "created_at": "2026-12-18T17:50:16Z",
+  "job_name": "Push-coverage-comment",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:54:16Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/caddyserver/caddy",
+  "run_id": 50498563530,
+  "job_id": 155816547937,
+  "conclusion": "success",
+  "workflow_name": "Configured Graph Update: go_modules in /. #1802926216",
+  "created_at": "2026-12-19T14:24:15Z",
+  "job_name": "update-go_modules-graph",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:35:14Z"
+}

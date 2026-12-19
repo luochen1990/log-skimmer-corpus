@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opentofu/opentofu",
+  "run_id": 50431593370,
+  "job_id": 155606168392,
+  "conclusion": "success",
+  "workflow_name": "Website checks",
+  "created_at": "2026-12-19T02:26:20Z",
+  "job_name": "List-files-changed-for-pull-re",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:36:19Z"
+}

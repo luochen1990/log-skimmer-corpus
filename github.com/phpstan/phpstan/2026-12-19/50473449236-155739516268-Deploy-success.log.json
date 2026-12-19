@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phpstan/phpstan",
+  "run_id": 50473449236,
+  "job_id": 155739516268,
+  "conclusion": "success",
+  "workflow_name": "Update playground runner",
+  "created_at": "2026-12-19T09:57:31Z",
+  "job_name": "Deploy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:13:34Z"
+}

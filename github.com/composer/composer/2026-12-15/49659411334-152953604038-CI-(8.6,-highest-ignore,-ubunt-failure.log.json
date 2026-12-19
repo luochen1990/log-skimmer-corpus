@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/composer/composer",
+  "run_id": 49659411334,
+  "job_id": 152953604038,
+  "conclusion": "failure",
+  "workflow_name": "Continuous Integration",
+  "created_at": "2026-12-15T22:07:11Z",
+  "job_name": "CI-(8.6,-highest-ignore,-ubunt",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:12:13Z"
+}

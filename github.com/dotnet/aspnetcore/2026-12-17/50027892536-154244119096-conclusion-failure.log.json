@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dotnet/aspnetcore",
+  "run_id": 50027892536,
+  "job_id": 154244119096,
+  "conclusion": "failure",
+  "workflow_name": "Daily Test Quarantine Management",
+  "created_at": "2026-12-17T10:07:36Z",
+  "job_name": "conclusion",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:08:47Z"
+}

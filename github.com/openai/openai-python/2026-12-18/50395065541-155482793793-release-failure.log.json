@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openai/openai-python",
+  "run_id": 50395065541,
+  "job_id": 155482793793,
+  "conclusion": "failure",
+  "workflow_name": "Create releases",
+  "created_at": "2026-12-18T21:46:43Z",
+  "job_name": "release",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:51:08Z"
+}

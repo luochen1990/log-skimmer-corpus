@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pydantic/pydantic",
+  "run_id": 50072562266,
+  "job_id": 154371645535,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-17T14:12:03Z",
+  "job_name": "core---Test-on-GraalPy-graalpy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:54:13Z"
+}

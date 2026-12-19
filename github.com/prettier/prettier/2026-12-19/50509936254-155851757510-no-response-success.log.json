@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prettier/prettier",
+  "run_id": 50509936254,
+  "job_id": 155851757510,
+  "conclusion": "success",
+  "workflow_name": "No Response",
+  "created_at": "2026-12-19T16:16:35Z",
+  "job_name": "no-response",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:49:35Z"
+}

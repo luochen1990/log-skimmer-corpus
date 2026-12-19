@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vapor/vapor",
+  "run_id": 50382096723,
+  "job_id": 155437378281,
+  "conclusion": "success",
+  "workflow_name": "Generate Sponsors README",
+  "created_at": "2026-12-18T20:29:24Z",
+  "job_name": "deploy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:17:00Z"
+}

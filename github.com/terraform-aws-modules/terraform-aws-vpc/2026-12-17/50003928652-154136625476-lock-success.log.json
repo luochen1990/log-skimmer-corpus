@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/terraform-aws-modules/terraform-aws-vpc",
+  "run_id": 50003928652,
+  "job_id": 154136625476,
+  "conclusion": "success",
+  "workflow_name": "Lock Threads",
+  "created_at": "2026-12-17T07:47:54Z",
+  "job_name": "lock",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:37:35Z"
+}

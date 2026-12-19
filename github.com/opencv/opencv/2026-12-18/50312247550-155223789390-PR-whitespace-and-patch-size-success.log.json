@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opencv/opencv",
+  "run_id": 50312247550,
+  "job_id": 155223789390,
+  "conclusion": "success",
+  "workflow_name": "PR:5.x",
+  "created_at": "2026-12-18T14:10:00Z",
+  "job_name": "PR-whitespace-and-patch-size",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:05:27Z"
+}

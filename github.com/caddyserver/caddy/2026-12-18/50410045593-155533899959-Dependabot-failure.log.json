@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/caddyserver/caddy",
+  "run_id": 50410045593,
+  "job_id": 155533899959,
+  "conclusion": "failure",
+  "workflow_name": "go_modules in / for cel.dev/cel-go, github.com/DeRuina/timberjack, github.com/KimMachineGun/automemlimit, github.com/dunglas/go-urlpattern, github.com/dunglas/httpsfv, github.com/klauspost/compress, github.com/klauspost/cpuid/v2, github.com/quic-go/quic-go, github.com/quic-go/webtransport-go, github.com/smallstep/certificates, github.com/spf13/pflag, github.com/yuin/goldmark, go.opentelemetry.io/contrib/bridges/prometheus, go.opentelemetry.io/contrib/exporters/autoexport, go.opentelemetry.io/contrib/inst...",
+  "created_at": "2026-12-18T23:25:01Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:35:02Z"
+}

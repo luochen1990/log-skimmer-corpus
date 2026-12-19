@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 49099371446,
+  "job_id": 151033725598,
+  "conclusion": "failure",
+  "workflow_name": "Darwin shared memory diagnostics",
+  "created_at": "2026-12-13T10:38:57Z",
+  "job_name": "usage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-19T17:32:51Z"
+}

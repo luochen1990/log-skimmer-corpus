@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/microsoft/playwright",
+  "run_id": 50474585707,
+  "job_id": 155743025771,
+  "conclusion": "success",
+  "workflow_name": "Daily: roll Chromium PR",
+  "created_at": "2026-12-19T10:09:39Z",
+  "job_name": "Roll-Chromium",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T16:43:39Z"
+}

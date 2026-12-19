@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 50514053810,
+  "job_id": 155864495019,
+  "conclusion": "success",
+  "workflow_name": "ci-dispatch pr=34479 head=6bf6b72be816821777a25e1cc54aecce2fc4d19b check_run_id=155864479846",
+  "created_at": "2026-12-19T16:56:42Z",
+  "job_name": "validate-dispatch-inputs---val",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-19T17:07:23Z"
+}
