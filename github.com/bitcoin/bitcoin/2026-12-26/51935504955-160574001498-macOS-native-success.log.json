@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitcoin/bitcoin",
+  "run_id": 51935504955,
+  "job_id": 160574001498,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-26T10:35:31Z",
+  "job_name": "macOS-native",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:49:32Z"
+}

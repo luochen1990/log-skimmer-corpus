@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/denoland/deno",
+  "run_id": 51304866816,
+  "job_id": 158488875230,
+  "conclusion": "failure",
+  "workflow_name": "node_compat_test",
+  "created_at": "2026-12-23T10:04:16Z",
+  "job_name": "test-(linux,-ubuntu-latest,-2,",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:11:48Z"
+}

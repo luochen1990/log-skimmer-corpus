@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bbernhard/signal-cli-rest-api",
+  "run_id": 49925846880,
+  "job_id": 153876337099,
+  "conclusion": "success",
+  "workflow_name": "ci",
+  "created_at": "2026-12-16T22:54:43Z",
+  "job_name": "setup",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:25:57Z"
+}

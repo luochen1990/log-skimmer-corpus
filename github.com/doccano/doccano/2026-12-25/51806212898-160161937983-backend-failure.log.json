@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/doccano/doccano",
+  "run_id": 51806212898,
+  "job_id": 160161937983,
+  "conclusion": "failure",
+  "workflow_name": "doccano CI",
+  "created_at": "2026-12-25T15:20:44Z",
+  "job_name": "backend",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:24:17Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 51807562397,
+  "job_id": 160164816203,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2026-12-25T15:31:36Z",
+  "job_name": "ubuntu-puc-lua-gcc-functionalt",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:11:20Z"
+}

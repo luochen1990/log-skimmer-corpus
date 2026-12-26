@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/golangci/golangci-lint",
+  "run_id": 51818662975,
+  "job_id": 160200222689,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2026-12-25T17:01:45Z",
+  "job_name": "Analyze-(go)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:29:51Z"
+}

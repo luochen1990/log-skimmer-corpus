@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/koalaman/shellcheck",
+  "run_id": 51928164469,
+  "job_id": 160550852353,
+  "conclusion": "success",
+  "workflow_name": "Build ShellCheck",
+  "created_at": "2026-12-26T09:27:30Z",
+  "job_name": "Package-Source-Code",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:07:41Z"
+}

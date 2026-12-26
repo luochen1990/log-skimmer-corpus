@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 51907599819,
+  "job_id": 160601009178,
+  "conclusion": "failure",
+  "workflow_name": "windows-integration-flaky",
+  "created_at": "2026-12-26T06:12:32Z",
+  "job_name": "build",
+  "attempt": 3,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:31:12Z"
+}

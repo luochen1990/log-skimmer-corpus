@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/terraform-aws-modules/terraform-aws-vpc",
+  "run_id": 49204349123,
+  "job_id": 151369075762,
+  "conclusion": "failure",
+  "workflow_name": "Pre-Commit",
+  "created_at": "2026-12-14T03:17:58Z",
+  "job_name": "Min-TF-pre-commit-(.-examples-",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:20:47Z"
+}

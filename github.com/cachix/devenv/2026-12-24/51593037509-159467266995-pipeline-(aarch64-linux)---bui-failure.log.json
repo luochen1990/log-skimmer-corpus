@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 51593037509,
+  "job_id": 159467266995,
+  "conclusion": "failure",
+  "workflow_name": "Release Test",
+  "created_at": "2026-12-24T13:17:35Z",
+  "job_name": "pipeline-(aarch64-linux)---bui",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:15:55Z"
+}

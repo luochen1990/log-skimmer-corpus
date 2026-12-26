@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastlane/fastlane",
+  "run_id": 51867962410,
+  "job_id": 160357995814,
+  "conclusion": "success",
+  "workflow_name": "Lock issues and pull requests",
+  "created_at": "2026-12-26T00:01:46Z",
+  "job_name": "Lock-closed-and-inactive-issue",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:57:25Z"
+}

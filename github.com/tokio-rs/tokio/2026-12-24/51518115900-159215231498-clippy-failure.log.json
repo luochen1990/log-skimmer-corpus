@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 51518115900,
+  "job_id": 159215231498,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-24T05:29:39Z",
+  "job_name": "clippy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:27:31Z"
+}

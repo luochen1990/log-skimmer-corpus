@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nlohmann/json",
+  "run_id": 51771273731,
+  "job_id": 160048962191,
+  "conclusion": "failure",
+  "workflow_name": "Big-endian",
+  "created_at": "2026-12-25T10:34:10Z",
+  "job_name": "ci_test_big_endian",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:51:52Z"
+}

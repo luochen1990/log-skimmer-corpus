@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-boot",
+  "run_id": 51766421918,
+  "job_id": 160033338723,
+  "conclusion": "success",
+  "workflow_name": "Build and Deploy Snapshot",
+  "created_at": "2026-12-25T09:55:22Z",
+  "job_name": "Build-and-Deploy-Snapshot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:47:10Z"
+}

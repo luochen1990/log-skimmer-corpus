@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grpc/grpc-go",
+  "run_id": 51543390952,
+  "job_id": 159297528989,
+  "conclusion": "failure",
+  "workflow_name": "Dependency Changes",
+  "created_at": "2026-12-24T08:14:25Z",
+  "job_name": "dependencies",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:30:23Z"
+}

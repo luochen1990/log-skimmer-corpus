@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/astral-sh/ruff",
+  "run_id": 51935700357,
+  "job_id": 160574618352,
+  "conclusion": "success",
+  "workflow_name": "Select pull request reviewers",
+  "created_at": "2026-12-26T10:37:19Z",
+  "job_name": "assign",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:12:49Z"
+}

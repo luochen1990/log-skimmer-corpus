@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/redis/redis",
+  "run_id": 49680421278,
+  "job_id": 153027913753,
+  "conclusion": "failure",
+  "workflow_name": "Daily",
+  "created_at": "2026-12-16T00:07:40Z",
+  "job_name": "test-sanitizer-force-defrag",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:55:03Z"
+}

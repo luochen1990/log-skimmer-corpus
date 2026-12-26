@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-framework",
+  "run_id": 51613309474,
+  "job_id": 159530719593,
+  "conclusion": "failure",
+  "workflow_name": "Build and Deploy Snapshot",
+  "created_at": "2026-12-24T15:19:12Z",
+  "job_name": "Build-and-Deploy-Snapshot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:47:19Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/LnL7/nix-darwin",
+  "run_id": 51600167885,
+  "job_id": 159486673526,
+  "conclusion": "success",
+  "workflow_name": "Backport",
+  "created_at": "2026-12-24T14:01:17Z",
+  "job_name": "backport",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:04:25Z"
+}

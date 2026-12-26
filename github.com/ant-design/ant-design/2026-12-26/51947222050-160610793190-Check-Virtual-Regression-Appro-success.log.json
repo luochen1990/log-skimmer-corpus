@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/ant-design/ant-design",
+  "run_id": 51947222050,
+  "job_id": 160610793190,
+  "conclusion": "success",
+  "workflow_name": "🤖 Visual Regression Diff Approval",
+  "created_at": "2026-12-26T12:23:44Z",
+  "job_name": "Check-Virtual-Regression-Appro",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:34:21Z"
+}

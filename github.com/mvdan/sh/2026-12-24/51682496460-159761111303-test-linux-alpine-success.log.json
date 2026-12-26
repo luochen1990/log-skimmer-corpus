@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mvdan/sh",
+  "run_id": 51682496460,
+  "job_id": 159761111303,
+  "conclusion": "success",
+  "workflow_name": "Test",
+  "created_at": "2026-12-24T22:59:23Z",
+  "job_name": "test-linux-alpine",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:31:47Z"
+}

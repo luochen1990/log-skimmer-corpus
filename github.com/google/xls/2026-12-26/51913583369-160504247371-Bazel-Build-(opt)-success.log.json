@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/xls",
+  "run_id": 51913583369,
+  "job_id": 160504247371,
+  "conclusion": "success",
+  "workflow_name": "Nightly MacOS",
+  "created_at": "2026-12-26T07:09:49Z",
+  "job_name": "Bazel-Build-(opt)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:16:41Z"
+}

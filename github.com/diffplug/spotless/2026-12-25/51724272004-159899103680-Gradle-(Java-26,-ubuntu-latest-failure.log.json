@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/diffplug/spotless",
+  "run_id": 51724272004,
+  "job_id": 159899103680,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-25T04:25:47Z",
+  "job_name": "Gradle-(Java-26,-ubuntu-latest",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:45:17Z"
+}

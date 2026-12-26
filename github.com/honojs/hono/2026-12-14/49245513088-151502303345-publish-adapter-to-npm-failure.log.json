@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/honojs/hono",
+  "run_id": 49245513088,
+  "job_id": 151502303345,
+  "conclusion": "failure",
+  "workflow_name": "release",
+  "created_at": "2026-12-14T08:35:07Z",
+  "job_name": "publish-adapter-to-npm",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:34:29Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/Homebrew/brew",
+  "run_id": 51752614247,
+  "job_id": 159988774720,
+  "conclusion": "failure",
+  "workflow_name": "Vendor Gems",
+  "created_at": "2026-12-25T08:07:32Z",
+  "job_name": "vendor-gems",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:56:55Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 51946381428,
+  "job_id": 160608183730,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for MINOR: Throw an exception when ClusterInstance#config is called before the cluster starts",
+  "created_at": "2026-12-26T12:16:16Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:45:03Z"
+}

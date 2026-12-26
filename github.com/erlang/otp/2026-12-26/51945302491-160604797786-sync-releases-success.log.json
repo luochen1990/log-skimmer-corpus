@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/erlang/otp",
+  "run_id": 51945302491,
+  "job_id": 160604797786,
+  "conclusion": "success",
+  "workflow_name": "Sync all github releases with erlang.org",
+  "created_at": "2026-12-26T12:06:32Z",
+  "job_name": "sync-releases",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:09:33Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/jgm/pandoc",
+  "run_id": 51230035432,
+  "job_id": 158240842184,
+  "conclusion": "failure",
+  "workflow_name": "Release candidate",
+  "created_at": "2026-12-23T02:38:41Z",
+  "job_name": "macos",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:06:57Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/caddyserver/caddy",
+  "run_id": 51848125980,
+  "job_id": 160294354879,
+  "conclusion": "success",
+  "workflow_name": "OpenSSF Scorecard supply-chain security",
+  "created_at": "2026-12-25T21:07:22Z",
+  "job_name": "Scorecard-analysis",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:28:19Z"
+}

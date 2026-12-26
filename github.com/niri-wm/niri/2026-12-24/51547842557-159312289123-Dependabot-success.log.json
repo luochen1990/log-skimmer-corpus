@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/niri-wm/niri",
+  "run_id": 51547842557,
+  "job_id": 159312289123,
+  "conclusion": "success",
+  "workflow_name": "cargo in /. - Update #1820441133",
+  "created_at": "2026-12-24T08:41:27Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:24:11Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/psf/black",
+  "run_id": 51879807234,
+  "job_id": 160412577303,
+  "conclusion": "failure",
+  "workflow_name": "changelog",
+  "created_at": "2026-12-26T01:49:11Z",
+  "job_name": "check",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:43:20Z"
+}

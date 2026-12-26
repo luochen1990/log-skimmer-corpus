@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 51917882938,
+  "job_id": 160517940094,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for KAFKA-21898: Throw TaskMigratedException when a fenced member fetches committed offsets",
+  "created_at": "2026-12-26T07:50:46Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:45:06Z"
+}

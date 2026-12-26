@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/qdrant/qdrant",
+  "run_id": 51644332684,
+  "job_id": 159634454259,
+  "conclusion": "failure",
+  "workflow_name": "cargo in /. - Update #1821707737",
+  "created_at": "2026-12-24T18:31:05Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:24:28Z"
+}

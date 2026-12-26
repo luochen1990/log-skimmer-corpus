@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rails/rails",
+  "run_id": 51940575334,
+  "job_id": 160589950394,
+  "conclusion": "failure",
+  "workflow_name": "rails-new-docker",
+  "created_at": "2026-12-26T11:22:33Z",
+  "job_name": "rails-new-docker",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:58:08Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 51944218979,
+  "job_id": 160601521046,
+  "conclusion": "success",
+  "workflow_name": "validate-pr",
+  "created_at": "2026-12-26T11:56:41Z",
+  "job_name": "check-pr-branch",
+  "attempt": 3,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:31:25Z"
+}

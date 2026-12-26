@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pytest-dev/pytest",
+  "run_id": 50730961140,
+  "job_id": 156544738894,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2026-12-21T04:51:13Z",
+  "job_name": "build-(windows-py310-pluggy)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:44:35Z"
+}

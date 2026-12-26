@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sharkdp/fd",
+  "run_id": 51823507159,
+  "job_id": 160215696221,
+  "conclusion": "success",
+  "workflow_name": "github_actions in /. - Update #1824003636",
+  "created_at": "2026-12-25T17:41:08Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:26:19Z"
+}

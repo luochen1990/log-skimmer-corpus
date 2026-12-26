@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/luarocks/luarocks",
+  "run_id": 51465931472,
+  "job_id": 159042741144,
+  "conclusion": "success",
+  "workflow_name": "github_actions in /. - Update #1819217293",
+  "created_at": "2026-12-23T23:42:18Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:09:59Z"
+}

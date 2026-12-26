@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vapor/vapor",
+  "run_id": 50058044937,
+  "job_id": 154321296502,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2026-12-17T12:56:54Z",
+  "job_name": "test-providers-(vapor-valkey)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:02:55Z"
+}

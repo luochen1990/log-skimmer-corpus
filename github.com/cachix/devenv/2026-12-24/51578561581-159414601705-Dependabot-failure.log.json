@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 51578561581,
+  "job_id": 159414601705,
+  "conclusion": "failure",
+  "workflow_name": "pip in /tests/python-native-libs-poetry/subdir for transformers - Update #1820872175",
+  "created_at": "2026-12-24T11:47:54Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:16:02Z"
+}

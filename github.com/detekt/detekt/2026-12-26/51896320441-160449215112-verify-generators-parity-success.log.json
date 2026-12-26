@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/detekt/detekt",
+  "run_id": 51896320441,
+  "job_id": 160449215112,
+  "conclusion": "success",
+  "workflow_name": "Verify Website Generators Parity",
+  "created_at": "2026-12-26T04:24:07Z",
+  "job_name": "verify-generators-parity",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:48:37Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/oven-sh/bun",
+  "run_id": 51319676457,
+  "job_id": 158539408538,
+  "conclusion": "failure",
+  "workflow_name": "mordant tests",
+  "created_at": "2026-12-23T11:21:28Z",
+  "job_name": "mordant-tests",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:03:30Z"
+}

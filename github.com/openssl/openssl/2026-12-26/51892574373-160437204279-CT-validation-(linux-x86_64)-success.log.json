@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 51892574373,
+  "job_id": 160437204279,
+  "conclusion": "success",
+  "workflow_name": "Constant-time validation (daily)",
+  "created_at": "2026-12-26T03:48:24Z",
+  "job_name": "CT-validation-(linux-x86_64)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:54:43Z"
+}

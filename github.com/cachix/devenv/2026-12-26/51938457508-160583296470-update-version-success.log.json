@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 51938457508,
+  "job_id": 160583296470,
+  "conclusion": "success",
+  "workflow_name": "Update Latest Version",
+  "created_at": "2026-12-26T11:03:16Z",
+  "job_name": "update-version",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:16:07Z"
+}

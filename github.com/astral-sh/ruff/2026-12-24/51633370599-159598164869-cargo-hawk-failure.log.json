@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/astral-sh/ruff",
+  "run_id": 51633370599,
+  "job_id": 159598164869,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-24T17:20:56Z",
+  "job_name": "cargo-hawk",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:12:38Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 51932421811,
+  "job_id": 160564233624,
+  "conclusion": "success",
+  "workflow_name": "Graph Update: go_modules in /. #1825193238",
+  "created_at": "2026-12-26T10:07:16Z",
+  "job_name": "update-go_modules-graph",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:31:26Z"
+}

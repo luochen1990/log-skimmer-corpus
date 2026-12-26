@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pnpm/pnpm",
+  "run_id": 51890314519,
+  "job_id": 160434088446,
+  "conclusion": "failure",
+  "workflow_name": "Tag",
+  "created_at": "2026-12-26T03:26:56Z",
+  "job_name": "publish-to-winget",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:35:57Z"
+}

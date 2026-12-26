@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phpstan/phpstan",
+  "run_id": 51939782620,
+  "job_id": 160587461504,
+  "conclusion": "success",
+  "workflow_name": "Claude Update Error Docs",
+  "created_at": "2026-12-26T11:15:22Z",
+  "job_name": "Trigger-Claude-Update-Error-Do",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:59:55Z"
+}

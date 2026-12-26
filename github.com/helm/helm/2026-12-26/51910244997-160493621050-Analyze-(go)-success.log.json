@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/helm/helm",
+  "run_id": 51910244997,
+  "job_id": 160493621050,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2026-12-26T06:37:34Z",
+  "job_name": "Analyze-(go)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:30:43Z"
+}

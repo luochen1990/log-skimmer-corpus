@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/starship/starship",
+  "run_id": 51323182735,
+  "job_id": 158551338079,
+  "conclusion": "failure",
+  "workflow_name": "Format + Docs Workflow",
+  "created_at": "2026-12-23T11:40:10Z",
+  "job_name": "Block-Translated-Changes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:26:36Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/diffplug/spotless",
+  "run_id": 51699616984,
+  "job_id": 159818926337,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-25T01:11:03Z",
+  "job_name": "Maven-(Java-26,-windows-latest",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:45:19Z"
+}

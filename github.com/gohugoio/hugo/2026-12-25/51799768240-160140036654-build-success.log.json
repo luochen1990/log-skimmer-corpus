@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gohugoio/hugo",
+  "run_id": 51799768240,
+  "job_id": 160140036654,
+  "conclusion": "success",
+  "workflow_name": "Build Docker image",
+  "created_at": "2026-12-25T14:28:43Z",
+  "job_name": "build",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:29:33Z"
+}

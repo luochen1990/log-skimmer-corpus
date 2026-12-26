@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sharkdp/fd",
+  "run_id": 51234623725,
+  "job_id": 158256124637,
+  "conclusion": "failure",
+  "workflow_name": "CICD",
+  "created_at": "2026-12-23T03:07:40Z",
+  "job_name": "x86_64-pc-windows-gnu-(windows",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:26:11Z"
+}

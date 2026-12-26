@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/swiftlang/swift-format",
+  "run_id": 49703761954,
+  "job_id": 153107211806,
+  "conclusion": "success",
+  "workflow_name": "Pull request",
+  "created_at": "2026-12-16T02:41:57Z",
+  "job_name": "Check-compatibility-with-real-",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:02:06Z"
+}

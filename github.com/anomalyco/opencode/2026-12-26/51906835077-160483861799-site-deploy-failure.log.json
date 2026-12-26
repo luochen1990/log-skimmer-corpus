@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 51906835077,
+  "job_id": 160483861799,
+  "conclusion": "failure",
+  "workflow_name": "deploy-site",
+  "created_at": "2026-12-26T06:05:17Z",
+  "job_name": "site-deploy",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:33:45Z"
+}

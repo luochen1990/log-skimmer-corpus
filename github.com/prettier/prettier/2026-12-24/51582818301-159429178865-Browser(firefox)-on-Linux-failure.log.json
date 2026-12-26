@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prettier/prettier",
+  "run_id": 51582818301,
+  "job_id": 159429178865,
+  "conclusion": "failure",
+  "workflow_name": "Prod",
+  "created_at": "2026-12-24T12:14:42Z",
+  "job_name": "Browser(firefox)-on-Linux",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:39:41Z"
+}

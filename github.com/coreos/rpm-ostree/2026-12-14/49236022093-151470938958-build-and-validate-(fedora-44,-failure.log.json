@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/coreos/rpm-ostree",
+  "run_id": 49236022093,
+  "job_id": 151470938958,
+  "conclusion": "failure",
+  "workflow_name": "Container Build",
+  "created_at": "2026-12-14T07:32:02Z",
+  "job_name": "build-and-validate-(fedora-44,",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:25:28Z"
+}

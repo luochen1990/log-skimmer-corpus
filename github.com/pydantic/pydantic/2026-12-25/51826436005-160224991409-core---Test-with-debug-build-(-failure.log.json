@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pydantic/pydantic",
+  "run_id": 51826436005,
+  "job_id": 160224991409,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-25T18:05:20Z",
+  "job_name": "core---Test-with-debug-build-(",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:44:06Z"
+}

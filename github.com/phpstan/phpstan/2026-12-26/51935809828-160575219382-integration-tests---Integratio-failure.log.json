@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phpstan/phpstan",
+  "run_id": 51935809828,
+  "job_id": 160575219382,
+  "conclusion": "failure",
+  "workflow_name": "Integration tests",
+  "created_at": "2026-12-26T10:38:21Z",
+  "job_name": "integration-tests---Integratio",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:59:37Z"
+}

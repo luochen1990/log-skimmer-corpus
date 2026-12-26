@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/python-poetry/poetry",
+  "run_id": 51279629326,
+  "job_id": 158404081687,
+  "conclusion": "failure",
+  "workflow_name": "Tests",
+  "created_at": "2026-12-23T07:48:23Z",
+  "job_name": "Windows-(Python-3.13)---pytest",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:23:49Z"
+}

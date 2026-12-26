@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/symfony/symfony",
+  "run_id": 51928318187,
+  "job_id": 160551356393,
+  "conclusion": "success",
+  "workflow_name": "Static Analysis",
+  "created_at": "2026-12-26T09:29:02Z",
+  "job_name": "Hardening-tests",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:00:45Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sharkdp/bat",
+  "run_id": 51945423728,
+  "job_id": 160605180594,
+  "conclusion": "success",
+  "workflow_name": "Plumber",
+  "created_at": "2026-12-26T12:07:38Z",
+  "job_name": "plumber",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:25:52Z"
+}

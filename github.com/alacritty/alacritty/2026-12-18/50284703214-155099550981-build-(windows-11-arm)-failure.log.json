@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/alacritty/alacritty",
+  "run_id": 50284703214,
+  "job_id": 155099550981,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-18T11:21:07Z",
+  "job_name": "build-(windows-11-arm)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:22:41Z"
+}

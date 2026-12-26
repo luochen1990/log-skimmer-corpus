@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 51578563118,
+  "job_id": 159414602912,
+  "conclusion": "failure",
+  "workflow_name": "pip in /tests/python-native-libs-poetry/subdir for Pillow - Update #1820872196",
+  "created_at": "2026-12-24T11:47:55Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:16:00Z"
+}

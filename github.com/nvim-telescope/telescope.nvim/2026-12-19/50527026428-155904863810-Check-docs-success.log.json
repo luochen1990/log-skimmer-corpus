@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nvim-telescope/telescope.nvim",
+  "run_id": 50527026428,
+  "job_id": 155904863810,
+  "conclusion": "success",
+  "workflow_name": "Check docs",
+  "created_at": "2026-12-19T19:00:49Z",
+  "job_name": "Check-docs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:10:18Z"
+}

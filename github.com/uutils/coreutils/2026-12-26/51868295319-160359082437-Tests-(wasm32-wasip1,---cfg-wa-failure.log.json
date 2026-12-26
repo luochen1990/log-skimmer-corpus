@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/uutils/coreutils",
+  "run_id": 51868295319,
+  "job_id": 160359082437,
+  "conclusion": "failure",
+  "workflow_name": "WASI",
+  "created_at": "2026-12-26T00:04:46Z",
+  "job_name": "Tests-(wasm32-wasip1,---cfg-wa",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:27:52Z"
+}

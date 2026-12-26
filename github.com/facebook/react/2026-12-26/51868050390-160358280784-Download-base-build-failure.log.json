@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 51868050390,
+  "job_id": 160358280784,
+  "conclusion": "failure",
+  "workflow_name": "(DevTools) Regression Tests",
+  "created_at": "2026-12-26T00:02:33Z",
+  "job_name": "Download-base-build",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:23:16Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 51892859803,
+  "job_id": 160438108717,
+  "conclusion": "success",
+  "workflow_name": "Rolling OS Zoo CI",
+  "created_at": "2026-12-26T03:51:08Z",
+  "job_name": "alpine-(edge,-clang)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:54:42Z"
+}

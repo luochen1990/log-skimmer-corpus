@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cli/cli",
+  "run_id": 50726512499,
+  "job_id": 156533522527,
+  "conclusion": "failure",
+  "workflow_name": "Issue Triage (skills-driven)",
+  "created_at": "2026-12-21T04:13:29Z",
+  "job_name": "conclusion",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:28:37Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 51812861792,
+  "job_id": 160181756656,
+  "conclusion": "failure",
+  "workflow_name": "(Runtime) Release From CI",
+  "created_at": "2026-12-25T16:14:34Z",
+  "job_name": "Publish-release",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:23:18Z"
+}

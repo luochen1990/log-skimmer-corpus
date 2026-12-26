@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-boot",
+  "run_id": 50824848633,
+  "job_id": 156856615692,
+  "conclusion": "failure",
+  "workflow_name": "Build and Deploy Documentation (4.2.x)",
+  "created_at": "2026-12-21T14:41:11Z",
+  "job_name": "Build-and-Deploy-Documentation",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:47:02Z"
+}

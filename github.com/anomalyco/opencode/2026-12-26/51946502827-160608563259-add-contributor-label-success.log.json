@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 51946502827,
+  "job_id": 160608563259,
+  "conclusion": "success",
+  "workflow_name": "triage-contributor",
+  "created_at": "2026-12-26T12:17:20Z",
+  "job_name": "add-contributor-label",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:33:54Z"
+}

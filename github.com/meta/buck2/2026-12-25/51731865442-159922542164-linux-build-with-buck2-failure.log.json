@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/meta/buck2",
+  "run_id": 51731865442,
+  "job_id": 159922542164,
+  "conclusion": "failure",
+  "workflow_name": "Build with buck2",
+  "created_at": "2026-12-25T05:26:51Z",
+  "job_name": "linux-build-with-buck2",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:19:05Z"
+}

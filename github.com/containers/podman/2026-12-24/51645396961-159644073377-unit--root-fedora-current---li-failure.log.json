@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/containers/podman",
+  "run_id": 51645396961,
+  "job_id": 159644073377,
+  "conclusion": "failure",
+  "workflow_name": "ci",
+  "created_at": "2026-12-24T18:38:00Z",
+  "job_name": "unit--root-fedora-current---li",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:24:52Z"
+}

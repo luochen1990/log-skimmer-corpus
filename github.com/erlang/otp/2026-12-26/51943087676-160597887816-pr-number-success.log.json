@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/erlang/otp",
+  "run_id": 51943087676,
+  "job_id": 160597887816,
+  "conclusion": "success",
+  "workflow_name": "Update PR details",
+  "created_at": "2026-12-26T11:45:58Z",
+  "job_name": "pr-number",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:09:33Z"
+}

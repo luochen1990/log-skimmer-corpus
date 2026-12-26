@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/dtolnay/cxx",
+  "run_id": 51878976118,
+  "job_id": 160393598442,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-26T01:41:23Z",
+  "job_name": "Reindeer",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:19:48Z"
+}

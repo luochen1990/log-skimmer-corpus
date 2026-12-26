@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastapi/fastapi",
+  "run_id": 51947027310,
+  "job_id": 160610186572,
+  "conclusion": "success",
+  "workflow_name": "Conflict detector",
+  "created_at": "2026-12-26T12:21:59Z",
+  "job_name": "main",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:41:01Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/containers/podman",
+  "run_id": 51897236940,
+  "job_id": 160452143390,
+  "conclusion": "success",
+  "workflow_name": "Issue Labeler",
+  "created_at": "2026-12-26T04:32:47Z",
+  "job_name": "triage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:25:17Z"
+}

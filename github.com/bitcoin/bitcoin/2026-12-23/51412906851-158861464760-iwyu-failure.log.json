@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitcoin/bitcoin",
+  "run_id": 51412906851,
+  "job_id": 158861464760,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-23T18:58:07Z",
+  "job_name": "iwyu",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:49:04Z"
+}

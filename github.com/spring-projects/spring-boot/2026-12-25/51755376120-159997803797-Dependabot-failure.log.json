@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-boot",
+  "run_id": 51755376120,
+  "job_id": 159997803797,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /antora for js-yaml - Update #1823103944",
+  "created_at": "2026-12-25T08:28:47Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:46:59Z"
+}

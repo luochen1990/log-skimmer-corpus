@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/cabal",
+  "run_id": 51890070750,
+  "job_id": 160429366851,
+  "conclusion": "failure",
+  "workflow_name": "Validate",
+  "created_at": "2026-12-26T03:24:43Z",
+  "job_name": "Validate-windows-latest-ghc-9.",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:06:03Z"
+}

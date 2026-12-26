@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vapor/vapor",
+  "run_id": 51530350622,
+  "job_id": 159254953423,
+  "conclusion": "success",
+  "workflow_name": "github_actions in / for github/codeql-action, peter-evans/create-pull-request, softprops/action-gh-release - Update #1820188856",
+  "created_at": "2026-12-24T06:51:18Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:03:03Z"
+}

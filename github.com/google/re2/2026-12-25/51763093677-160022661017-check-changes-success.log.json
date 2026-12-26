@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/re2",
+  "run_id": 51763093677,
+  "job_id": 160022661017,
+  "conclusion": "success",
+  "workflow_name": "GitHub Actions Scan",
+  "created_at": "2026-12-25T09:28:49Z",
+  "job_name": "check-changes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:16:24Z"
+}

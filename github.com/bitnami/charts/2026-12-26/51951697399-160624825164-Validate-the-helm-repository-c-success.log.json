@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitnami/charts",
+  "run_id": 51951697399,
+  "job_id": 160624825164,
+  "conclusion": "success",
+  "workflow_name": "[Index] Monitor remote index.yaml",
+  "created_at": "2026-12-26T13:04:14Z",
+  "job_name": "Validate-the-helm-repository-c",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:22:57Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/duckdb/duckdb",
+  "run_id": 51948703862,
+  "job_id": 160615472270,
+  "conclusion": "success",
+  "workflow_name": "Forward review activity to pr-tracker",
+  "created_at": "2026-12-26T12:36:56Z",
+  "job_name": "forward",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:50:33Z"
+}

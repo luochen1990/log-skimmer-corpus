@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/django/django",
+  "run_id": 51927803146,
+  "job_id": 160549706176,
+  "conclusion": "success",
+  "workflow_name": "Tests",
+  "created_at": "2026-12-26T09:24:05Z",
+  "job_name": "JavaScript-tests",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:40:31Z"
+}

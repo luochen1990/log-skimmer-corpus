@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/microsoft/playwright",
+  "run_id": 51925671947,
+  "job_id": 160542977813,
+  "conclusion": "success",
+  "workflow_name": "Daily: update test results DB",
+  "created_at": "2026-12-26T09:04:36Z",
+  "job_name": "Update-DuckDB",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:35:47Z"
+}

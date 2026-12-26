@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pnpm/pnpm",
+  "run_id": 51947445312,
+  "job_id": 160611491912,
+  "conclusion": "success",
+  "workflow_name": "PR review automation",
+  "created_at": "2026-12-26T12:25:45Z",
+  "job_name": "capture",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:36:03Z"
+}

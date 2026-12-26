@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 51917355393,
+  "job_id": 160516252140,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for KAFKA-21832: Fix Admin hanging with bootstrap.controllers when the controller leader changes",
+  "created_at": "2026-12-26T07:45:39Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:45:07Z"
+}

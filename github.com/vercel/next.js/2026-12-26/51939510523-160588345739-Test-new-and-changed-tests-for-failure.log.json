@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vercel/next.js",
+  "run_id": 51939510523,
+  "job_id": 160588345739,
+  "conclusion": "failure",
+  "workflow_name": "build-and-test",
+  "created_at": "2026-12-26T11:12:46Z",
+  "job_name": "Test-new-and-changed-tests-for",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:37:28Z"
+}

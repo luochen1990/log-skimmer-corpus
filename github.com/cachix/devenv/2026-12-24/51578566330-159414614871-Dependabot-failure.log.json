@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 51578566330,
+  "job_id": 159414614871,
+  "conclusion": "failure",
+  "workflow_name": "cargo in /. for gix-sec - Update #1820872206",
+  "created_at": "2026-12-24T11:47:56Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:15:56Z"
+}

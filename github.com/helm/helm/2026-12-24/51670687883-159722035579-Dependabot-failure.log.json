@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/helm/helm",
+  "run_id": 51670687883,
+  "job_id": 159722035579,
+  "conclusion": "failure",
+  "workflow_name": "github_actions in / for github/codeql-action/init, github/codeql-action/autobuild, github/codeql-action/analyze, golangci/golangci-lint-action, github/codeql-action/upload-sarif - Update #1822017968",
+  "created_at": "2026-12-24T21:32:28Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:30:36Z"
+}

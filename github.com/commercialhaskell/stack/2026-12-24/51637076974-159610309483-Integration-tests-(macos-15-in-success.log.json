@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/commercialhaskell/stack",
+  "run_id": 51637076974,
+  "job_id": 159610309483,
+  "conclusion": "success",
+  "workflow_name": "Integration tests",
+  "created_at": "2026-12-24T17:44:26Z",
+  "job_name": "Integration-tests-(macos-15-in",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:05:46Z"
+}

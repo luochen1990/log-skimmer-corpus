@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/niri-wm/niri",
+  "run_id": 49841946639,
+  "job_id": 154196901303,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-16T16:08:21Z",
+  "job_name": "freebsd",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:24:00Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/LnL7/nix-darwin",
+  "run_id": 51497476279,
+  "job_id": 159147733974,
+  "conclusion": "failure",
+  "workflow_name": "Test",
+  "created_at": "2026-12-24T03:07:09Z",
+  "job_name": "install-against-stable",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:03:54Z"
+}

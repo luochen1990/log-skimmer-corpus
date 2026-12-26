@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/puma/puma",
+  "run_id": 51622452685,
+  "job_id": 159561397116,
+  "conclusion": "failure",
+  "workflow_name": "rack-proof",
+  "created_at": "2026-12-24T16:13:51Z",
+  "job_name": "ubuntu-latest-JRuby-rack-proof",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:57:45Z"
+}

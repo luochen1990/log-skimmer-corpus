@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/protocolbuffers/protobuf",
+  "run_id": 51932386948,
+  "job_id": 160564126954,
+  "conclusion": "success",
+  "workflow_name": "Protobuf Janitor",
+  "created_at": "2026-12-26T10:06:58Z",
+  "job_name": "Close-Stale-Copybara-PRs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:53:34Z"
+}

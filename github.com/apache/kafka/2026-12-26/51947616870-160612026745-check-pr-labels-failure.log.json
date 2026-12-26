@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 51947616870,
+  "job_id": 160612026745,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for KAFKA-21818: Update system test instructions in tests/README.md",
+  "created_at": "2026-12-26T12:27:18Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:45:02Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/opencv/opencv",
+  "run_id": 51917369949,
+  "job_id": 160519833477,
+  "conclusion": "failure",
+  "workflow_name": "PR:5.x",
+  "created_at": "2026-12-26T07:45:47Z",
+  "job_name": "Python-linters",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:52:34Z"
+}

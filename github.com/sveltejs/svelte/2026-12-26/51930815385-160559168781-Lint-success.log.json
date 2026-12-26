@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sveltejs/svelte",
+  "run_id": 51930815385,
+  "job_id": 160559168781,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2026-12-26T09:52:22Z",
+  "job_name": "Lint",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:36:57Z"
+}

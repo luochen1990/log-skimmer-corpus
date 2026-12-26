@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/LnL7/nix-darwin",
+  "run_id": 51614617697,
+  "job_id": 159535108163,
+  "conclusion": "failure",
+  "workflow_name": "Test",
+  "created_at": "2026-12-24T15:26:50Z",
+  "job_name": "install-flake",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:03:41Z"
+}

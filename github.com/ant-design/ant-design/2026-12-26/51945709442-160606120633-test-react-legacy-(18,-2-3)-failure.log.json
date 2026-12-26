@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/ant-design/ant-design",
+  "run_id": 51945709442,
+  "job_id": 160606120633,
+  "conclusion": "failure",
+  "workflow_name": "✅ test",
+  "created_at": "2026-12-26T12:10:15Z",
+  "job_name": "test-react-legacy-(18,-2-3)",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:34:03Z"
+}

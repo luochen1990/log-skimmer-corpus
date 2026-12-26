@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 51708210817,
+  "job_id": 159871378147,
+  "conclusion": "failure",
+  "workflow_name": "Provider compatibility across versions",
+  "created_at": "2026-12-25T02:18:10Z",
+  "job_name": "cross-testing-(branch-master,-",
+  "attempt": 4,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:54:37Z"
+}

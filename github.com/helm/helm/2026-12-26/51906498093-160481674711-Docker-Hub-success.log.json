@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/helm/helm",
+  "run_id": 51906498093,
+  "job_id": 160481674711,
+  "conclusion": "success",
+  "workflow_name": "e2e-registries",
+  "created_at": "2026-12-26T06:02:06Z",
+  "job_name": "Docker-Hub",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:30:45Z"
+}

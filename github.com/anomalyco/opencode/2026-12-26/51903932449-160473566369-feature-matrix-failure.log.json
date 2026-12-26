@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 51903932449,
+  "job_id": 160473566369,
+  "conclusion": "failure",
+  "workflow_name": "check-ai-rs",
+  "created_at": "2026-12-26T05:37:08Z",
+  "job_name": "feature-matrix",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:33:48Z"
+}

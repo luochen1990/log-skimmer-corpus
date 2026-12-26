@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/erlang/otp",
+  "run_id": 51692070561,
+  "job_id": 159792668825,
+  "conclusion": "failure",
+  "workflow_name": "Update docker base image",
+  "created_at": "2026-12-25T00:12:49Z",
+  "job_name": "Update-base-Erlang-OTP-build-i",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:09:13Z"
+}

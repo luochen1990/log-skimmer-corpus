@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/aquasecurity/trivy",
+  "run_id": 51933005387,
+  "job_id": 160566082431,
+  "conclusion": "success",
+  "workflow_name": "Test",
+  "created_at": "2026-12-26T10:12:33Z",
+  "job_name": "Integration-Test",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:13:58Z"
+}

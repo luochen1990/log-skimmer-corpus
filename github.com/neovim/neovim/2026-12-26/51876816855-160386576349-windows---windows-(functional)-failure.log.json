@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 51876816855,
+  "job_id": 160386576349,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2026-12-26T01:21:18Z",
+  "job_name": "windows---windows-(functional)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:11:12Z"
+}

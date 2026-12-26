@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/Homebrew/brew",
+  "run_id": 51946875230,
+  "job_id": 160609719074,
+  "conclusion": "success",
+  "workflow_name": "Check pull requests",
+  "created_at": "2026-12-26T12:20:39Z",
+  "job_name": "manage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:57:05Z"
+}

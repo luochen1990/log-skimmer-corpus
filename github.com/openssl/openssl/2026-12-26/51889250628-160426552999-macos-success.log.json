@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openssl/openssl",
+  "run_id": 51889250628,
+  "job_id": 160426552999,
+  "conclusion": "success",
+  "workflow_name": "Ninja GitHub CI",
+  "created_at": "2026-12-26T03:17:10Z",
+  "job_name": "macos",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:54:45Z"
+}

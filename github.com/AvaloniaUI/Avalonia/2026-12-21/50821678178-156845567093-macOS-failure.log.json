@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/AvaloniaUI/Avalonia",
+  "run_id": 50821678178,
+  "job_id": 156845567093,
+  "conclusion": "failure",
+  "workflow_name": "Build",
+  "created_at": "2026-12-21T14:24:45Z",
+  "job_name": "macOS",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:55:23Z"
+}

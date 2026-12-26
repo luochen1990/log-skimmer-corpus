@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/jgm/pandoc",
+  "run_id": 51407380774,
+  "job_id": 158842251854,
+  "conclusion": "failure",
+  "workflow_name": "Nix",
+  "created_at": "2026-12-23T18:30:34Z",
+  "job_name": "nix-build-(ubuntu-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:06:56Z"
+}

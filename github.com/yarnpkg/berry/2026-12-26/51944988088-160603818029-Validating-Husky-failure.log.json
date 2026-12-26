@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/yarnpkg/berry",
+  "run_id": 51944988088,
+  "job_id": 160603818029,
+  "conclusion": "failure",
+  "workflow_name": "E2E Husky",
+  "created_at": "2026-12-26T12:03:43Z",
+  "job_name": "Validating-Husky",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:23:04Z"
+}

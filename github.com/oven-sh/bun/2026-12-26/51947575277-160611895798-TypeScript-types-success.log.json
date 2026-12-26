@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/oven-sh/bun",
+  "run_id": 51947575277,
+  "job_id": 160611895798,
+  "conclusion": "success",
+  "workflow_name": "bun-types",
+  "created_at": "2026-12-26T12:26:55Z",
+  "job_name": "TypeScript-types",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:03:35Z"
+}

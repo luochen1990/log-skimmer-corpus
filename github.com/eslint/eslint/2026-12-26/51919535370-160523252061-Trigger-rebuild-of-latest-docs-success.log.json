@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/eslint/eslint",
+  "run_id": 51919535370,
+  "job_id": 160523252061,
+  "conclusion": "success",
+  "workflow_name": "Nightly Rebuild of Latest Docs",
+  "created_at": "2026-12-26T08:06:41Z",
+  "job_name": "Trigger-rebuild-of-latest-docs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:39:29Z"
+}

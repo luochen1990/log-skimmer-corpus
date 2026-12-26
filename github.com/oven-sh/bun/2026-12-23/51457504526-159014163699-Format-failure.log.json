@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/oven-sh/bun",
+  "run_id": 51457504526,
+  "job_id": 159014163699,
+  "conclusion": "failure",
+  "workflow_name": "autofix.ci",
+  "created_at": "2026-12-23T22:52:00Z",
+  "job_name": "Format",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:03:25Z"
+}

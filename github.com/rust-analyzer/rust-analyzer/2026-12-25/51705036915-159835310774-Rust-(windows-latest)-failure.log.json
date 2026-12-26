@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rust-analyzer/rust-analyzer",
+  "run_id": 51705036915,
+  "job_id": 159835310774,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-25T01:53:15Z",
+  "job_name": "Rust-(windows-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:24:51Z"
+}

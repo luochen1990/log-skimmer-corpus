@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nlohmann/json",
+  "run_id": 51920215857,
+  "job_id": 160525459554,
+  "conclusion": "success",
+  "workflow_name": "Code scanning - action",
+  "created_at": "2026-12-26T08:13:09Z",
+  "job_name": "CodeQL-Build",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:52:23Z"
+}

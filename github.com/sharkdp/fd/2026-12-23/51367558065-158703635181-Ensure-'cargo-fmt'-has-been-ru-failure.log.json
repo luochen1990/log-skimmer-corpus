@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sharkdp/fd",
+  "run_id": 51367558065,
+  "job_id": 158703635181,
+  "conclusion": "failure",
+  "workflow_name": "CICD",
+  "created_at": "2026-12-23T15:21:42Z",
+  "job_name": "Ensure-'cargo-fmt'-has-been-ru",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:26:01Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/hyperium/hyper",
+  "run_id": 49263962310,
+  "job_id": 151603767441,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-14T10:20:59Z",
+  "job_name": "Check-Style",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:23:34Z"
+}

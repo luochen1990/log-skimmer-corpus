@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/python-poetry/poetry",
+  "run_id": 51949836637,
+  "job_id": 160619046962,
+  "conclusion": "success",
+  "workflow_name": "Tests",
+  "created_at": "2026-12-26T12:47:18Z",
+  "job_name": "Detect-changed-files",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:24:10Z"
+}

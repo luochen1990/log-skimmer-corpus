@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fmtlib/fmt",
+  "run_id": 50653762507,
+  "job_id": 156300966050,
+  "conclusion": "failure",
+  "workflow_name": "macos",
+  "created_at": "2026-12-20T17:00:15Z",
+  "job_name": "c++11-Debug",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:50:48Z"
+}

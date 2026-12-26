@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/withastro/astro",
+  "run_id": 51366480995,
+  "job_id": 158699881069,
+  "conclusion": "failure",
+  "workflow_name": "Examples astro check",
+  "created_at": "2026-12-23T15:16:45Z",
+  "job_name": "astro-check",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:38:30Z"
+}

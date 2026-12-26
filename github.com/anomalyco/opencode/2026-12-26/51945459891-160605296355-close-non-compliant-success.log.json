@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 51945459891,
+  "job_id": 160605296355,
+  "conclusion": "success",
+  "workflow_name": "triage-compliance-close",
+  "created_at": "2026-12-26T12:07:57Z",
+  "job_name": "close-non-compliant",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:33:56Z"
+}

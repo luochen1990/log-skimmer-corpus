@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 51578564251,
+  "job_id": 159414609439,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /docs for domutils - Update #1820872197",
+  "created_at": "2026-12-24T11:47:55Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2026-12-26T13:15:57Z"
+}

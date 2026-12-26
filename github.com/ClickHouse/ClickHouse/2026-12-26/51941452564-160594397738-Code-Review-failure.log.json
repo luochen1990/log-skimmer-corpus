@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/ClickHouse/ClickHouse",
+  "run_id": 51941452564,
+  "job_id": 160594397738,
+  "conclusion": "failure",
+  "workflow_name": "PR",
+  "created_at": "2026-12-26T11:30:52Z",
+  "job_name": "Code-Review",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:48:49Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/golangci/golangci-lint",
+  "run_id": 51840005103,
+  "job_id": 160268359397,
+  "conclusion": "success",
+  "workflow_name": "No Blank Issues",
+  "created_at": "2026-12-25T19:58:20Z",
+  "job_name": "No-Blank-Issue",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:29:50Z"
+}

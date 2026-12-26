@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vitejs/vite",
+  "run_id": 51684528717,
+  "job_id": 159767815202,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-24T23:14:18Z",
+  "job_name": "Build&Test:-node-22,-ubuntu-la",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:37:58Z"
+}

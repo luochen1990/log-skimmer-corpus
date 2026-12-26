@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/haskell-language-server",
+  "run_id": 51694021313,
+  "job_id": 159799280505,
+  "conclusion": "failure",
+  "workflow_name": "Stack builds",
+  "created_at": "2026-12-25T00:27:56Z",
+  "job_name": "stackage-lts23",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:06:24Z"
+}

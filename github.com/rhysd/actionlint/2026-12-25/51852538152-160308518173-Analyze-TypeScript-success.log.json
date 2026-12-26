@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rhysd/actionlint",
+  "run_id": 51852538152,
+  "job_id": 160308518173,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2026-12-25T21:45:09Z",
+  "job_name": "Analyze-TypeScript",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T12:32:20Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/semgrep/semgrep",
+  "run_id": 51845368334,
+  "job_id": 160285472357,
+  "conclusion": "success",
+  "workflow_name": "test-e2e-semgrep-ci",
+  "created_at": "2026-12-25T20:43:36Z",
+  "job_name": "Get-Inputs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2026-12-26T13:13:31Z"
+}
