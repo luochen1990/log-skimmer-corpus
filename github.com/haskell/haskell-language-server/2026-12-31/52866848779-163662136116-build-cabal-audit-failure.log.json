@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/haskell-language-server",
+  "run_id": 52866848779,
+  "job_id": 163662136116,
+  "conclusion": "failure",
+  "workflow_name": "Cabal audit",
+  "created_at": "2026-12-31T00:01:33Z",
+  "job_name": "build-cabal-audit",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:43:03Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mitmproxy/mitmproxy",
+  "run_id": 53255307420,
+  "job_id": 164921711102,
+  "conclusion": "failure",
+  "workflow_name": "autofix.ci",
+  "created_at": "2027-01-02T05:39:12Z",
+  "job_name": "autofix",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:16:53Z"
+}

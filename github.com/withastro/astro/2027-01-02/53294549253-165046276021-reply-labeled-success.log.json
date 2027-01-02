@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/withastro/astro",
+  "run_id": 53294549253,
+  "job_id": 165046276021,
+  "conclusion": "success",
+  "workflow_name": "Issue: Needs Repro",
+  "created_at": "2027-01-02T12:02:21Z",
+  "job_name": "reply-labeled",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:14:44Z"
+}

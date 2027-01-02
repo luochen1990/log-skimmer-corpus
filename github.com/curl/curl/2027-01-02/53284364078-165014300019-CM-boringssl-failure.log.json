@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/curl/curl",
+  "run_id": 53284364078,
+  "job_id": 165014300019,
+  "conclusion": "failure",
+  "workflow_name": "Linux HTTP/3",
+  "created_at": "2027-01-02T10:25:10Z",
+  "job_name": "CM-boringssl",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:30:09Z"
+}

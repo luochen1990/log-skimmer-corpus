@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/denoland/deno",
+  "run_id": 52298502035,
+  "job_id": 161739326573,
+  "conclusion": "failure",
+  "workflow_name": "ci",
+  "created_at": "2026-12-28T12:49:56Z",
+  "job_name": "build-release-linux-aarch64",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:49:02Z"
+}

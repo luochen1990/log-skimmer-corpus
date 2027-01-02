@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/erlang/otp",
+  "run_id": 52262602898,
+  "job_id": 161781117849,
+  "conclusion": "failure",
+  "workflow_name": "Build and check Erlang/OTP",
+  "created_at": "2026-12-28T09:06:00Z",
+  "job_name": "check-files---Check-modified-f",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:46:11Z"
+}

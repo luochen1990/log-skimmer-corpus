@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/yarnpkg/berry",
+  "run_id": 53295535871,
+  "job_id": 165049378220,
+  "conclusion": "success",
+  "workflow_name": "E2E NM Babel Install",
+  "created_at": "2027-01-02T12:11:26Z",
+  "job_name": "Validating-Babel-install-via-n",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:01:00Z"
+}

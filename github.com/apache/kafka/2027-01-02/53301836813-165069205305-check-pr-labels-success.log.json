@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 53301836813,
+  "job_id": 165069205305,
+  "conclusion": "success",
+  "workflow_name": "Workflow Requested for KAFKA-21982: Store the last known leader if ELR is enabled while a partition has no leader",
+  "created_at": "2027-01-02T13:09:32Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:21:12Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/duckdb/duckdb",
+  "run_id": 53298016388,
+  "job_id": 165057236011,
+  "conclusion": "failure",
+  "workflow_name": "Main",
+  "created_at": "2027-01-02T12:33:55Z",
+  "job_name": "prepare",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:26:15Z"
+}

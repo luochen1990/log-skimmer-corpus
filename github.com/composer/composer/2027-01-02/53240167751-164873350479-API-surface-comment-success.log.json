@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/composer/composer",
+  "run_id": 53240167751,
+  "job_id": 164873350479,
+  "conclusion": "success",
+  "workflow_name": "API Surface Comment",
+  "created_at": "2027-01-02T03:09:58Z",
+  "job_name": "API-surface-comment",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:35:53Z"
+}

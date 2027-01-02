@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 53185472150,
+  "job_id": 164729776557,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2027-01-01T19:08:05Z",
+  "job_name": "ubuntu-zig",
+  "attempt": 3,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:48:25Z"
+}

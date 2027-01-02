@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/libuv/libuv",
+  "run_id": 53255640673,
+  "job_id": 164922766003,
+  "conclusion": "failure",
+  "workflow_name": "CI-solaris",
+  "created_at": "2027-01-02T05:42:36Z",
+  "job_name": "Build-and-test-on-Solaris",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:30:31Z"
+}

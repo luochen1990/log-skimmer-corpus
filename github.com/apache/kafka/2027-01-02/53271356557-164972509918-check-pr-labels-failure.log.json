@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 53271356557,
+  "job_id": 164972509918,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for KAFKA-21823: Close the record queue of a removed partition",
+  "created_at": "2027-01-02T08:19:18Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:21:04Z"
+}

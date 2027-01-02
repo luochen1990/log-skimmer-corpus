@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/meta/buck2",
+  "run_id": 53279594518,
+  "job_id": 164999006014,
+  "conclusion": "success",
+  "workflow_name": "Build and test",
+  "created_at": "2027-01-02T09:39:16Z",
+  "job_name": "test-(windows)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T13:56:49Z"
+}

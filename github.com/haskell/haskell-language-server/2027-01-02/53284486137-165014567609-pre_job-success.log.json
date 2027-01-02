@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/haskell-language-server",
+  "run_id": 53284486137,
+  "job_id": 165014567609,
+  "conclusion": "success",
+  "workflow_name": "Caching",
+  "created_at": "2027-01-02T10:26:19Z",
+  "job_name": "pre_job",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:43:18Z"
+}

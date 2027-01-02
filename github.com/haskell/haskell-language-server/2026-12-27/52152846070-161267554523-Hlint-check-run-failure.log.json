@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/haskell-language-server",
+  "run_id": 52152846070,
+  "job_id": 161267554523,
+  "conclusion": "failure",
+  "workflow_name": "HLint check",
+  "created_at": "2026-12-27T18:31:11Z",
+  "job_name": "Hlint-check-run",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:43:07Z"
+}

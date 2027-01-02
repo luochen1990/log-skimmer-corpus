@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/Homebrew/brew",
+  "run_id": 53283269704,
+  "job_id": 165010671364,
+  "conclusion": "failure",
+  "workflow_name": "Licenses",
+  "created_at": "2027-01-02T10:14:50Z",
+  "job_name": "licenses",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:33:46Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/trufflesecurity/trufflehog",
+  "run_id": 52218813516,
+  "job_id": 161479641532,
+  "conclusion": "failure",
+  "workflow_name": "Test",
+  "created_at": "2026-12-28T03:42:21Z",
+  "job_name": "test-(2)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:52:06Z"
+}

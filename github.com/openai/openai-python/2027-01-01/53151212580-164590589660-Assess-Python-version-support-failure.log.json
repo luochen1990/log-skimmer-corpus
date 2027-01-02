@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openai/openai-python",
+  "run_id": 53151212580,
+  "job_id": 164590589660,
+  "conclusion": "failure",
+  "workflow_name": "Monthly Python version review",
+  "created_at": "2027-01-01T14:22:41Z",
+  "job_name": "Assess-Python-version-support",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:17:13Z"
+}

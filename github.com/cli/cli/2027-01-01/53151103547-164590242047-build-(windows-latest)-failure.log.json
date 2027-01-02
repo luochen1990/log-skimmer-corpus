@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cli/cli",
+  "run_id": 53151103547,
+  "job_id": 164590242047,
+  "conclusion": "failure",
+  "workflow_name": "Unit and Integration Tests",
+  "created_at": "2027-01-01T14:21:44Z",
+  "job_name": "build-(windows-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:04:16Z"
+}

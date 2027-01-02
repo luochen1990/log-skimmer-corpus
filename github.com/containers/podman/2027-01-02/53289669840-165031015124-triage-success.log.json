@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/containers/podman",
+  "run_id": 53289669840,
+  "job_id": 165031015124,
+  "conclusion": "success",
+  "workflow_name": "Pull Request Labeler",
+  "created_at": "2027-01-02T11:16:06Z",
+  "job_name": "triage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:03:18Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 53304406287,
+  "job_id": 165077251944,
+  "conclusion": "success",
+  "workflow_name": "(Runtime) Commit Artifacts for Meta WWW and fbsource V2",
+  "created_at": "2027-01-02T13:32:58Z",
+  "job_name": "download_artifacts",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:01:18Z"
+}

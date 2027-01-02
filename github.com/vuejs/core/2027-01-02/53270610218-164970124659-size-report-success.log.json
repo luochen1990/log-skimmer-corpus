@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vuejs/core",
+  "run_id": 53270610218,
+  "job_id": 164970124659,
+  "conclusion": "success",
+  "workflow_name": "size report",
+  "created_at": "2027-01-02T08:12:00Z",
+  "job_name": "size-report",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:14:29Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prometheus-community/helm-charts",
+  "run_id": 52985782136,
+  "job_id": 164057903210,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-31T14:55:29Z",
+  "job_name": "Auto-approve-PRs-from-Renovate",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T13:59:43Z"
+}

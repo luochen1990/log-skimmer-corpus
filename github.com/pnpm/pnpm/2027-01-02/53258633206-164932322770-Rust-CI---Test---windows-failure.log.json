@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pnpm/pnpm",
+  "run_id": 53258633206,
+  "job_id": 164932322770,
+  "conclusion": "failure",
+  "workflow_name": "Rust CI",
+  "created_at": "2027-01-02T06:12:51Z",
+  "job_name": "Rust-CI---Test---windows",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:11:39Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/jgm/pandoc",
+  "run_id": 53204217574,
+  "job_id": 164758075082,
+  "conclusion": "failure",
+  "workflow_name": "commit-validation-pr",
+  "created_at": "2027-01-01T21:44:20Z",
+  "job_name": "check-commit-msg-length",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:43:33Z"
+}

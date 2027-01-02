@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/xls",
+  "run_id": 53264194926,
+  "job_id": 164949809667,
+  "conclusion": "success",
+  "workflow_name": "Nightly Fuzz",
+  "created_at": "2027-01-02T07:07:52Z",
+  "job_name": "Nightly-Fuzz",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T13:54:09Z"
+}

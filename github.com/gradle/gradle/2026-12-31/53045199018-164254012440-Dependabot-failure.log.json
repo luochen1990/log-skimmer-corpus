@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gradle/gradle",
+  "run_id": 53045199018,
+  "job_id": 164254012440,
+  "conclusion": "failure",
+  "workflow_name": "maven in /.teamcity - Update #1843210720",
+  "created_at": "2026-12-31T22:01:13Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:22:05Z"
+}

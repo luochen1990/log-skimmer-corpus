@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grpc/grpc-go",
+  "run_id": 53229218526,
+  "job_id": 164838041318,
+  "conclusion": "success",
+  "workflow_name": "Lock Threads",
+  "created_at": "2027-01-02T01:25:09Z",
+  "job_name": "lock",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:06:24Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grpc/grpc-go",
+  "run_id": 53202646393,
+  "job_id": 164753087230,
+  "conclusion": "failure",
+  "workflow_name": "PR Validation",
+  "created_at": "2027-01-01T21:30:58Z",
+  "job_name": "Validate-PR",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:06:14Z"
+}

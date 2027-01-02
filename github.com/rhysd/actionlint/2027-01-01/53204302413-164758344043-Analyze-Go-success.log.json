@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rhysd/actionlint",
+  "run_id": 53204302413,
+  "job_id": 164758344043,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2027-01-01T21:45:04Z",
+  "job_name": "Analyze-Go",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:08:27Z"
+}

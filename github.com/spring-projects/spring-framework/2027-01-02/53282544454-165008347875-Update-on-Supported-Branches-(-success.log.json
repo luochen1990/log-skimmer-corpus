@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-framework",
+  "run_id": 53282544454,
+  "job_id": 165008347875,
+  "conclusion": "success",
+  "workflow_name": "Update Antora UI Spring",
+  "created_at": "2027-01-02T10:08:00Z",
+  "job_name": "Update-on-Supported-Branches-(",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:23:31Z"
+}

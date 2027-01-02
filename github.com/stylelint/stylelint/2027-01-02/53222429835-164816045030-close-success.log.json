@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/stylelint/stylelint",
+  "run_id": 53222429835,
+  "job_id": 164816045030,
+  "conclusion": "success",
+  "workflow_name": "Close unknown effort PRs",
+  "created_at": "2027-01-02T00:23:19Z",
+  "job_name": "close",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:16:07Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 53272038664,
+  "job_id": 164974706901,
+  "conclusion": "failure",
+  "workflow_name": "bot-catalog-refresh",
+  "created_at": "2027-01-02T08:25:47Z",
+  "job_name": "generate",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:09:30Z"
+}

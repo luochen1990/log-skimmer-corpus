@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/googletest",
+  "run_id": 53299095225,
+  "job_id": 165060629032,
+  "conclusion": "success",
+  "workflow_name": "GitHub Actions Scan",
+  "created_at": "2027-01-02T12:44:03Z",
+  "job_name": "check-changes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:27:49Z"
+}

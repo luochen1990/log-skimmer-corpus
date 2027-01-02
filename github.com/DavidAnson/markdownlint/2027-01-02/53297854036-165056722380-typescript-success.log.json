@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/DavidAnson/markdownlint",
+  "run_id": 53297854036,
+  "job_id": 165056722380,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2027-01-02T12:32:24Z",
+  "job_name": "typescript",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:15:10Z"
+}

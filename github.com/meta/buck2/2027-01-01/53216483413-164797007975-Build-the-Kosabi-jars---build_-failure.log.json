@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/meta/buck2",
+  "run_id": 53216483413,
+  "job_id": 164797007975,
+  "conclusion": "failure",
+  "workflow_name": "Build, upload, and tag `buck2`",
+  "created_at": "2027-01-01T23:29:43Z",
+  "job_name": "Build-the-Kosabi-jars---build_",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T13:56:31Z"
+}

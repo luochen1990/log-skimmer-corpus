@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/moby/moby",
+  "run_id": 53071773158,
+  "job_id": 164340722878,
+  "conclusion": "failure",
+  "workflow_name": "windows-2025",
+  "created_at": "2027-01-01T01:50:43Z",
+  "job_name": "run-(snapshotter,-external)---",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:07:39Z"
+}

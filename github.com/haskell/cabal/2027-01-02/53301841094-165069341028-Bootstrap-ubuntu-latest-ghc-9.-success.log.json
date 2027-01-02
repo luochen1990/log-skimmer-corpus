@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/cabal",
+  "run_id": 53301841094,
+  "job_id": 165069341028,
+  "conclusion": "success",
+  "workflow_name": "Bootstrap",
+  "created_at": "2027-01-02T13:09:35Z",
+  "job_name": "Bootstrap-ubuntu-latest-ghc-9.",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:42:55Z"
+}

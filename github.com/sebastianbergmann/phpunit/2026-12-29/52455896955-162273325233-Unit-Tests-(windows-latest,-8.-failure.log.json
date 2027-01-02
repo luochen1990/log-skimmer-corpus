@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sebastianbergmann/phpunit",
+  "run_id": 52455896955,
+  "job_id": 162273325233,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-29T05:22:26Z",
+  "job_name": "Unit-Tests-(windows-latest,-8.",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:36:49Z"
+}

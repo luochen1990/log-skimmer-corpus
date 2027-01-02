@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rubocop/rubocop",
+  "run_id": 53299840490,
+  "job_id": 165062974052,
+  "conclusion": "success",
+  "workflow_name": "CI",
+  "created_at": "2027-01-02T12:51:01Z",
+  "job_name": "Prism-(native)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:35:37Z"
+}

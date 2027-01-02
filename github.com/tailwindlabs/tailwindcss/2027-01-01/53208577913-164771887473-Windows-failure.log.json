@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tailwindlabs/tailwindcss",
+  "run_id": 53208577913,
+  "job_id": 164771887473,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2027-01-01T22:21:08Z",
+  "job_name": "Windows",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:13:07Z"
+}

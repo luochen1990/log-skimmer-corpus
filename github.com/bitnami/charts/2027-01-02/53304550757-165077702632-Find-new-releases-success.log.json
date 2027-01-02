@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/bitnami/charts",
+  "run_id": 53304550757,
+  "job_id": 165077702632,
+  "conclusion": "success",
+  "workflow_name": "[Index] Sync index.yaml with OCI releases",
+  "created_at": "2027-01-02T13:34:15Z",
+  "job_name": "Find-new-releases",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:00:45Z"
+}

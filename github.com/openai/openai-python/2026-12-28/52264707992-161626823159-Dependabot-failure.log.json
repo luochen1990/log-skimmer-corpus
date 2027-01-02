@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/openai/openai-python",
+  "run_id": 52264707992,
+  "job_id": 161626823159,
+  "conclusion": "failure",
+  "workflow_name": "uv in /. - Update #1829555468",
+  "created_at": "2026-12-28T09:19:04Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:17:17Z"
+}

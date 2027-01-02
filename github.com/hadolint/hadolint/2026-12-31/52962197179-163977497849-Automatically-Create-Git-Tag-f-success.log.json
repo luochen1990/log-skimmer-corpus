@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/hadolint/hadolint",
+  "run_id": 52962197179,
+  "job_id": 163977497849,
+  "conclusion": "success",
+  "workflow_name": "Release",
+  "created_at": "2026-12-31T12:10:54Z",
+  "job_name": "Automatically-Create-Git-Tag-f",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:42:37Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cli/cli",
+  "run_id": 53188936912,
+  "job_id": 164709542501,
+  "conclusion": "failure",
+  "workflow_name": "go_modules in /.github/codeql/tests/unsanitized-response-to-terminal for golang.org/x/text - Update #1846990269",
+  "created_at": "2027-01-01T19:36:38Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:04:12Z"
+}

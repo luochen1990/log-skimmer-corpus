@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/zigtools/zls",
+  "run_id": 53193878832,
+  "job_id": 164725259377,
+  "conclusion": "success",
+  "workflow_name": "Code Coverage",
+  "created_at": "2027-01-01T20:17:53Z",
+  "job_name": "coverage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:39:45Z"
+}

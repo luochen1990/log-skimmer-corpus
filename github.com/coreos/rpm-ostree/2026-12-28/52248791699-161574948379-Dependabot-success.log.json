@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/coreos/rpm-ostree",
+  "run_id": 52248791699,
+  "job_id": 161574948379,
+  "conclusion": "success",
+  "workflow_name": "cargo in /. - Update #1829188835",
+  "created_at": "2026-12-28T07:33:16Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:03:42Z"
+}

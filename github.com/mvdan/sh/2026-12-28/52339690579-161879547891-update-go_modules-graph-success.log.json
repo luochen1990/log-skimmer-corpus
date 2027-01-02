@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mvdan/sh",
+  "run_id": 52339690579,
+  "job_id": 161879547891,
+  "conclusion": "success",
+  "workflow_name": "Graph Update: go_modules in /internal/tools #1831038107",
+  "created_at": "2026-12-28T16:43:38Z",
+  "job_name": "update-go_modules-graph",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:08:10Z"
+}

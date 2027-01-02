@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 53272073178,
+  "job_id": 164974824753,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for KAFKA-10549: Add topic ID support to ListOffsets - protocol and server (1/N)",
+  "created_at": "2027-01-02T08:26:07Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:21:03Z"
+}

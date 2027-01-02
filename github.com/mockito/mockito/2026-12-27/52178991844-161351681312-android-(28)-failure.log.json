@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/mockito/mockito",
+  "run_id": 52178991844,
+  "job_id": 161351681312,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-27T22:09:25Z",
+  "job_name": "android-(28)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:22:27Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/neovim/neovim",
+  "run_id": 53253127414,
+  "job_id": 164914781452,
+  "conclusion": "failure",
+  "workflow_name": "test",
+  "created_at": "2027-01-02T05:17:16Z",
+  "job_name": "ubuntu-arm-clang-functionaltes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:48:12Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/starship/starship",
+  "run_id": 53289579974,
+  "job_id": 165030879111,
+  "conclusion": "failure",
+  "workflow_name": "Main workflow",
+  "created_at": "2027-01-02T11:15:16Z",
+  "job_name": "Check-if-config-schema-is-up-t",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:02:30Z"
+}

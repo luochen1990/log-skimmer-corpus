@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/psf/black",
+  "run_id": 53295516628,
+  "job_id": 165049317887,
+  "conclusion": "failure",
+  "workflow_name": "diff-shades comment",
+  "created_at": "2027-01-02T12:11:15Z",
+  "job_name": "comment",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:19:12Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/sebastianbergmann/phpunit",
+  "run_id": 53293839700,
+  "job_id": 165050126065,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2027-01-02T11:55:44Z",
+  "job_name": "Build-PHAR",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:36:40Z"
+}

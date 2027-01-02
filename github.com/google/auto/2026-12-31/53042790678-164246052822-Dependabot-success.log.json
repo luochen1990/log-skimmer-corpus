@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/auto",
+  "run_id": 53042790678,
+  "job_id": 164246052822,
+  "conclusion": "success",
+  "workflow_name": "maven in /value for org.checkerframework:checker-qual, org.apache.maven.plugins:maven-surefire-plugin, org.jetbrains.kotlin:kotlin-stdlib, org.jetbrains.kotlin:kotlin-maven-plugin, org.jetbrains.kotlin:kotlin-metadata-jvm, org.eclipse.jdt:ecj, org.jetbrains.kotlin:kotlin-maven-plugin, org.apache.maven.plugins:maven-failsafe-plugin - Update #1843164905",
+  "created_at": "2026-12-31T21:41:15Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:04:48Z"
+}

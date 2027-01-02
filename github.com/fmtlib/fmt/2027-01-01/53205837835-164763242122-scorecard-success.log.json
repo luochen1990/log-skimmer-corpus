@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fmtlib/fmt",
+  "run_id": 53205837835,
+  "job_id": 164763242122,
+  "conclusion": "success",
+  "workflow_name": "supply-chain",
+  "created_at": "2027-01-01T21:58:26Z",
+  "job_name": "scorecard",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:26:59Z"
+}

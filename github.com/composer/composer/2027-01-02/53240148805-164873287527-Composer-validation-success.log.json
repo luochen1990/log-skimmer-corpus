@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/composer/composer",
+  "run_id": 53240148805,
+  "job_id": 164873287527,
+  "conclusion": "success",
+  "workflow_name": "Continuous Integration",
+  "created_at": "2027-01-02T03:09:47Z",
+  "job_name": "Composer-validation",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:35:54Z"
+}

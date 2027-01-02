@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 53205165984,
+  "job_id": 164761058732,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2027-01-01T21:52:22Z",
+  "job_name": "docs-(ubuntu-latest,-tracing,i",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:02:53Z"
+}

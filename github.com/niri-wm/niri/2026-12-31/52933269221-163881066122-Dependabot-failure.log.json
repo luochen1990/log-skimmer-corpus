@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/niri-wm/niri",
+  "run_id": 52933269221,
+  "job_id": 163881066122,
+  "conclusion": "failure",
+  "workflow_name": "cargo in / for accesskit, arrayvec, clap_complete, clap_complete_nushell, libc, log, ordered-float, proptest, anyhow, clap, insta, serde_json, regex, schemars - Update #1841054472",
+  "created_at": "2026-12-31T08:41:29Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T12:59:38Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 53275108906,
+  "job_id": 164984620239,
+  "conclusion": "failure",
+  "workflow_name": "check-cli-rs",
+  "created_at": "2027-01-02T08:56:19Z",
+  "job_name": "check-(linux)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:09:28Z"
+}

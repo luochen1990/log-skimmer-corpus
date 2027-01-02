@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/psf/requests",
+  "run_id": 52341538408,
+  "job_id": 161885867991,
+  "conclusion": "failure",
+  "workflow_name": "Lint code",
+  "created_at": "2026-12-28T16:54:04Z",
+  "job_name": "lint",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:19:29Z"
+}

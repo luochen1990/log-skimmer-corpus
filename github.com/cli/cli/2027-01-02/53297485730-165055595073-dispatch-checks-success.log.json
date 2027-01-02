@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cli/cli",
+  "run_id": 53297485730,
+  "job_id": 165055595073,
+  "conclusion": "success",
+  "workflow_name": "Run checks after bug-fixer merges",
+  "created_at": "2027-01-02T12:29:13Z",
+  "job_name": "dispatch-checks",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:04:32Z"
+}

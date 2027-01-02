@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rrrene/credo",
+  "run_id": 53192907661,
+  "job_id": 164722181040,
+  "conclusion": "failure",
+  "workflow_name": "Compatibility: Phoenix",
+  "created_at": "2027-01-01T20:10:00Z",
+  "job_name": "[26.2-1.15.7]-new-Phoenix-app-",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:45:16Z"
+}

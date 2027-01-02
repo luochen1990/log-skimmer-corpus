@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/helm/helm",
+  "run_id": 53257537515,
+  "job_id": 164928753316,
+  "conclusion": "success",
+  "workflow_name": "e2e-registries",
+  "created_at": "2027-01-02T06:02:04Z",
+  "job_name": "Quay",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:06:42Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/google/benchmark",
+  "run_id": 53245171487,
+  "job_id": 164889403754,
+  "conclusion": "success",
+  "workflow_name": "clang-format-lint",
+  "created_at": "2027-01-02T03:58:36Z",
+  "job_name": "check-clang-format",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:27:19Z"
+}

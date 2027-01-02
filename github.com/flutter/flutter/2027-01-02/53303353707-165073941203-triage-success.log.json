@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/flutter/flutter",
+  "run_id": 53303353707,
+  "job_id": 165073941203,
+  "conclusion": "success",
+  "workflow_name": "Pull Request Labeler",
+  "created_at": "2027-01-02T13:23:19Z",
+  "job_name": "triage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:47:38Z"
+}

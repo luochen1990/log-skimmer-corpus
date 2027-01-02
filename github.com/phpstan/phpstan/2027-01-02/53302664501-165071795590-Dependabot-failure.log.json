@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phpstan/phpstan",
+  "run_id": 53302664501,
+  "job_id": 165071795590,
+  "conclusion": "failure",
+  "workflow_name": "composer in /e2e/autoloader-issue-stream-eof for symfony/validator - Update #1848496091",
+  "created_at": "2027-01-02T13:17:04Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:36:24Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/cachix/devenv",
+  "run_id": 52390525342,
+  "job_id": 162053599667,
+  "conclusion": "failure",
+  "workflow_name": "Publish a flake to flakestry",
+  "created_at": "2026-12-28T21:35:25Z",
+  "job_name": "publish-flake",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T13:53:23Z"
+}

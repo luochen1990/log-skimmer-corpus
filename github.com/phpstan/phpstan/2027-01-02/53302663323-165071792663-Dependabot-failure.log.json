@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phpstan/phpstan",
+  "run_id": 53302663323,
+  "job_id": 165071792663,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /bot-analytics/infra for minimatch - Update #1848496086",
+  "created_at": "2027-01-02T13:17:03Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:36:25Z"
+}

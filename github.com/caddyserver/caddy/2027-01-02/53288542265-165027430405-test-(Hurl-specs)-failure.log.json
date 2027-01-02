@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/caddyserver/caddy",
+  "run_id": 53288542265,
+  "job_id": 165027430405,
+  "conclusion": "failure",
+  "workflow_name": "Tests",
+  "created_at": "2027-01-02T11:05:30Z",
+  "job_name": "test-(Hurl-specs)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:03:57Z"
+}

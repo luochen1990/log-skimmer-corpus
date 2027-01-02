@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/phpstan/phpstan",
+  "run_id": 53303160698,
+  "job_id": 165073339950,
+  "conclusion": "success",
+  "workflow_name": "Check Website Links",
+  "created_at": "2027-01-02T13:21:34Z",
+  "job_name": "Check-for-broken-links",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:36:33Z"
+}

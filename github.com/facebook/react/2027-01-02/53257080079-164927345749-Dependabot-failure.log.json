@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 53257080079,
+  "job_id": 164927345749,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /fixtures/concurrent/time-slicing for node-forge - Update #1848033271",
+  "created_at": "2027-01-02T05:57:33Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:01:14Z"
+}

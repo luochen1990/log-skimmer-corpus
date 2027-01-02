@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/facebook/react",
+  "run_id": 53270028761,
+  "job_id": 164968237713,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /fixtures/dom for node-forge - Update #1848165329",
+  "created_at": "2027-01-02T08:06:16Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:01:10Z"
+}

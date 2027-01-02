@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 53301839466,
+  "job_id": 165069213295,
+  "conclusion": "success",
+  "workflow_name": "Reviewers Trailer (on comment)",
+  "created_at": "2027-01-02T13:09:34Z",
+  "job_name": "append-trailer",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:21:11Z"
+}

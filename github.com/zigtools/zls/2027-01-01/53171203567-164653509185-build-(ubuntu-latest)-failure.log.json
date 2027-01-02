@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/zigtools/zls",
+  "run_id": 53171203567,
+  "job_id": 164653509185,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2027-01-01T17:11:14Z",
+  "job_name": "build-(ubuntu-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:39:40Z"
+}

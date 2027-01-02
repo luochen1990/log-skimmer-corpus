@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pnpm/pnpm",
+  "run_id": 53225530788,
+  "job_id": 164826134818,
+  "conclusion": "failure",
+  "workflow_name": "Pacquet Code Coverage",
+  "created_at": "2027-01-02T00:51:13Z",
+  "job_name": "Code-Coverage",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:11:43Z"
+}

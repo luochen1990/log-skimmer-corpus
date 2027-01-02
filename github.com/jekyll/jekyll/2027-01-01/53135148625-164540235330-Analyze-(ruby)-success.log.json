@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/jekyll/jekyll",
+  "run_id": 53135148625,
+  "job_id": 164540235330,
+  "conclusion": "success",
+  "workflow_name": "CodeQL",
+  "created_at": "2027-01-01T11:57:55Z",
+  "job_name": "Analyze-(ruby)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:34:42Z"
+}

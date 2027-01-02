@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/AvaloniaUI/Avalonia",
+  "run_id": 53289357450,
+  "job_id": 165030016338,
+  "conclusion": "success",
+  "workflow_name": "Publish PR NuGet Packages",
+  "created_at": "2027-01-02T11:13:04Z",
+  "job_name": "Publish-PR-NuGet-Packages",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:32:28Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grpc/grpc-go",
+  "run_id": 53221551670,
+  "job_id": 164813170193,
+  "conclusion": "success",
+  "workflow_name": "Testing",
+  "created_at": "2027-01-02T00:15:19Z",
+  "job_name": "vet-proto",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:06:26Z"
+}

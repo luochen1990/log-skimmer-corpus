@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-framework",
+  "run_id": 53282757339,
+  "job_id": 165009034716,
+  "conclusion": "success",
+  "workflow_name": "Build and Deploy Documentation (7.0.x)",
+  "created_at": "2027-01-02T10:10:02Z",
+  "job_name": "Build-and-Deploy-Documentation",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:23:29Z"
+}

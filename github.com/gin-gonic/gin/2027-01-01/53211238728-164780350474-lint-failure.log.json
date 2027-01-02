@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/gin-gonic/gin",
+  "run_id": 53211238728,
+  "job_id": 164780350474,
+  "conclusion": "failure",
+  "workflow_name": "Run Tests",
+  "created_at": "2027-01-01T22:44:01Z",
+  "job_name": "lint",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:04:57Z"
+}

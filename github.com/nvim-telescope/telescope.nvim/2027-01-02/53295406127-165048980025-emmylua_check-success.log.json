@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nvim-telescope/telescope.nvim",
+  "run_id": 53295406127,
+  "job_id": 165048980025,
+  "conclusion": "success",
+  "workflow_name": "Linting and style checking",
+  "created_at": "2027-01-02T12:10:18Z",
+  "job_name": "emmylua_check",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:47:21Z"
+}

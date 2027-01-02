@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/aquasecurity/trivy",
+  "run_id": 53155756582,
+  "job_id": 164604862356,
+  "conclusion": "success",
+  "workflow_name": "github_actions in /., /.github/actions/* - Update #1846290002",
+  "created_at": "2027-01-01T15:02:35Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:51:02Z"
+}

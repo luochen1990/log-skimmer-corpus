@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/symfony/symfony",
+  "run_id": 53295098262,
+  "job_id": 165047998597,
+  "conclusion": "failure",
+  "workflow_name": "CS",
+  "created_at": "2027-01-02T12:07:27Z",
+  "job_name": "Fabbot---Checks",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:36:59Z"
+}

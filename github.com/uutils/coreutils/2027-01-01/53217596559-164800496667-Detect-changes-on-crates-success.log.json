@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/uutils/coreutils",
+  "run_id": 53217596559,
+  "job_id": 164800496667,
+  "conclusion": "success",
+  "workflow_name": "Fuzzing",
+  "created_at": "2027-01-01T23:39:32Z",
+  "job_name": "Detect-changes-on-crates",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:03:50Z"
+}

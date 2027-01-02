@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/square/okhttp",
+  "run_id": 52838225928,
+  "job_id": 163572096991,
+  "conclusion": "failure",
+  "workflow_name": "build",
+  "created_at": "2026-12-30T20:55:39Z",
+  "job_name": "openjdklatest",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:23:45Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/erlang/otp",
+  "run_id": 53302286086,
+  "job_id": 165070602322,
+  "conclusion": "success",
+  "workflow_name": "Throttle Users from Opening Issues Using AI",
+  "created_at": "2027-01-02T13:13:33Z",
+  "job_name": "limit",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:46:28Z"
+}

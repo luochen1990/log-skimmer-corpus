@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/fastapi/fastapi",
+  "run_id": 53136483236,
+  "job_id": 164544435995,
+  "conclusion": "failure",
+  "workflow_name": "Test",
+  "created_at": "2027-01-01T12:10:15Z",
+  "job_name": "test-(macos-latest,-3.15,-no-d",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:16:32Z"
+}

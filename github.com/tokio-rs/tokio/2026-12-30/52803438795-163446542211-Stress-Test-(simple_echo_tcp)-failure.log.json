@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 52803438795,
+  "job_id": 163446542211,
+  "conclusion": "failure",
+  "workflow_name": "Stress Test",
+  "created_at": "2026-12-30T17:33:11Z",
+  "job_name": "Stress-Test-(simple_echo_tcp)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:03:00Z"
+}

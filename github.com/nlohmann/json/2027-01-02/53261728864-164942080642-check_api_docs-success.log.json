@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nlohmann/json",
+  "run_id": 53261728864,
+  "job_id": 164942080642,
+  "conclusion": "success",
+  "workflow_name": "Check API documentation",
+  "created_at": "2027-01-02T06:43:11Z",
+  "job_name": "check_api_docs",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:28:35Z"
+}

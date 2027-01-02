@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/AvaloniaUI/Avalonia",
+  "run_id": 53287493665,
+  "job_id": 165024164033,
+  "conclusion": "success",
+  "workflow_name": "Contribution Bot",
+  "created_at": "2027-01-02T10:55:28Z",
+  "job_name": "Contribution-Bot---Contributio",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:32:30Z"
+}

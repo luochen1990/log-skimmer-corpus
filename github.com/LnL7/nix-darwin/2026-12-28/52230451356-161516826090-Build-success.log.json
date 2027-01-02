@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/LnL7/nix-darwin",
+  "run_id": 52230451356,
+  "job_id": 161516826090,
+  "conclusion": "success",
+  "workflow_name": "Update website",
+  "created_at": "2026-12-28T05:18:01Z",
+  "job_name": "Build",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:40:58Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/vapor/vapor",
+  "run_id": 52918880425,
+  "job_id": 163833947075,
+  "conclusion": "failure",
+  "workflow_name": "swift in / for github.com/swiftlang/swift-syntax - Update #1840769752",
+  "created_at": "2026-12-31T06:51:18Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:39:13Z"
+}

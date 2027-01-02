@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/haskell/haskell-language-server",
+  "run_id": 52912372461,
+  "job_id": 163812673492,
+  "conclusion": "failure",
+  "workflow_name": "Build and release",
+  "created_at": "2026-12-31T05:59:12Z",
+  "job_name": "build-aarch64-mac-9142-(Build-",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:43:01Z"
+}

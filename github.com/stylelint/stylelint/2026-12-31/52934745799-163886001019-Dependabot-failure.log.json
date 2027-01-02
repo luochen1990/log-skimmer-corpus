@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/stylelint/stylelint",
+  "run_id": 52934745799,
+  "job_id": 163886001019,
+  "conclusion": "failure",
+  "workflow_name": "npm_and_yarn in /. for glob - Update #1841082663",
+  "created_at": "2026-12-31T08:52:29Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:15:55Z"
+}

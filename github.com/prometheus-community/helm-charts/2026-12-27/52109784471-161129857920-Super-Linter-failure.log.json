@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/prometheus-community/helm-charts",
+  "run_id": 52109784471,
+  "job_id": 161129857920,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-27T12:38:54Z",
+  "job_name": "Super-Linter",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T13:59:56Z"
+}

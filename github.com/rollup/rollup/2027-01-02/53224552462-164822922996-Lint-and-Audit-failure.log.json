@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/rollup/rollup",
+  "run_id": 53224552462,
+  "job_id": 164822922996,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2027-01-02T00:42:29Z",
+  "job_name": "Lint-and-Audit",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:11:58Z"
+}

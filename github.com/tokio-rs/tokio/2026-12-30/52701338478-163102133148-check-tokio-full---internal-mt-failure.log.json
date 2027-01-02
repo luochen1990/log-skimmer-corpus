@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/tokio-rs/tokio",
+  "run_id": 52701338478,
+  "job_id": 163102133148,
+  "conclusion": "failure",
+  "workflow_name": "CI",
+  "created_at": "2026-12-30T07:15:04Z",
+  "job_name": "check-tokio-full---internal-mt",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:03:04Z"
+}

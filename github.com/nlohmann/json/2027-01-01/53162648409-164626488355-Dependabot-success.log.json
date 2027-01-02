@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/nlohmann/json",
+  "run_id": 53162648409,
+  "job_id": 164626488355,
+  "conclusion": "success",
+  "workflow_name": "npm_and_yarn in /docs/mkdocs/scripts/mermaid - Update #1846441507",
+  "created_at": "2027-01-01T16:00:50Z",
+  "job_name": "Dependabot",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:28:36Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/oven-sh/bun",
+  "run_id": 53295583362,
+  "job_id": 165049527454,
+  "conclusion": "success",
+  "workflow_name": "Rust lints",
+  "created_at": "2027-01-02T12:11:53Z",
+  "job_name": "lol-html-cargo-test",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:40:08Z"
+}

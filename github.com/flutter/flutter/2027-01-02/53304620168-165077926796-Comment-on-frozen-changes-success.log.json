@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/flutter/flutter",
+  "run_id": 53304620168,
+  "job_id": 165077926796,
+  "conclusion": "success",
+  "workflow_name": "Material and Cupertino Code Freeze Comment",
+  "created_at": "2027-01-02T13:34:54Z",
+  "job_name": "Comment-on-frozen-changes",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:47:36Z"
+}

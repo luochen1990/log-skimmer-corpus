@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/anomalyco/opencode",
+  "run_id": 53262964286,
+  "job_id": 164977178859,
+  "conclusion": "failure",
+  "workflow_name": "check-nix",
+  "created_at": "2027-01-02T06:55:33Z",
+  "job_name": "nix-build-desktop",
+  "attempt": 2,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:09:33Z"
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/grafana/loki",
+  "run_id": 53063571197,
+  "job_id": 164314219586,
+  "conclusion": "failure",
+  "workflow_name": "Implement easy dependency upgrade opportunities",
+  "created_at": "2027-01-01T00:39:14Z",
+  "job_name": "Implement-finding-2",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:05:59Z"
+}

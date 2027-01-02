@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/caddyserver/caddy",
+  "run_id": 53298237927,
+  "job_id": 165057916115,
+  "conclusion": "success",
+  "workflow_name": "Cross-Build",
+  "created_at": "2027-01-02T12:35:55Z",
+  "job_name": "build-(illumos,-1.27)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:04:08Z"
+}

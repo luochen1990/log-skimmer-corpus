@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/astral-sh/ruff",
+  "run_id": 53276630790,
+  "job_id": 164989504993,
+  "conclusion": "success",
+  "workflow_name": "AI policy",
+  "created_at": "2027-01-02T09:10:54Z",
+  "job_name": "apply",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:49:49Z"
+}

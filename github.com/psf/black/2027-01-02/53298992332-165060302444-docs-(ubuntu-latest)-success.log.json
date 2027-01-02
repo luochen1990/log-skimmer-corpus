@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/psf/black",
+  "run_id": 53298992332,
+  "job_id": 165060302444,
+  "conclusion": "success",
+  "workflow_name": "docs",
+  "created_at": "2027-01-02T12:43:03Z",
+  "job_name": "docs-(ubuntu-latest)",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:19:26Z"
+}

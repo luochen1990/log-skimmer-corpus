@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/pytest-dev/pytest",
+  "run_id": 53284956985,
+  "job_id": 165016084414,
+  "conclusion": "success",
+  "workflow_name": "test",
+  "created_at": "2027-01-02T10:30:52Z",
+  "job_name": "package",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:20:35Z"
+}

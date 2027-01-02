@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/spring-projects/spring-boot",
+  "run_id": 52693950138,
+  "job_id": 163077125599,
+  "conclusion": "success",
+  "workflow_name": "Build Pull Request",
+  "created_at": "2026-12-30T06:21:29Z",
+  "job_name": "Build-Pull-Request",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:23:11Z"
+}

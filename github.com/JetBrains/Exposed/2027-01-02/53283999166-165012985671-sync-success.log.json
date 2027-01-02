@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/JetBrains/Exposed",
+  "run_id": 53283999166,
+  "job_id": 165012985671,
+  "conclusion": "success",
+  "workflow_name": "Sync main into develop",
+  "created_at": "2027-01-02T10:21:42Z",
+  "job_name": "sync",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:24:12Z"
+}

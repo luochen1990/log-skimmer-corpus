@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/laravel/framework",
+  "run_id": 53302924949,
+  "job_id": 165072617225,
+  "conclusion": "success",
+  "workflow_name": "split",
+  "created_at": "2027-01-02T13:19:30Z",
+  "job_name": "Split-master",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:36:18Z"
+}

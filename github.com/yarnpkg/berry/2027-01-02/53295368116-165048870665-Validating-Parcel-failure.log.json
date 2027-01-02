@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/yarnpkg/berry",
+  "run_id": 53295368116,
+  "job_id": 165048870665,
+  "conclusion": "failure",
+  "workflow_name": "E2E Parcel",
+  "created_at": "2027-01-02T12:09:59Z",
+  "job_name": "Validating-Parcel",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": true,
+  "fetched_at": "2027-01-02T14:00:50Z"
+}

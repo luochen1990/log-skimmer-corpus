@@ -1,0 +1,13 @@
+{
+  "repo": "github.com/apache/kafka",
+  "run_id": 53276480599,
+  "job_id": 164989019856,
+  "conclusion": "failure",
+  "workflow_name": "Workflow Requested for KAFKA-21785: Controller should reject null values in IncrementalAlterConfigs",
+  "created_at": "2027-01-02T09:09:31Z",
+  "job_name": "check-pr-labels",
+  "attempt": 1,
+  "ci": "github",
+  "gate_exempt": false,
+  "fetched_at": "2027-01-02T13:21:01Z"
+}
